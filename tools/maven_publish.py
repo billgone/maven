@@ -1863,7 +1863,7 @@ def verify_pages(
 # ---------------------------------------------------------------------------
 
 _PUBLIC_SETTINGS_PAGES_REPOSITORY_ID = "wxcount-maven"
-_PUBLIC_SETTINGS_PAGES_URL = "https://qiangyt.github.io/maven/"
+_PUBLIC_SETTINGS_PAGES_URL = "https://billgone.github.io/maven/"
 _PUBLIC_SETTINGS_CENTRAL_URL = "https://repo.maven.apache.org/maven2"
 
 # 内部构件坐标空间：本发布体系只把 groupId=com.wxcount 的构件当「内部上游」。

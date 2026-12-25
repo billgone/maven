@@ -81,7 +81,7 @@ class PublishPagesTestBase(unittest.TestCase):
         _git(self.base, "init", "--bare", "-b", "master", str(self.remote))
         _git(self.base, "init", "-b", "master", str(self.work))
         (self.work / "README.md").write_text(
-            "# qiangyt/maven artifact repository\n", encoding="utf-8"
+            "# billgone/maven artifact repository\n", encoding="utf-8"
         )
         _commit_all(self.work, "init")
         _git(self.work, "remote", "add", "origin", str(self.remote))

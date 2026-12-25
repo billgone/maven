@@ -57,7 +57,7 @@ publish-pages --repo <构件仓git worktree路径> --staging <staging/repo目录
 匿名只读验证某产品某版本在 Pages 上已发布且完好。
 
 ```
-verify-pages --base-url https://qiangyt.github.io/maven --product <产品名>
+verify-pages --base-url https://billgone.github.io/maven --product <产品名>
   --release-tag vX.Y.Z --release-sha <40位SHA> --public-key <公钥.asc>
   [--timeout-seconds 180]
 ```
@@ -71,7 +71,7 @@ verify-pages --base-url https://qiangyt.github.io/maven --product <产品名>
 从 Pages 已登记文件重建 Maven Central 上传用 bundle，不执行 Maven、不接触源码与私钥。
 
 ```
-rebuild-central --base-url https://qiangyt.github.io/maven --product <产品名>
+rebuild-central --base-url https://billgone.github.io/maven --product <产品名>
   --source-repo <owner/repo> --release-tag vX.Y.Z --release-sha <40位SHA>
   --public-key <公钥.asc> --output <central-bundle.zip>
 ```
@@ -111,7 +111,7 @@ write-public-settings --output <settings.xml路径>
 发布前预检：源仓公开构建所需的上游内部构件是否已公开可用。
 
 ```
-check-upstreams --pom-root <源仓根目录> --pages-base-url https://qiangyt.github.io/maven
+check-upstreams --pom-root <源仓根目录> --pages-base-url https://billgone.github.io/maven
 ```
 
 行为：递归读取根 POM 与模块 POM，只读项目级 `<dependencies>`（`<profiles>` 内的依赖不收集），解析 `${property}`/`${project.version}` 钉版（无显式版本的依赖由 dependencyManagement 补版），收集 `groupId=com.wxcount` 的 compile/runtime 内部依赖坐标——本仓 reactor 自有模块不属上游、不收集（其 `${project.version}` 一路指向 `.mvn/maven.config` 的 revision，且由本次构建自身提供）；test/provided/system scope 不纳入（如 kailash 插件 driver 对 `wxcount-common-test` 的 test 依赖），compile 纳入（如 `wxcount-framework-test` 对 kailash 的依赖）。对每个坐标探测 Pages 与 Central 的 POM（`<group 路径>/<artifact>/<version>/<artifact>-<version>.pom`）——两边都 404 时一次列出全部缺失坐标并以非零退出；401/5xx/超时直接失败，不猜测。
@@ -124,7 +124,7 @@ check-upstreams --pom-root <源仓根目录> --pages-base-url https://qiangyt.gi
 
 ```
 check-release-order --release <产品名>=<仓库根目录>=<tag> [--release ... 可重复]
-  --pages-base-url https://qiangyt.github.io/maven
+  --pages-base-url https://billgone.github.io/maven
 ```
 
 行为：对每个 `--release` 用 `git show <tag>:<path>` 直接读取 tag 中的 POM（不 checkout、不改工作区），按 check-upstreams 规则收集各产品的内部上游坐标；产品图只在「消费方钉版 == 提供方本次 wave 的 tag 版本（tag 去掉 `v` 前缀）」时建边——钉旧版本（如 wxcount-java 钉上一个已发布的 kailash 版）不建边，因为本次 wave 不提供该版本。环检测先于可用性探测（发现环时输出环路径、不发任何网络请求）；不建边的坐标——旧版本钉版与外部 `com.wxcount` 坐标（如 Camellia）——只做公开可用性检查（Pages/Central 双 404 一次列全失败）。

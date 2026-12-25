@@ -138,11 +138,11 @@ class DispatcherRoutingTests(unittest.TestCase):
         with patch(
             "tools.central.rebuild_central_bundle", return_value=manifest
         ) as mock_rebuild, contextlib.redirect_stdout(io.StringIO()) as stdout:
-            exit_code = main(rebuild_args("https://qiangyt.github.io/maven"))
+            exit_code = main(rebuild_args("https://billgone.github.io/maven"))
         self.assertEqual(exit_code, 0)
         self.assertIn("rebuilt central-bundle.zip", stdout.getvalue())
         self.assertEqual(mock_rebuild.call_args.kwargs, {
-            "base_url": "https://qiangyt.github.io/maven",
+            "base_url": "https://billgone.github.io/maven",
             "product": PRODUCT,
             "expected_source_repo": SOURCE_REPO,
             "release_tag": RELEASE_TAG,
@@ -185,7 +185,7 @@ class CliUsageErrorTests(unittest.TestCase):
         self.assertIn("https://", stderr.getvalue())
 
     def test_rebuild_public_key_flag_is_required(self) -> None:
-        args = rebuild_args("https://qiangyt.github.io/maven")
+        args = rebuild_args("https://billgone.github.io/maven")
         args.remove("--public-key")
         args.remove("public.asc")
         with contextlib.redirect_stderr(io.StringIO()):

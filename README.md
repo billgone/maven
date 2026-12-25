@@ -2,8 +2,8 @@
 
 wxcount-java、kailash、wxcount-iam 三个产品共享的公共 Maven 构件仓。构件以静态文件形式发布在本仓的 GitHub Pages 上：
 
-- Pages 仓库地址：`https://qiangyt.github.io/maven/`
-- 消费 URL 形态：`https://qiangyt.github.io/maven/<groupId 路径>/<artifactId>/<version>/...`（如 `com/wxcount/...`、`com/wxcount/iam/...`）
+- Pages 仓库地址：`https://billgone.github.io/maven/`
+- 消费 URL 形态：`https://billgone.github.io/maven/<groupId 路径>/<artifactId>/<version>/...`（如 `com/wxcount/...`、`com/wxcount/iam/...`）
 - 支持产品：`wxcount-java`、`kailash`（`groupId` 为 `com.wxcount`）、`wxcount-iam`（`groupId` 为 `com.wxcount.iam`）
 
 ## 用途与边界

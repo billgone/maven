@@ -141,7 +141,7 @@ class WritePublicSettingsTests(unittest.TestCase):
             path = Path(tmp) / "settings.xml"
             write_public_settings(path)
             text = path.read_text()
-            self.assertIn("https://qiangyt.github.io/maven/", text)
+            self.assertIn("https://billgone.github.io/maven/", text)
             self.assertIn("https://repo.maven.apache.org/maven2", text)
             self.assertNotIn("gitea2", text)
             self.assertNotIn("<servers>", text)
@@ -977,7 +977,7 @@ class WritePublicSettingsCliTests(unittest.TestCase):
                 exit_code = main(["write-public-settings", "--output", str(path)])
             self.assertEqual(exit_code, 0)
             self.assertIn("wrote", stdout.getvalue())
-            self.assertIn("https://qiangyt.github.io/maven/", path.read_text())
+            self.assertIn("https://billgone.github.io/maven/", path.read_text())
 
     def test_io_failure_returns_exit_code_1(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -1007,13 +1007,13 @@ class CheckUpstreamsCliTests(unittest.TestCase):
                     "--pom-root",
                     "some-repo",
                     "--pages-base-url",
-                    "https://qiangyt.github.io/maven",
+                    "https://billgone.github.io/maven",
                 ]
             )
         self.assertEqual(exit_code, 0)
         self.assertIn("checked", stdout.getvalue())
         self.assertEqual(
-            mock_check.call_args.args, (Path("some-repo"), "https://qiangyt.github.io/maven")
+            mock_check.call_args.args, (Path("some-repo"), "https://billgone.github.io/maven")
         )
 
     def test_runtime_failure_returns_exit_code_1(self) -> None:
@@ -1027,7 +1027,7 @@ class CheckUpstreamsCliTests(unittest.TestCase):
                     "--pom-root",
                     "some-repo",
                     "--pages-base-url",
-                    "https://qiangyt.github.io/maven",
+                    "https://billgone.github.io/maven",
                 ]
             )
         self.assertEqual(exit_code, 1)
@@ -1070,7 +1070,7 @@ class CheckReleaseOrderCliTests(unittest.TestCase):
                     "--release",
                     "kailash=/tmp/kailash=v0.10.0",
                     "--pages-base-url",
-                    "https://qiangyt.github.io/maven",
+                    "https://billgone.github.io/maven",
                 ]
             )
         self.assertEqual(exit_code, 0)
@@ -1081,7 +1081,7 @@ class CheckReleaseOrderCliTests(unittest.TestCase):
                     "wxcount-java": (Path("/tmp/wxcount-java"), "v0.5.0"),
                     "kailash": (Path("/tmp/kailash"), "v0.10.0"),
                 },
-                "https://qiangyt.github.io/maven",
+                "https://billgone.github.io/maven",
             ),
         )
 
@@ -1095,7 +1095,7 @@ class CheckReleaseOrderCliTests(unittest.TestCase):
                     "--release",
                     "kailash=/tmp/b=v0.10.0",
                     "--pages-base-url",
-                    "https://qiangyt.github.io/maven",
+                    "https://billgone.github.io/maven",
                 ]
             )
         self.assertEqual(exit_code, 1)
@@ -1111,7 +1111,7 @@ class CheckReleaseOrderCliTests(unittest.TestCase):
                             "--release",
                             spec,
                             "--pages-base-url",
-                            "https://qiangyt.github.io/maven",
+                            "https://billgone.github.io/maven",
                         ]
                     )
                 self.assertEqual(ctx.exception.code, 2)
@@ -1125,7 +1125,7 @@ class CheckReleaseOrderCliTests(unittest.TestCase):
                         "--release",
                         "tangka=/tmp/x=v1.0.0",
                         "--pages-base-url",
-                        "https://qiangyt.github.io/maven",
+                        "https://billgone.github.io/maven",
                     ]
                 )
         self.assertEqual(ctx.exception.code, 2)
@@ -1139,7 +1139,7 @@ class CheckReleaseOrderCliTests(unittest.TestCase):
                         "--release",
                         "kailash=/tmp/x=1.0.0",
                         "--pages-base-url",
-                        "https://qiangyt.github.io/maven",
+                        "https://billgone.github.io/maven",
                     ]
                 )
         self.assertEqual(ctx.exception.code, 2)

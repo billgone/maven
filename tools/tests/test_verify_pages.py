@@ -560,7 +560,7 @@ class VerifyPagesTests(_ServerHarness):
 class VerifyPagesInputValidationTests(unittest.TestCase):
     """入参校验全部在任何网络动作之前本地失败；公钥缺失是文件级错误。"""
 
-    VALID_URL = "https://qiangyt.github.io/maven"
+    VALID_URL = "https://billgone.github.io/maven"
     KEY = Path(__file__).resolve().parent / "keys-do-not-exist.asc"
 
     def call(self, **overrides) -> None:
@@ -575,7 +575,7 @@ class VerifyPagesInputValidationTests(unittest.TestCase):
         verify_pages(**params)
 
     def test_base_url_must_be_http_s_with_host(self) -> None:
-        for bad in ("qiangyt.github.io/maven", "ftp://qiangyt.github.io", ""):
+        for bad in ("billgone.github.io/maven", "ftp://billgone.github.io", ""):
             with self.subTest(base_url=bad), self.assertRaisesRegex(ValueError, "base_url"):
                 self.call(base_url=bad)
 
@@ -626,7 +626,7 @@ class VerifyPagesInputValidationTests(unittest.TestCase):
 VERIFY_ARGS = [
     "verify-pages",
     "--base-url",
-    "https://qiangyt.github.io/maven",
+    "https://billgone.github.io/maven",
     "--product",
     PRODUCT,
     "--release-tag",
@@ -648,7 +648,7 @@ class VerifyPagesCliTests(_ServerHarness):
         self.assertEqual(exit_code, 0)
         self.assertIn("2 entries and signatures OK", stdout.getvalue())
         mock_verify.assert_called_once_with(
-            base_url="https://qiangyt.github.io/maven",
+            base_url="https://billgone.github.io/maven",
             product=PRODUCT,
             release_tag=RELEASE_TAG,
             release_sha=RELEASE_SHA,
