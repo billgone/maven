@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-parent</artifactId>
+        <version>0.11.0</version>
+    </parent>
+
+    <artifactId>kailash-cdp-relay</artifactId>
+    <name>kailash-cdp-relay</name>
+    <description>Kailash CDP relay - generic Chrome DevTools Protocol proxy library (WebSocket bridging + CdpRelayHooks rewrite pipeline, category-unaware; hosted by kailash-app (engine subpackage) via the seam interfaces in com.wxcount.kailash.cdprelay.seam)</description>
+
+    <dependencies>
+        <!-- Kailash SDK 契约层：CdpRelayHooks SPI（改写策略接口在 sdk，实现由 category driver jar 提供）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-sdk</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- spring-boot-starter-websocket：下行 CDP WebSocket 端点（spring-websocket + spring-boot-starter-web）。
+             版本由父 pom spring-boot-dependencies BOM 管理。relay 对 engine 零依赖（依赖方向
+             sdk ← relay ← engine，编译器强制），engine 侧接缝 bean 由 KailashRelayAutoConfiguration
+             的 @ConditionalOnClass(name = engine FQCN) 门控衔接。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-websocket</artifactId>
+        </dependency>
+        <!-- Lombok：@Slf4j（UpstreamConnection 日志）。注解处理器由父 pom maven-compiler-plugin
+             的 annotationProcessorPaths 统一声明，同 kailash-sdk/engine 范式。 -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- Test：四件套（JUnit Jupiter / Mockito / AssertJ / Spring Test）由 starter 统一携带。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- Testcontainers：IT 设施（src/it 的 SharedChromeContainer 起真 chrome-for-testing 容器，CDP 连接类
+             真连接 IT 的对端）。scope 收敛 test——生产 relay 库不自起容器。 -->
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- surefire：只跑 *Test（*IT 由 failsafe 在 integration-test 阶段跑；同 redis-driver 范式）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.class</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*IT.class</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+            <!-- build-helper：将 src/it/java 加入测试源码路径（IT 与生产源码分离）。 -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>build-helper-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>add-integration-test-source</id>
+                        <phase>generate-test-sources</phase>
+                        <goals>
+                            <goal>add-test-source</goal>
+                        </goals>
+                        <configuration>
+                            <sources>
+                                <source>${project.basedir}/src/it/java</source>
+                            </sources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- test-jar：只共享 src/it 的 SharedChromeContainer/RelayWsClient/ChromeBootstrap 给独立
+                 relay app 的跨进程 IT。不分发其余 *Test、boot fixture 或 Spring 测试配置，避免消费方
+                 扫描 com.wxcount 时把另一套测试宿主装进来。生产 jar 不包含这些测试设施。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>shared-it-fixtures</id>
+                        <goals>
+                            <goal>test-jar</goal>
+                        </goals>
+                        <configuration>
+                            <includes>
+                                <include>com/wxcount/kailash/cdprelayit/SharedChromeContainer*.class</include>
+                                <include>com/wxcount/kailash/cdprelayit/RelayWsClient*.class</include>
+                                <include>com/wxcount/kailash/cdprelayit/ChromeBootstrap*.class</include>
+                            </includes>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- Failsafe：forkCount 经 ${it.forkCount} 属性化；reuseForks=false（每测试类独立 JVM，
+                 与 engine/app 一致——Shared 容器单例跨类复用靠进程级单例，不靠 JVM 复用）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-failsafe-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*IT.class</include>
+                    </includes>
+                    <forkCount>${it.forkCount}</forkCount>
+                    <reuseForks>${it.reuseForks}</reuseForks>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>integration-test</goal>
+                            <goal>verify</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

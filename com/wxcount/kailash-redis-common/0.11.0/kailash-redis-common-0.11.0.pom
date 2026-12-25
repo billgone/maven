@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-plugins</artifactId>
+        <version>0.11.0</version>
+    </parent>
+
+    <artifactId>kailash-redis-common</artifactId>
+    <name>kailash-redis-common</name>
+    <!-- M9：与 java 21 的 kailash-camellia 测试编译期共享 AclRuleComposer，禁命令单一源改为直接调用。 -->
+    <properties>
+        <java.version>21</java.version>
+    </properties>
+    <!-- description 走公开面（字符串字面量随导出原样进公开仓，仓惯例英文）；内部溯源
+         （plan 2026-11-18-redis-pinned-ns-delivery.md Task 1.1）由注释承载——导出引擎剥掉。 -->
+    <description>Redis family shared library (not a plugin, no category) - single source of the ACL deny rules (shared rule layers for redis direct / redis-pinned / redis-ns) + Camellia admin API HTTP client + KeySnapshot codec; consumed by the redis direct driver and the redis-pinned/redis-ns drivers</description>
+
+    <dependencies>
+        <!-- kailash-sdk 契约层。Jackson（tools.jackson——codec 与 client 的 JSON 面）与 wxcount-common 经
+             kailash-sdk → wxcount-common 传递就位，无需显式声明（同 kailash-plugin-redis-sdk 范式）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-sdk</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- Jedis：redis 系 driver 的 Redis 访问库（父 pom dependencyManagement 钉 5.1.0）。本模块当前主代码
+             （规则源/HTTP client/codec）不直接消费 Jedis 类型——按计划 Task 1.1 的模块钉死形态声明，后续共享件
+             （对账支撑等）在此模块内直接消费，消费方（pinned/ns driver）不必重复声明。 -->
+        <dependency>
+            <groupId>redis.clients</groupId>
+            <artifactId>jedis</artifactId>
+        </dependency>
+
+        <!-- Test -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- assertj：版本由父 pom spring-boot-dependencies BOM 管理，与 kailash-sdk 范式一致。 -->
+        <dependency>
+            <groupId>org.assertj</groupId>
+            <artifactId>assertj-core</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- mockito-core：AclPersistenceTest mock Jedis 用（版本由父 pom spring-boot-dependencies BOM 管理）；
+             不引 spring-boot-starter-test——本模块测试只差 mockito，不拖 Spring 测试全家桶。 -->
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-core</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- MockWebServer：CamelliaAdminClientTest 的回环假 HTTP 服务。仓内无既有依赖管理（cdp-relay 测试当时
+             用 JDK HttpServer 是「不引新依赖」的替代选择）；本模块按 Task 1.1 钉死引入 mockwebserver。版本经
+             ${okhttp.version} 属性与父 pom 管理的 okhttp 4.12.0 同线（两者同版本发布、同线兼容）；父
+             dependencyManagement 未列本 artifact，此处按 kailash-sdk 声明 wxcount-common 同款「属性带版」范式。 -->
+        <dependency>
+            <groupId>com.squareup.okhttp3</groupId>
+            <artifactId>mockwebserver</artifactId>
+            <version>${okhttp.version}</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>

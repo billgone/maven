@@ -1,0 +1,1065 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.wxcount</groupId>
+    <artifactId>kailash-parent</artifactId>
+    <version>0.11.0</version>
+    <packaging>pom</packaging>
+
+    <name>kailash-parent</name>
+    <description>Kailash TIS - Parent POM</description>
+    <url>https://github.com/qiangyt/kailash</url>
+
+    <licenses>
+        <license>
+            <name>Business Source License 1.1</name>
+            <url>https://spdx.org/licenses/BUSL-1.1.html</url>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>dev</id>
+            <name>Yiting Qiang</name>
+            <email>qiangyt@wxcount.com</email>
+        </developer>
+    </developers>
+
+    <!-- Maven Central 硬性元数据（计划 4 Task 2）：name/description/url/licenses/developers
+         之外还要求 scm；子模块经继承带到各自发布 pom。issueManagement 一并登记公开 issue 入口。 -->
+    <scm>
+        <url>https://github.com/qiangyt/kailash</url>
+        <connection>scm:git:https://github.com/qiangyt/kailash.git</connection>
+        <developerConnection>scm:git:https://github.com/qiangyt/kailash.git</developerConnection>
+    </scm>
+    <issueManagement>
+        <system>GitHub Issues</system>
+        <url>https://github.com/qiangyt/kailash/issues</url>
+    </issueManagement>
+
+    <properties>
+        <java.version>25</java.version>
+        <spring-boot.version>4.1.0</spring-boot.version>
+        <!-- Lombok 版本：与 wxcount-java/tangka-backend 父 pom 对齐（1.18.38 兼容 Java 25）。 -->
+        <lombok.version>1.18.46</lombok.version>
+        <!-- 静态分析工具版本（与 wxcount-java/code 仓对齐，集中管理） -->
+        <pmd.version>3.28.0</pmd.version>
+        <spotbugs.version>4.9.8.3</spotbugs.version>
+        <spotless.version>2.46.1</spotless.version>
+        <spotbugs-annotations.version>4.9.8</spotbugs-annotations.version>
+        <google-java-format.version>1.28.0</google-java-format.version>
+        <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
+        <surefire.version>3.5.4</surefire.version>
+        <failsafe.version>3.5.2</failsafe.version>
+        <!-- JaCoCo 覆盖率（2026-09-10 接入，设计 kailash/docs/superpowers/specs/2026-09-10-kailash-ut-coverage-design.md）：
+             UT/IT 双 agent + merged 报告 + verify 层 BUNDLE INSTRUCTION ≥0.85 硬闸（check-coverage
+             execution，见 build/plugins）。阈值与 wxinfra coverage 门禁
+             （build_tasks.py COVERAGE_MIN_PCT=85.0，coverage_gate.py 消费——2026-11-09 构建任务拆分随迁）
+             同值——同值不同刻度（0.85 比率 ↔ 85.0 百分数），改动同步。 -->
+        <jacoco.version>0.8.15</jacoco.version>
+        <!-- JaCoCo agent argLine 空默认值：jacoco.skip=true 时（kailash-test/kailash-client-java）属性不被
+             prepare-agent 覆盖，空值保证 surefire/failsafe 拿到合法（无 agent）命令行。 -->
+        <surefireArgLine></surefireArgLine>
+        <argLineIT></argLineIT>
+        <build-helper.version>3.5.0</build-helper.version>
+        <!-- kailash-web UI 构建链插件版本（design §1）：openapi-generator 对齐 workspace 根
+             openapitools.json 的 generator-cli 版本（7.23.0，同一 spec 双端生成物一致）；其余为
+             2026-09 官方最新（aliyun maven-metadata release 核实）。 -->
+        <openapi-generator-maven-plugin.version>7.23.0</openapi-generator-maven-plugin.version>
+        <exec-maven-plugin.version>3.6.3</exec-maven-plugin.version>
+        <maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version>
+        <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
+        <maven-antrun-plugin.version>3.2.0</maven-antrun-plugin.version>
+        <properties-maven-plugin.version>1.3.0</properties-maven-plugin.version>
+        <!-- 公开发布插件链（release profile，计划 4 Task 2）：source/javadoc jar（Central 硬性要求：
+             每个发布构件带 sources + javadoc）+ GPG 签名 + Central Portal 上传。版本为 2026-09
+             官方最新稳定版（aliyun maven-metadata 核实；maven-source-plugin 4.0.0-beta-1 为 beta 不采）。 -->
+        <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+        <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
+        <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
+        <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
+        <!-- flatten 1.8.0 起要求 Maven 4（实测 mvnd 报 requiredMavenVersion 警告），钉 1.7.x 兼容 3.9。 -->
+        <flatten-maven-plugin.version>1.7.3</flatten-maven-plugin.version>
+        <license-maven-plugin.version>5.1.2</license-maven-plugin.version>
+        <!-- PIT 变异测试（check profile 门禁模式）：scope=kailash-app 核心四类服务，
+             mutationThreshold 钉死变异得分下限（值贴 Task 7f 修复幸存变异体后的实测分，
+             幸存/无覆盖变异体拉低得分 → mvn 退出码非 0 → check.py pitest 步骤红）。 -->
+        <pitest-maven.version>1.30.0</pitest-maven.version>
+        <pitest-junit5-plugin.version>1.2.3</pitest-junit5-plugin.version>
+        <!-- UT/IT fork 并行度（2026-08-23 并行调优落地；sweep 结论见 docs/13-测试策略.md「fork 模型」）。
+             命令行可临时覆盖：-Dut.forkCount=N / -Dit.forkCount=N。 -->
+        <ut.forkCount>1</ut.forkCount>
+        <it.forkCount>1</it.forkCount>
+        <!-- IT fork 复用（2026-11-11 IT 耗时治理实验属性化；2026-11-12 默认翻 true——ka_tenant
+             租户策略行跨类共享的 fixture 污染已按 upsert 范式根治，六个共享 tenant-a/tenant-b 的
+             IT 类 ensureTenant 每用例全字段覆写、不依赖类序）。true=同 JVM 串行复用——Spring
+             TestContext 缓存与 Testcontainers static 容器随 JVM 复用，app 段实测 32m37s → ~14.5m
+             （−56%，分析见 docs/52-IT耗时分析与治理建议.md）；false=每 IT 类一个新 fork JVM
+             （历史随迁形态，命令行 -Dit.reuseForks=false 可临时回退） -->
+        <it.reuseForks>true</it.reuseForks>
+        <!-- wxcount-java 独立仓 artifact（wxcount-common / wxcount-framework / wxcount-common-test），经 gitea2 maven
+             packages 发布；本地开发先 cd wxcount-java && ./build.py install 到 ~/.m2。
+             2026-09-03 0.1.9 → 0.1.10：wxcount-java 0.1.10 发版已把 kailash.version 对齐 0.1.12（其
+             parent dependencyManagement 旧钉 0.1.11，而 0.1.11 artifact 不在 m2/gitea——0.1.12 升级
+             遗漏的本行导致 kailash-engine（现 kailash-app）依赖收集断链）。
+             2026-11-25 0.4.0 → 0.4.1：mysql 插件接入 wxcount-common JdbcUrlParser（I2）；
+             merge origin/main 后随远端依赖升级 0.4.1 → 0.4.3（Jenkins upgrade job #52，0.4.3 含 JdbcUrlParser）。 -->
+        <wxcount.version>0.6.2</wxcount.version>
+        <!-- SpringDoc OpenAPI：kailash-app 导出 kailash-api.yaml（版本与 tangka-backend 父 pom 对齐）。 -->
+        <springdoc.version>3.0.3</springdoc.version>
+        <!-- OpenTelemetry Semantic Conventions：1.41.0 同时含 elasticsearch-java instrumentation 的
+             DbAttributes + OTEL_EVENT_NAME（照搬 example-app trick 注入版本）；kailash-app 显式消费
+             （spring-boot-starter-opentelemetry 的传递 semconv 已排除）。 -->
+        <opentelemetry-semconv.version>1.41.0</opentelemetry-semconv.version>
+        <!-- MinIO 数据面 + 管理面（9.x 起 admin client 拆独立 artifact，同一版本线）：minio/minio-admin 9.0.1
+             传递 okhttp 5.x，但其编译目标是 okhttp 4.x API（MediaType/HttpUrl 等 5.x 已移除）——与
+             wxcount-framework 同版本组合：排除传递 5.x、显式钉 okhttp 4.12.0。minio 插件 driver 消费。 -->
+        <minio.version>9.0.1</minio.version>
+        <okhttp.version>4.12.0</okhttp.version>
+        <!-- Jedis：redis 插件 driver 直操 Redis db index。钉 5.1.0——子模块既有显式钉版原样上收，
+             不改版本（spring-boot BOM 4.1.0 管理值更高，本行显式覆盖保持既有行为）。 -->
+        <jedis.version>5.1.0</jedis.version>
+        <!-- Nimbus JOSE+JWT：external 认证模式的 JWKS 验签 + 测试钥直签（M3-P2 Task 1，Ed25519/EdDSA）。
+             spring-boot-dependencies 4.1.0 BOM 不受管，钉 10.9——对齐家族先例 wxcount-iam-app
+             （wxcount-iam/pom 同版本；tangka 侧经 spring-security-oauth2-jose 传递生效的也是 10.9）。 -->
+        <nimbus-jose-jwt.version>10.9</nimbus-jose-jwt.version>
+        <!-- Google Tink：nimbus-jose-jwt 10.x 的 Ed25519Signer/Ed25519Verifier 硬依赖 Tink subtle API，
+             但其 pom 把 tink 声明为 optional（不传递）——缺失时 NoClassDefFoundError（wxcount-iam-app /
+             tangka-framework 同款先例注释）。版本对齐 nimbus 10.9 自测版本；exclusions 照抄先例
+             （Ed25519 路径不用 protobuf/gson，避免拖入重依赖与版本冲突）。 -->
+        <tink.version>1.16.0</tink.version>
+        <!-- RabbitMQ Management HTTP API client：rabbitmq 插件 driver 管理面。spring-boot BOM 4.1.0 只管理
+             amqp-client（5.30.0）不管 http-client（已核实 BOM pom），本行显式钉 5.7.0（当前最新线）。 -->
+        <rabbitmq-http-client.version>5.7.0</rabbitmq-http-client.version>
+        <!-- MCP Java SDK（kailash-app 内嵌 MCP server；2.0.1 起 servlet transport 并入 mcp-core） -->
+        <mcp.version>2.0.1</mcp.version>
+        <!-- swagger-annotations-jakarta：sdk DTO 的 @Schema 描述（经 OpenAPI 流入五语言生成 client docstring）。
+             必须用 jakarta 变体并钉在与 springdoc 3.0.3 传递的 swagger-core-jakarta 2.2.47 同版本——javax
+             变体（swagger-annotations 2.2.31）与 jakarta 变体 FQCN 相同（io.swagger.v3.oas.annotations.media.Schema），
+             双 jar 同类名在运行期互相遮蔽，且 2.2.31 缺 $dynamicRef()（springdoc 反射扫描 @Schema 会调用）→
+             KailashOpenApiSpecExportIT/KailashCodegenContextIT 抛 NoSuchMethodError（2026-09-16 实证）。 -->
+        <swagger-annotations-jakarta.version>2.2.47</swagger-annotations-jakarta.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <maven.compiler.source>${java.version}</maven.compiler.source>
+        <maven.compiler.target>${java.version}</maven.compiler.target>
+        <!-- 简易 UI 构建链开关（design §1.4 矩阵）：-Dkailash.ui.skip=true 关掉整条 UI 链——
+             kailash-web 的 codegen/pnpm/zip 与 kailash-app 的 zip 依赖 + unpack（后端纯 Java 迭代
+             的逃生门，产出无 UI 的 jar）。默认 false（全链构建，jar 含 UI）。
+             注意：本属性只供插件 <skip> 参数解析；kailash-app 的依赖/unpack 开关走 profile
+             activation（!kailash.ui.skip），其判定只看命令行 -D，不读本默认值。 -->
+        <kailash.ui.skip>false</kailash.ui.skip>
+        <!-- kailash-chrome 镜像名随版本单一源派生：0.11.0 即 .mvn/maven.config 的 -Drevision 行。
+             消费方 = SharedChromeContainer（relay IT + chrome 插件 IT，仅 IT——UT 不起 chrome 容器，
+             surefire 不注入）。本机 build-image.py 构建当前 revision 的镜像落本地 docker → IT 本地
+             命中（Testcontainers 默认本地优先）；本机未构建时自动拉 registry（已发版版本恒存在——
+             发版即推镜像；改 chrome Dockerfile 后须先 build-image.py 重建本地镜像，见 AGENTS.md）。
+             不设仓根 .env 指针键：指针与 revision 是两个事实源、靠人工同步必漂移（0.5.x 期间停在
+             0.4.2 且 registry 已清该 tag 的 2026-10-25 事故）。-D 命令行可覆盖（IDE 单跑 IT 用）。 -->
+        <KAILASH_CHROME_IMAGE>gitea2.wxcount.com/kailash/kailash-chrome:0.11.0</KAILASH_CHROME_IMAGE>
+    </properties>
+
+    <modules>
+        <module>kailash-sdk</module>
+        <module>kailash-agent-core</module>
+        <module>kailash-cdp-relay</module>
+        <module>kailash-test</module>
+        <module>clients</module>
+        <module>plugins</module>
+        <module>kailash-web</module>
+        <module>kailash-app</module>
+        <module>kailash-cdp-relay-app</module>
+        <module>kailash-agent</module>
+        <module>kailash-camellia</module>
+    </modules>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-dependencies</artifactId>
+                <version>${spring-boot.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <!-- wxcount-java 独立仓 artifact（见 properties 注释） -->
+            <dependency>
+                <groupId>com.wxcount</groupId>
+                <artifactId>wxcount-common</artifactId>
+                <version>${wxcount.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.wxcount</groupId>
+                <artifactId>wxcount-framework</artifactId>
+                <version>${wxcount.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.wxcount</groupId>
+                <artifactId>wxcount-common-test</artifactId>
+                <version>${wxcount.version}</version>
+            </dependency>
+            <!-- 反向 JSON-RPC 库（agent 通道改造，2026-11-19 起）——agent（JsonRpcClient）与引擎
+                 （JsonRpcServer，kailash-app 经 wxcount-framework 传递或显式声明）两消费方。 -->
+            <dependency>
+                <groupId>com.wxcount</groupId>
+                <artifactId>wxcount-ijsonrpc</artifactId>
+                <version>${wxcount.version}</version>
+            </dependency>
+            <!-- SpringDoc OpenAPI：统一管理版本（Jackson 3 支持，对齐 tangka-backend）。 -->
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
+                <version>${springdoc.version}</version>
+            </dependency>
+            <!-- swagger-annotations-jakarta：sdk DTO 的 @Schema 描述（经 OpenAPI 流入五语言生成 client docstring）。
+                 版本统一在父 pom dependencyManagement 管理（模块声明不带 version）——同 springdoc/spotbugs-annotations
+                 范式；jakarta 变体与 springdoc 3.0.3 的 swagger-core-jakarta 2.2.47 同线，不引入第二 FQCN 源。 -->
+            <dependency>
+                <groupId>io.swagger.core.v3</groupId>
+                <artifactId>swagger-annotations-jakarta</artifactId>
+                <version>${swagger-annotations-jakarta.version}</version>
+            </dependency>
+            <!-- RabbitMQ Management HTTP API client：版本统一在父 pom dependencyManagement 管理（模块声明
+                 不带 version）——同 springdoc/spotbugs-annotations 范式；BOM 不管本 artifact（见 properties 注释）。 -->
+            <dependency>
+                <groupId>com.rabbitmq</groupId>
+                <artifactId>http-client</artifactId>
+                <version>${rabbitmq-http-client.version}</version>
+            </dependency>
+            <!-- MCP Java SDK：kailash-app 内嵌 MCP server（streamable HTTP transport + 同步 server +
+                 Jackson 3 json 模块，同一 groupId 一条版本线）。版本统一在父 pom dependencyManagement 管理
+                 （模块声明不带 version）——同 springdoc/rabbitmq http-client 范式。 -->
+            <dependency>
+                <groupId>io.modelcontextprotocol.sdk</groupId>
+                <artifactId>mcp</artifactId>
+                <version>${mcp.version}</version>
+            </dependency>
+            <!-- SpotBugs annotations：源码 @SuppressFBWarnings 等注解（与 spotbugs engine 4.9.8 对齐）。 -->
+            <dependency>
+                <groupId>com.github.spotbugs</groupId>
+                <artifactId>spotbugs-annotations</artifactId>
+                <version>${spotbugs-annotations.version}</version>
+            </dependency>
+            <!-- OpenTelemetry Semantic Conventions（版本组合理由见 properties 注释）：kailash-app 消费。 -->
+            <dependency>
+                <groupId>io.opentelemetry.semconv</groupId>
+                <artifactId>opentelemetry-semconv</artifactId>
+                <version>${opentelemetry-semconv.version}</version>
+            </dependency>
+            <!-- MinIO + okhttp（版本组合理由见 properties 注释）：minio 插件 driver 消费。 -->
+            <dependency>
+                <groupId>io.minio</groupId>
+                <artifactId>minio</artifactId>
+                <version>${minio.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.minio</groupId>
+                <artifactId>minio-admin</artifactId>
+                <version>${minio.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.squareup.okhttp3</groupId>
+                <artifactId>okhttp</artifactId>
+                <version>${okhttp.version}</version>
+            </dependency>
+            <!-- Jedis（见 properties 注释）：redis 插件 driver 消费。 -->
+            <dependency>
+                <groupId>redis.clients</groupId>
+                <artifactId>jedis</artifactId>
+                <version>${jedis.version}</version>
+            </dependency>
+            <!-- Nimbus JOSE+JWT + Tink（版本/exclusions 理由见 properties 注释）：kailash-app external
+                 认证模式消费（JwksVerifier 验签 + IT 测试钥直签）。 -->
+            <dependency>
+                <groupId>com.nimbusds</groupId>
+                <artifactId>nimbus-jose-jwt</artifactId>
+                <version>${nimbus-jose-jwt.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.google.crypto.tink</groupId>
+                <artifactId>tink</artifactId>
+                <version>${tink.version}</version>
+                <exclusions>
+                    <exclusion>
+                        <groupId>com.google.protobuf</groupId>
+                        <artifactId>protobuf-java</artifactId>
+                    </exclusion>
+                    <exclusion>
+                        <groupId>com.google.code.gson</groupId>
+                        <artifactId>gson</artifactId>
+                    </exclusion>
+                </exclusions>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <version>${maven-compiler-plugin.version}</version>
+                    <configuration>
+                        <release>${java.version}</release>
+                        <encoding>UTF-8</encoding>
+                        <parameters>true</parameters>
+                        <!-- 显式声明 lombok annotation processor（maven-compiler-plugin 3.12+
+                             默认关闭 classpath 自动发现 SPI），对齐 wxcount-java/tangka-backend。 -->
+                        <annotationProcessorPaths>
+                            <path>
+                                <groupId>org.projectlombok</groupId>
+                                <artifactId>lombok</artifactId>
+                                <version>${lombok.version}</version>
+                            </path>
+                        </annotationProcessorPaths>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>com.diffplug.spotless</groupId>
+                    <artifactId>spotless-maven-plugin</artifactId>
+                    <version>${spotless.version}</version>
+                    <configuration>
+                        <java>
+                            <googleJavaFormat>
+                                <version>${google-java-format.version}</version>
+                                <style>GOOGLE</style>
+                            </googleJavaFormat>
+                            <removeUnusedImports/>
+                            <importOrder>
+                                <order>,\#</order>
+                            </importOrder>
+                            <!-- 启用 spotless:off/on 区段豁免：虚假断言检查器（wxinfra assertion）的行内
+                                 豁免契约要求「// fake-assert-allow:FAKE00X: <理由>」与违规语句同行，部分
+                                 verify 语句 + 理由整体超 100 列，GJF 重排会把理由挪离违规行、豁免失明——
+                                 这类行用 spotless:off/on 包住保持原样（GJF 列宽与行内豁免两契约并存的
+                                 唯一出路；须置于 <java> 内，root 级 toggleOffOn 不生效） -->
+                            <toggleOffOn>
+                                <off>// spotless:off</off>
+                                <on>// spotless:on</on>
+                            </toggleOffOn>
+                        </java>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-pmd-plugin</artifactId>
+                    <version>${pmd.version}</version>
+                    <configuration>
+                        <targetJdk>25</targetJdk>
+                        <rulesets>
+                            <ruleset>${session.executionRootDirectory}/config/pmd-rules.xml</ruleset>
+                        </rulesets>
+                        <printFailingErrors>true</printFailingErrors>
+                        <failOnViolation>true</failOnViolation>
+                        <failurePriority>5</failurePriority>
+                    </configuration>
+                    <executions>
+                        <execution>
+                            <goals>
+                                <goal>check</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+                <plugin>
+                    <groupId>com.github.spotbugs</groupId>
+                    <artifactId>spotbugs-maven-plugin</artifactId>
+                    <version>${spotbugs.version}</version>
+                    <configuration>
+                        <failOnError>true</failOnError>
+                        <maxAllowedViolations>0</maxAllowedViolations>
+                        <threshold>Low</threshold>
+                        <effort>Max</effort>
+                        <excludeFilterFile>${session.executionRootDirectory}/config/spotbugs-exclude.xml</excludeFilterFile>
+                        <!-- OpenJDK 25 LTS JVM bug 规避（G1/ZGC/C2 SIGSEGV），对齐 wxcount-java/tangka。 -->
+                        <jvmArgs>-XX:+UseSerialGC -XX:TieredStopAtLevel=1</jvmArgs>
+                    </configuration>
+                    <executions>
+                        <execution>
+                            <goals>
+                                <goal>check</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <version>${surefire.version}</version>
+                    <configuration>
+                        <!-- JaCoCo UT agent 注入（prepare-unit-agent 把 -javaagent 写入 surefireArgLine；
+                             @{} 迟求值——插件执行时才解析，propertyName 注入才生效） -->
+                        <argLine>@{surefireArgLine}</argLine>
+                        <!-- UT fork 并行度（属性化，默认 1=单 fork；调优结论见 docs/13） -->
+                        <forkCount>${ut.forkCount}</forkCount>
+                        <reuseForks>true</reuseForks>
+                        <!-- infra 镜像 tag 注入 UT fork JVM（值来自 properties-maven-plugin 读
+                             仓根 .env；ItInfraImages System.getenv 消费；-D 命令行可覆盖） -->
+                        <environmentVariables>
+                            <POSTGRES_IMAGE>${POSTGRES_IMAGE}</POSTGRES_IMAGE>
+                            <ELASTICSEARCH_IMAGE>${ELASTICSEARCH_IMAGE}</ELASTICSEARCH_IMAGE>
+                            <REDIS_IMAGE>${REDIS_IMAGE}</REDIS_IMAGE>
+                            <HATCHET_IMAGE>${HATCHET_IMAGE}</HATCHET_IMAGE>
+                            <MINIO_IMAGE>${MINIO_IMAGE}</MINIO_IMAGE>
+                            <MINIO_ROOT_USER>${MINIO_ROOT_USER}</MINIO_ROOT_USER>
+                            <MINIO_ROOT_PASSWORD>${MINIO_ROOT_PASSWORD}</MINIO_ROOT_PASSWORD>
+                            <MYSQL_IMAGE>${MYSQL_IMAGE}</MYSQL_IMAGE>
+                            <MYSQL_ROOT_PASSWORD>${MYSQL_ROOT_PASSWORD}</MYSQL_ROOT_PASSWORD>
+                            <MYSQL_9_IMAGE>${MYSQL_9_IMAGE}</MYSQL_9_IMAGE>
+                            <RABBITMQ_IMAGE>${RABBITMQ_IMAGE}</RABBITMQ_IMAGE>
+                            <RABBITMQ_DEFAULT_USER>${RABBITMQ_DEFAULT_USER}</RABBITMQ_DEFAULT_USER>
+                            <RABBITMQ_DEFAULT_PASSWORD>${RABBITMQ_DEFAULT_PASSWORD}</RABBITMQ_DEFAULT_PASSWORD>
+                        </environmentVariables>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-failsafe-plugin</artifactId>
+                    <version>${failsafe.version}</version>
+                    <configuration>
+                        <!-- JaCoCo IT agent 注入（prepare-integration-agent 把 -javaagent 写入 argLineIT） -->
+                        <argLine>@{argLineIT}</argLine>
+                        <!-- fork 号注入（2026-11-15 fork 隔离）：failsafe 对 systemPropertyVariables 里的
+                             字面 ${surefire.forkNumber} 占位符逐 fork 替换为 1..forkCount；$${...} 双写是
+                             防插值转义——Maven core 的第一次插值会把未定义的 ${surefire.forkNumber} 吃成
+                             空串（实证：单 $ 写法两 fork 均得空值），留给 failsafe 的必须是字面量。
+                             IT 侧按它分 meta DB/快照目录（kailash-it-meta-db.properties） -->
+                        <systemPropertyVariables>
+                            <surefire.forkNumber>$${surefire.forkNumber}</surefire.forkNumber>
+                            <!-- OTLP metrics 推送在 IT fork JVM 一律关闭（2026-11-16 根治形态）：IT 无
+                                 receiver，registry 活着即每 push 周期失败打 WARN+全栈。此前逐 context
+                                 补 properties（4 处文件/inlined）仍漏「fork JVM 首个 Spring context」一
+                                 条（#227-#229 每构建恰 1 条、PID 各异——micrometer 对重复错误日志去重，
+                                 实际失效 context 数被掩盖）。系统属性优先级高于一切 Spring 属性源，
+                                 fork 内所有 context 一律命中，替代全部逐类补丁 -->
+                            <management.otlp.metrics.export.enabled>false</management.otlp.metrics.export.enabled>
+                        </systemPropertyVariables>
+                        <!-- infra 镜像 tag 注入 IT fork JVM（同 surefire 注释）；
+                             MINIO_ROOT_* 为 SharedMinioContainer 静态初始化所需 root 凭证；
+                             MYSQL_ROOT_PASSWORD 为 SharedMysqlContainer 所需 root 凭证；
+                             RABBITMQ_* 为 SharedRabbitmqContainer 所需镜像 tag + 非 guest admin 凭证
+                             （ItRabbitmqContainer 静态初始化 requireEnv fail-fast；与 MYSQL_*/MINIO_* 同
+                             「镜像 env 双块注入」惯例——surefire 块同样携带，当前 UT 无 RABBITMQ_* 消费者，
+                             双块是惯例一致而非现实需要）；
+                             KAILASH_CHROME_IMAGE 为 SharedChromeContainer 所需 chrome 镜像名
+                             （值 = pom properties 的 revision 派生定义，非仓根 .env；kailash 专属
+                             镜像，仅 IT 消费——UT 不起 chrome 容器，surefire 不注入，是双块注入
+                             惯例的唯一例外） -->
+                        <environmentVariables>
+                            <POSTGRES_IMAGE>${POSTGRES_IMAGE}</POSTGRES_IMAGE>
+                            <ELASTICSEARCH_IMAGE>${ELASTICSEARCH_IMAGE}</ELASTICSEARCH_IMAGE>
+                            <REDIS_IMAGE>${REDIS_IMAGE}</REDIS_IMAGE>
+                            <HATCHET_IMAGE>${HATCHET_IMAGE}</HATCHET_IMAGE>
+                            <MINIO_IMAGE>${MINIO_IMAGE}</MINIO_IMAGE>
+                            <MINIO_ROOT_USER>${MINIO_ROOT_USER}</MINIO_ROOT_USER>
+                            <MINIO_ROOT_PASSWORD>${MINIO_ROOT_PASSWORD}</MINIO_ROOT_PASSWORD>
+                            <MYSQL_IMAGE>${MYSQL_IMAGE}</MYSQL_IMAGE>
+                            <MYSQL_ROOT_PASSWORD>${MYSQL_ROOT_PASSWORD}</MYSQL_ROOT_PASSWORD>
+                            <MYSQL_9_IMAGE>${MYSQL_9_IMAGE}</MYSQL_9_IMAGE>
+                            <RABBITMQ_IMAGE>${RABBITMQ_IMAGE}</RABBITMQ_IMAGE>
+                            <RABBITMQ_DEFAULT_USER>${RABBITMQ_DEFAULT_USER}</RABBITMQ_DEFAULT_USER>
+                            <RABBITMQ_DEFAULT_PASSWORD>${RABBITMQ_DEFAULT_PASSWORD}</RABBITMQ_DEFAULT_PASSWORD>
+                            <KAILASH_CHROME_IMAGE>${KAILASH_CHROME_IMAGE}</KAILASH_CHROME_IMAGE>
+                        </environmentVariables>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>build-helper-maven-plugin</artifactId>
+                    <version>${build-helper.version}</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>properties-maven-plugin</artifactId>
+                    <version>${properties-maven-plugin.version}</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>flatten-maven-plugin</artifactId>
+                    <version>${flatten-maven-plugin.version}</version>
+                    <configuration>
+                        <updatePomFile>true</updatePomFile>
+                        <flattenMode>resolveCiFriendliesOnly</flattenMode>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.springframework.boot</groupId>
+                    <artifactId>spring-boot-maven-plugin</artifactId>
+                    <version>${spring-boot.version}</version>
+                </plugin>
+                <!-- 契约版本治理（Task 9）：把 Kailash-Sdk-Version 注入每个 jar 的 MANIFEST.MF，
+                     供启动期版本对账（PluginManifestReader / KailashSpecRegistrar.versionReconcile）读取。
+                     版本语义：reactor 内 sdk 与 driver 同版本（同 reactor 版本对齐），故 driver 的
+                     ${project.version} 即「编译期 kailash-sdk 版本」。
+                     只作用于产出 jar 的模块；aggregator pom（packaging=pom）本就不跑 jar 插件，天然跳过。
+                     kailash-app 的可执行 fat jar 由 spring-boot repackage 重写 manifest（Main-Class/Start-Class
+                     归 PropertiesLauncher），此处的 manifestEntries 只落在 thin 主 jar 上，不影响 exec jar 启动布局。 -->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-jar-plugin</artifactId>
+                    <version>3.5.0</version>
+                    <configuration>
+                        <archive>
+                            <manifestEntries>
+                                <Kailash-Sdk-Version>${project.version}</Kailash-Sdk-Version>
+                            </manifestEntries>
+                        </archive>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>com.mycila</groupId>
+                    <artifactId>license-maven-plugin</artifactId>
+                    <version>${license-maven-plugin.version}</version>
+                </plugin>
+                <!-- 公开发布链（release profile 激活；计划 4 Task 2）。仅 profile 内声明，
+                     日常 install/deploy（gitea2）不受影响。
+                     - source/javadoc：Central 硬性要求，每个发布构件带 sources + javadoc jar；
+                       pom 聚合模块（plugins/client 五语言/web 等）两插件自动跳过（packaging=pom）。
+                     - javadoc doclint=reference + quiet：v1 曾设 none（v1 导出全剥注释→注释稀薄，
+                       缺 @param/@return 即失败）；2026-10-07 起改 reference——注释已成契约承载
+                       （647 处引用修复），{@link}/@throws 等引用正确性需要工具兜底；缺 @param/@return
+                       等格式检查仍关（保留「注释稀薄不失败」的意图）。
+                     - gpg：Central 要求全构件签名（~/.m2/pubring 按用户 GPG key；本地无 key
+                       验证用 -Dgpg.skip=true）。
+                     - central-publishing：deploy 阶段替换 maven-deploy-plugin，收集全 reactor
+                       构件打 bundle 上传 Central Portal。extensions=true 是官方接线方式
+                       （DeployLifecycleParticipant 借它接管 deploy 生命周期）。它不认
+                       maven.deploy.skip（六个 docker 交付模块的跳过标记）——不发 Central
+                       的模块显式 excludeArtifacts（2026-11-29 公开发布实证：漏排除的模块
+                       bundle 里无 sources/javadoc，Sona 校验拒收 deployment）。autoPublish=false：上传后进 Central Portal
+                       Deployments 页人工 review/publish（首发人工把关，出问题可 Drop 重传）。 -->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-source-plugin</artifactId>
+                    <version>${maven-source-plugin.version}</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-javadoc-plugin</artifactId>
+                    <version>${maven-javadoc-plugin.version}</version>
+                    <configuration>
+                        <doclint>reference</doclint>
+                        <quiet>true</quiet>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-gpg-plugin</artifactId>
+                    <version>${maven-gpg-plugin.version}</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.sonatype.central</groupId>
+                    <artifactId>central-publishing-maven-plugin</artifactId>
+                    <version>${central-publishing-maven-plugin.version}</version>
+                    <configuration>
+                        <!-- 凭证 id：~/.m2/settings.xml 的 <server><id>central</id>
+                             （Central Portal user token，见计划 0 前置清单第 2 项）。 -->
+                        <publishingServerId>central</publishingServerId>
+                        <autoPublish>false</autoPublish>
+                        <excludeArtifacts>
+                            <excludeArtifact>kailash-app</excludeArtifact>
+                            <excludeArtifact>kailash-web</excludeArtifact>
+                            <excludeArtifact>kailash-camellia</excludeArtifact>
+                            <excludeArtifact>kailash-cdp-relay-app</excludeArtifact>
+                            <excludeArtifact>kailash-agent-core</excludeArtifact>
+                            <excludeArtifact>kailash-agent</excludeArtifact>
+                            <!-- demo 是外部插件开发示例，源码随仓库分发，不发布 Maven 构件。 -->
+                            <excludeArtifact>kailash-plugin-demo-sdk</excludeArtifact>
+                            <excludeArtifact>kailash-plugin-demo-driver</excludeArtifact>
+                            <!-- 五语言 client 的 Maven 模块仅承载 codegen；实际包走 pypi/npm/cargo。 -->
+                            <excludeArtifact>kailash-client-python</excludeArtifact>
+                            <excludeArtifact>kailash-client-typescript</excludeArtifact>
+                            <excludeArtifact>kailash-client-javascript</excludeArtifact>
+                            <excludeArtifact>kailash-client-rust</excludeArtifact>
+                            <excludeArtifact>kailash-client-go</excludeArtifact>
+                        </excludeArtifacts>
+                    </configuration>
+                </plugin>
+                <!-- PIT 变异测试（仅 check profile 直调 goal 激活，无 execution 绑定——日常
+                     install/verify 不跑；门禁模式：mutationThreshold 钉死得分下限，低于即
+                     BUILD FAILURE 进 exit code，由 check.py pitest 步骤消费）。scope 用
+                     targetClasses 限定五个核心服务类。 -->
+                <plugin>
+                    <groupId>org.pitest</groupId>
+                    <artifactId>pitest-maven</artifactId>
+                    <version>${pitest-maven.version}</version>
+                    <dependencies>
+                        <!-- JUnit Jupiter（Spring Boot 4 → JUnit 6）测试引擎接入 pitest -->
+                        <dependency>
+                            <groupId>org.pitest</groupId>
+                            <artifactId>pitest-junit5-plugin</artifactId>
+                            <version>${pitest-junit5-plugin.version}</version>
+                        </dependency>
+                    </dependencies>
+                    <configuration>
+                        <targetClasses>
+                            <param>com.wxcount.kailash.engine.slot.service.SlotService</param>
+                            <param>com.wxcount.kailash.engine.slot.service.SlotRequestAssembler</param>
+                            <param>com.wxcount.kailash.engine.slot.pool.InstanceService</param>
+                            <param>com.wxcount.kailash.engine.slot.facade.SlotFacade</param>
+                            <param>com.wxcount.kailash.engine.slot.facade.CategoryFacade</param>
+                        </targetClasses>
+                        <!-- 变异分析只消费纯 UT：IT（failsafe 域，infra/真容器依赖）与
+                             @SpringBootTest 上下文冒烟（pitest minion 环境下起不来）排除。 -->
+                        <excludedTestClasses>
+                            <param>*IT</param>
+                            <param>com.wxcount.kailash.engine.EngineContextLoadsTest</param>
+                        </excludedTestClasses>
+                        <timestampedReports>false</timestampedReports>
+                        <!-- 变异并行度（2026-11-16 CI Check 段提速）：excludedTestClasses 已排 IT 与
+                             SpringBootTest 冒烟——被变异消费的全是纯 UT（无容器无 Spring context），
+                             多线程互不共享状态；默认 1 时 CI 单线程跑满 3:25，4 线程 2:15，CI 12 核
+                             提至 8（threads 按 CPU 核数是 pitest 官方建议） -->
+                        <threads>8</threads>
+                        <outputFormats>
+                            <param>XML</param>
+                            <param>HTML</param>
+                        </outputFormats>
+                        <!-- 变异得分门禁（Task 7f）：值贴 49 枚幸存变异体逐枚补边界断言修复后的实测分
+                             （2026-09-14 实测 93%——PIT 报告口径四舍五入，detected 235/253=92.9%；
+                             18 枚 NO_COVERAGE 是 probe*/findSlotOrThrow 等只读路径，UT 域不覆盖、
+                             归 IT/e2e 面，把得分上限压在 93）。PIT 按整数分比较（score < threshold 即
+                             BUILD FAILURE）：94 已实证必红（负例），93 绿——任何一枚新增幸存/失测
+                             变异体都会把整数分压到 92 触发门禁。2026-10-23 SlotService 重构外提
+                             SlotRequestAssembler 纳入 targetClasses（翻译方法回归变异验证）；分母
+                             变化，基线数字待全量门禁放行补跑后更新。 -->
+                        <mutationThreshold>93</mutationThreshold>
+                        <verbose>false</verbose>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+
+        <plugins>
+            <!-- JaCoCo 覆盖率（设计见 properties 注释）：UT/IT 双 agent + ut/it/merged 三报告。
+                 无 excludes：唯一生成代码模块 kailash-client-java 已整模块 jacoco.skip（其 pom 注释），
+                 其余模块无生成源码。 -->
+            <plugin>
+                <groupId>org.jacoco</groupId>
+                <artifactId>jacoco-maven-plugin</artifactId>
+                <version>${jacoco.version}</version>
+                <executions>
+                    <!-- UT 覆盖率：mvn test 时收集 -->
+                    <execution>
+                        <id>prepare-unit-agent</id>
+                        <goals><goal>prepare-agent</goal></goals>
+                        <configuration>
+                            <propertyName>surefireArgLine</propertyName>
+                            <destFile>${project.build.directory}/jacoco-ut.exec</destFile>
+                        </configuration>
+                    </execution>
+                    <!-- UT 覆盖率报告（ut-only 参考，门禁不认） -->
+                    <execution>
+                        <id>report-unit</id>
+                        <goals><goal>report</goal></goals>
+                        <configuration>
+                            <dataFile>${project.build.directory}/jacoco-ut.exec</dataFile>
+                            <outputDirectory>${project.reporting.outputDirectory}/jacoco-ut</outputDirectory>
+                        </configuration>
+                    </execution>
+                    <!-- IT 覆盖率：pre-integration-test 启动 agent -->
+                    <execution>
+                        <id>prepare-integration-agent</id>
+                        <phase>pre-integration-test</phase>
+                        <goals><goal>prepare-agent</goal></goals>
+                        <configuration>
+                            <propertyName>argLineIT</propertyName>
+                            <destFile>${project.build.directory}/jacoco-it.exec</destFile>
+                            <append>true</append>
+                        </configuration>
+                    </execution>
+                    <!-- IT 覆盖率报告（it-only 参考，门禁不认） -->
+                    <execution>
+                        <id>report-integration</id>
+                        <phase>post-integration-test</phase>
+                        <goals><goal>report</goal></goals>
+                        <configuration>
+                            <dataFile>${project.build.directory}/jacoco-it.exec</dataFile>
+                            <outputDirectory>${project.reporting.outputDirectory}/jacoco-it</outputDirectory>
+                        </configuration>
+                    </execution>
+                    <!-- 合并 UT+IT exec -->
+                    <execution>
+                        <id>merge-unit-it</id>
+                        <phase>verify</phase>
+                        <goals><goal>merge</goal></goals>
+                        <configuration>
+                            <fileSets>
+                                <fileSet>
+                                    <directory>${project.build.directory}</directory>
+                                    <includes>
+                                        <include>jacoco-ut.exec</include>
+                                        <include>jacoco-it.exec</include>
+                                    </includes>
+                                </fileSet>
+                            </fileSets>
+                            <destFile>${project.build.directory}/jacoco-merged.exec</destFile>
+                        </configuration>
+                    </execution>
+                    <!-- merged 报告（XML/HTML/CSV，门禁口径） -->
+                    <execution>
+                        <id>report-merged</id>
+                        <phase>verify</phase>
+                        <goals><goal>report</goal></goals>
+                        <configuration>
+                            <dataFile>${project.build.directory}/jacoco-merged.exec</dataFile>
+                            <outputDirectory>${project.reporting.outputDirectory}/jacoco-merged</outputDirectory>
+                        </configuration>
+                    </execution>
+                    <!-- 覆盖率门禁：每模块 BUNDLE INSTRUCTION ≥0.85（UT+IT merged）。
+                         阈值与 build_tasks.py COVERAGE_MIN_PCT=85.0 同值——改动同步。
+                         skipTests 时无 exec data，check-coverage 跳过（静态分析场景不需要覆盖率门禁）。 -->
+                    <execution>
+                        <id>check-coverage</id>
+                        <phase>verify</phase>
+                        <goals><goal>check</goal></goals>
+                        <configuration>
+                            <skip>${skipTests}</skip>
+                            <dataFile>${project.build.directory}/jacoco-merged.exec</dataFile>
+                            <rules>
+                                <rule>
+                                    <element>BUNDLE</element>
+                                    <limits>
+                                        <limit>
+                                            <counter>INSTRUCTION</counter>
+                                            <value>COVEREDRATIO</value>
+                                            <minimum>0.85</minimum>
+                                        </limit>
+                                    </limits>
+                                </rule>
+                            </rules>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>com.diffplug.spotless</groupId>
+                <artifactId>spotless-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <phase>process-sources</phase>
+                        <goals>
+                            <goal>apply</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- 读仓根 .env（infra 镜像 tag）入 project properties，供 surefire/failsafe
+                 environmentVariables 注入 fork JVM——mvn 直跑无需 build.py 注入（2026-08-24 mvn 原生化）。
+                 .env 入 git 必存在，quiet 默认 false：缺失即构建报错（fail-fast）。 -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>properties-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>read-dotenv</id>
+                        <phase>initialize</phase>
+                        <goals>
+                            <goal>read-project-properties</goal>
+                        </goals>
+                        <configuration>
+                            <files>
+                                <file>${maven.multiModuleProjectDirectory}/.env</file>
+                            </files>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- CI-friendly versions（2026-08-30 版本单一源化）：全模块版本 = 0.11.0，
+                 单一源是 .mvn/maven.config 的 -Drevision 行（裸 mvn/mvnd/mvnw 均自动读取）。
+                 flatten 在 install/deploy 时把 0.11.0 解析为真版本写入发布/安装的 pom——
+                 缺它下游（code 仓）解析到字面 0.11.0 无法构建。版本递增见 publish.py。 -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>flatten-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>flatten</id>
+                        <phase>process-resources</phase>
+                        <goals>
+                            <goal>flatten</goal>
+                        </goals>
+                    </execution>
+                    <execution>
+                        <id>flatten.clean</id>
+                        <phase>clean</phase>
+                        <goals>
+                            <goal>clean</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>com.mycila</groupId>
+                <artifactId>license-maven-plugin</artifactId>
+                <configuration>
+                    <licenseSets>
+                        <licenseSet>
+                            <header>${maven.multiModuleProjectDirectory}/license-header.txt</header>
+                            <includes>
+                                <include>**/*.java</include>
+                                <include>**/*.xml</include>
+                                <include>**/*.py</include>
+                                <include>**/*.yml</include>
+                                <include>**/*.properties</include>
+                                <include>**/*.ts</include>
+                                <include>**/*.vue</include>
+                                <include>**/*.rs</include>
+                                <include>**/*.go</include>
+                                <include>**/*.sh</include>
+                                <include>**/*.js</include>
+                                <include>**/*.css</include>
+                            </includes>
+                            <excludes>
+                                <exclude>**/target/**</exclude>
+                                <!-- examples = 嵌套 submodule（kailash/examples 独立仓）：示例工程自带
+                                     venv/fixtures/依赖树（dify 的 .venv joblib 非 UTF-8 文件、peertube 的
+                                     .ts 二进制 fixture 均实证炸过 license 读取），整目录不属本仓 header 管辖 -->
+                                <exclude>examples/**</exclude>
+                                <!-- venv 两种命名并列（examples 外本仓若有本地 venv 同样不扫）：
+                                     uv 缺省名 .venv 与普通 venv -->
+                                <exclude>**/venv/**</exclude>
+                                <exclude>**/.venv/**</exclude>
+                                <!-- docs-site 全家（mkdocs 文档站点，2026-10-12 某次会话产物，untracked）：
+                                     mkdocs.yml 配置、docs-site/ 源、docs-site-dist/ 构建产物、docs-site-venv/
+                                     本地 venv——文档生成设施非仓源码，同 venv 惯例不扫 -->
+                                <exclude>mkdocs.yml</exclude>
+                                <exclude>docs-site/**</exclude>
+                                <exclude>docs-site-dist/**</exclude>
+                                <exclude>docs-site-venv/**</exclude>
+                                <!-- tools/（2026-10-04 仓自足 env.py 产物：chromium/agent-browser/chisel
+                                     三工具，gitignored）——第三方自带文件（chromium resources 的 .js 等），
+                                     非本仓源码，不属 header 管辖（同 venv 排除逻辑） -->
+                                <exclude>**/tools/**</exclude>
+                                <!-- tunnel-client/stage/（2026-12-14 计划 D Task 2 起：构建工具下载/解压
+                                     缓存，gitignored——Go 工具链解压树、nfpm/zapp/resvg/rsrc 二进制）。
+                                     第三方物非本仓源码，同 tools/ 排除逻辑；精确路径不放大豁免面。
+                                     不排除时 license:check 扫进 Go 源码树 1.1 万文件，31 个
+                                     Missing header 即红（2026-12-14 全量 check 实证） -->
+                                <exclude>tunnel-client/stage/**</exclude>
+                                <!-- env.py：四仓统一模板（wxcount-java/qc/code 逐字节一致，wxinfra/tests
+                                     模板一致性测试钉住）——他仓同款无本仓 license 头，加头即破四仓字节一致。
+                                     2026-11-21 加 forks/hatchet/env.py（fork 发布资产，kailash/env.py
+                                     的逐字节拷贝，同样无头）——精确路径而非 **/env.py：不放大豁免面，
+                                     未来别处新建的 env.py 仍受头检查管辖 -->
+                                <exclude>env.py</exclude>
+                                <exclude>forks/hatchet/env.py</exclude>
+                                <exclude>**/dist/**</exclude>
+                                <exclude>**/build/**</exclude>
+                                <exclude>**/__pycache__/**</exclude>
+                                <!-- kailash-web（前端工程）：pnpm 依赖树/lockfile/codegen 产物
+                                     是生成物或第三方物，license check 不适用（手写源码 = src/ + tests/）。 -->
+                                <exclude>**/node_modules/**</exclude>
+                                <exclude>**/pnpm-lock.yaml</exclude>
+                                <exclude>**/src/api/generated/**</exclude>
+                                <!-- kailash-client-python：openapi-generator 全量生成包（api+models+支撑件）
+                                     与测试设施是生成物/测试物，license check 不适用（同 src/api/generated 排除逻辑）。
+                                     路径相对于模块 basedir（license 插件从模块根解析）。 -->
+                                <exclude>kailash_client/generated/**</exclude>
+                                <exclude>tests/**</exclude>
+                                <!-- mixed-topology/runtime/（混合拓扑套件的运行时生成目录，gitignored）：
+                                     fixtures 每轮随机生成 agent.yml（含随机凭证）——gitignored 的
+                                     运行时产物非仓源码，同 venv/tools 排除逻辑 -->
+                                <exclude>mixed-topology/runtime/**</exclude>
+                                <!-- .m2check/（本机 maven 本地库副本，gitignored 构建残留）：
+                                     resolver 缓存文件的非 UTF-8/二进制内容会炸 license 读取
+                                     （2026-10-16 build-image 实证 3 个缓存文件致红），
+                                     缓存重建即复发——同 venv/tools 排除逻辑 -->
+                                <exclude>**/.m2check/**</exclude>
+                                <!-- 六语言 client 保持 MIT（2026-10-12 BSL 换证）：client 目录的头由
+                                     各 client pom 的 licenseSets 覆盖（license-header-mit.txt）管辖，
+                                     根模块（basedir=仓根）扫描不碰——2026-10-24 起六 client 收拢进
+                                     clients/ 子目录，排除模式同步加 clients/ 段 -->
+                                <exclude>clients/kailash-client-*/**</exclude>
+                                <!-- .superpowers/ = SDD 等工具链的工作区快照与台账目录（gitignored scratch，
+                                     非源码）——快照里是带旧证头的基线副本，不排除会被扫成 header 不匹配
+                                     （2026-10-21 BSL 换证执行期实证 build.py 红），同 .m2check 排除逻辑 -->
+                                <exclude>**/.superpowers/**</exclude>
+                            </excludes>
+                        </licenseSet>
+                    </licenseSets>
+                    <mapping>
+                        <vue>XML_STYLE</vue>
+                    </mapping>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>check</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+    <!-- 静态分析 profile：check.py 调用时激活（mvn verify -Pcheck） -->
+    <profiles>
+        <profile>
+            <id>check</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-pmd-plugin</artifactId>
+                    </plugin>
+                    <plugin>
+                        <groupId>com.github.spotbugs</groupId>
+                        <artifactId>spotbugs-maven-plugin</artifactId>
+                    </plugin>
+                    <plugin>
+                        <groupId>com.diffplug.spotless</groupId>
+                        <artifactId>spotless-maven-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <goals>
+                                    <goal>check</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <!-- PIT：进 profile 仅为随 check profile 激活 pluginManagement 配置；
+                         无 execution 绑定，mvn verify 不触发——由 check.py 直调
+                         org.pitest:pitest-maven:mutationCoverage（门禁模式：mutationThreshold
+                         见 pluginManagement，低于下限即 BUILD FAILURE）。 -->
+                    <plugin>
+                        <groupId>org.pitest</groupId>
+                        <artifactId>pitest-maven</artifactId>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+
+        <!-- 公开发布 profile（计划 4 Task 2；父 pom 定义、全模块继承，-Prelease 激活）：
+             package 阶段逐模块产 sources/javadoc jar + verify 阶段 GPG 签名；deploy 阶段由
+             central-publishing 接管（bundle 上传 Central Portal，见 pluginManagement 注释）。
+             日常 gitea2 发布（publish.py 默认 target）不激活本 profile，deploy 行为不变。
+             本地无 GPG key 验证：mvn -Prelease package -DskipTests -Dgpg.skip=true。 -->
+        <profile>
+            <id>release</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-source-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>attach-sources</id>
+                                <goals>
+                                    <goal>jar-no-fork</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-javadoc-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>attach-javadocs</id>
+                                <goals>
+                                    <goal>jar</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-gpg-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>sign-artifacts</id>
+                                <phase>verify</phase>
+                                <goals>
+                                    <goal>sign</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <!-- extensions=true 必须在 build/plugins 声明处（pluginManagement 里的不生效）；
+                         版本与配置走 pluginManagement。 -->
+                    <plugin>
+                        <groupId>org.sonatype.central</groupId>
+                        <artifactId>central-publishing-maven-plugin</artifactId>
+                        <extensions>true</extensions>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+
+    <!-- 仓库与插件仓库（2026-08-24 mvn 原生化：自 .mvn/settings.xml 迁入。删除 -s 覆盖后
+         ~/.m2/settings.xml 只留密钥；公共依赖 aliyun 优先、super-pom central 兜底——aliyun 挂了回落官方源。
+         gitea 仓 id 与 distributionManagement 及 user settings 的 server id 一致，读写认证共用。
+         2026-10-13 gitea 提到首位：Maven 按声明顺序逐仓尝试，aliyun-graalvm 对其代理范围外的坐标返回
+         401（不是 404），401 属致命错误、中断后续仓库尝试——gitea 排它后面时 com.wxcount 依赖
+         永远轮不到 gitea 解析（实证：wxcount-java CI 解析 kailash-* 五件全 401 红，本仓同款隐患）。 -->
+    <repositories>
+        <repository>
+            <id>gitea</id>
+            <url>https://gitea2.wxcount.com/api/packages/public/maven</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+        <repository>
+            <id>aliyun-public</id>
+            <url>https://maven.aliyun.com/repository/public</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+        <repository>
+            <id>aliyun-spring</id>
+            <url>https://maven.aliyun.com/repository/spring</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+        <repository>
+            <id>aliyun-graalvm</id>
+            <url>https://maven.aliyun.com/repository/graalvm</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+    </repositories>
+    <pluginRepositories>
+        <pluginRepository>
+            <id>aliyun-public</id>
+            <url>https://maven.aliyun.com/repository/public</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </pluginRepository>
+        <pluginRepository>
+            <id>aliyun-spring-plugin</id>
+            <url>https://maven.aliyun.com/repository/spring-plugin</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </pluginRepository>
+        <pluginRepository>
+            <id>aliyun-graalvm</id>
+            <url>https://maven.aliyun.com/repository/graalvm</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </pluginRepository>
+    </pluginRepositories>
+
+    <distributionManagement>
+        <repository>
+            <id>gitea</id>
+            <url>https://gitea2.wxcount.com/api/packages/public/maven</url>
+        </repository>
+        <snapshotRepository>
+            <id>gitea</id>
+            <url>https://gitea2.wxcount.com/api/packages/public/maven</url>
+        </snapshotRepository>
+    </distributionManagement>
+
+</project>

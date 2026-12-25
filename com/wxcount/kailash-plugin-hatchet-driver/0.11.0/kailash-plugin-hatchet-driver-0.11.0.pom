@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-plugin-hatchet</artifactId>
+        <version>0.11.0</version>
+    </parent>
+
+    <artifactId>kailash-plugin-hatchet-driver</artifactId>
+    <name>kailash-plugin-hatchet-driver</name>
+    <description>hatchet plugin runtime (HatchetSlotDriver per-instance admin client/meta-pg pool + HatchetAdminClient + wiring classes, package com.wxcount.kailash.plugin.hatchet.driver; admin endpoint trio in package com.wxcount.kailash.plugin.hatchet.admin) — implements the kailash-sdk SlotDriver SPI (tenant/token slot lifecycle; instance pool 2026-09-03: hatchet engine from registered instances, containers only in src/it)</description>
+
+    <dependencies>
+        <!-- kailash-sdk test-jar（tests classifier）：driver 契约 harness（DriverContractHarness/SequenceRecorder/
+             TwoPhaseSequence，kailash-sdk src/test 的 com.wxcount.kailash.sdk.test.harness 包）——L2 契约 IT
+             （HatchetDriverContractIT）与 L3 smoke（HatchetSlotDriverIT 的 BPP 接线）共用同一份「19 方法两阶段
+             调用序列」定义。test-jar 的 test-scope 依赖不传递，junit-jupiter/spring-boot-test 消费方自声明（本 pom 经
+             spring-boot-starter-test 已有）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-sdk</artifactId>
+            <version>${project.version}</version>
+            <classifier>tests</classifier>
+            <scope>test</scope>
+        </dependency>
+        <!-- hatchet DTO 契约（同插件 sdk 子模块）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-plugin-hatchet-sdk</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- wxcount-common：异常基类、ErrorCode。版本由父 pom
+             dependencyManagement 统一管控。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-common</artifactId>
+        </dependency>
+        <!-- wxcount-hatchet：hatchet SDK 封装（tenant/token mint、管理面 REST/gRPC 客户端）。独立仓 artifact，
+             父 pom dependencyManagement 未管控（仅管控 wxcount-common/wxcount-framework/wxcount-common-test），故显式写 ${wxcount.version}。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-hatchet</artifactId>
+            <version>${wxcount.version}</version>
+        </dependency>
+        <!-- Testcontainers：IT 设施（src/it 的 SharedHatchetContainer/HatchetMetaPgContainer 起真 hatchet 引擎
+             + meta PG 并注册进实例池）——实例池迁移（2026-09-03 Task 14 注入形态收编）后生产不自起容器（hatchet 来自注册
+             实例），scope 收敛 test。artifactId 用旧式 testcontainers-<name>（与 tangka 各模块一致，BOM 管版本）。
+             testcontainers-postgresql：HatchetMetaPgContainer 的 PostgreSQLContainer 所在。 -->
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers-postgresql</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- PostgreSQL JDBC 驱动：driver 的 per-instance meta PG 连接池（soft-delete 清理/admin 软删 SQL）运行期
+             需真驱动（原经 compile 域 testcontainers 传递，scope 收敛后显式声明）。版本由 spring-boot-dependencies BOM 管理。 -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+        </dependency>
+        <!-- spring-boot-starter-web：admin endpoint（AdminController）的 Spring MVC 注解（@RestController/
+             @DeleteMapping/ResponseEntity 等）所在；同时传递 spring-boot-starter（装配类的 @AutoConfiguration/
+             @ConditionalOnClass/@Bean 注解所在）。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        <!-- springdoc-openapi：admin endpoint 的 swagger 注解（@Tag/@Operation）所在，供 OpenAPI spec 导出。
+             版本由父 pom dependencyManagement 管控。 -->
+        <dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
+        </dependency>
+        <!-- HikariCP：driver 的 per-instance meta PG 连接池（productionMetaPgPool）+ src/it 的
+             HatchetMetaPgContainer 用 HikariDataSource 连接池。版本由 BOM 管理。 -->
+        <dependency>
+            <groupId>com.zaxxer</groupId>
+            <artifactId>HikariCP</artifactId>
+        </dependency>
+
+        <!-- Lombok / SpotBugs 注解：driver 用 @Slf4j / @SuppressFBWarnings。provided scope 不传递，插件需自声明。 -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.github.spotbugs</groupId>
+            <artifactId>spotbugs-annotations</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- Test：统一五件——kailash-app + kailash-test + spring-boot-starter-test + testcontainers-junit-jupiter + wxcount-common-test -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-app</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-test</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers-junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- wxcount-common-test：ItInfraImages（infra 镜像 tag 单一源，src/it 共享容器镜像）。
+             版本由父 pom dependencyManagement 统一管控（${wxcount.version}）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-common-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- surefire：只跑 *Test（*IT 由 failsafe 在 integration-test 阶段跑）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.class</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*IT.class</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+            <!-- build-helper：将 src/it/java 加入测试源码路径（IT 与生产源码分离）。 -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>build-helper-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>add-integration-test-source</id>
+                        <phase>generate-test-sources</phase>
+                        <goals>
+                            <goal>add-test-source</goal>
+                        </goals>
+                        <configuration>
+                            <sources>
+                                <source>${project.basedir}/src/it/java</source>
+                            </sources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- Failsafe：forkCount 经 ${it.forkCount} 属性化；reuseForks=false（每测试类独立 JVM，
+                 与 engine/app 一致——Shared 容器单例跨类复用靠进程级单例，不靠 JVM 复用）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-failsafe-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*IT.class</include>
+                    </includes>
+                    <forkCount>${it.forkCount}</forkCount>
+                    <reuseForks>${it.reuseForks}</reuseForks>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>integration-test</goal>
+                            <goal>verify</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

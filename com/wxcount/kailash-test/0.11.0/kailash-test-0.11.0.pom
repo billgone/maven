@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-parent</artifactId>
+        <version>0.11.0</version>
+    </parent>
+
+    <artifactId>kailash-test</artifactId>
+    <name>kailash-test</name>
+    <description>Kailash Test - test infrastructure module (IT fixtures / shared test base classes), reused with test scope by kailash-app and all kailash-plugin-*</description>
+
+    <properties>
+        <!-- 测试设施 jar（boot fixture / IT 基类 / fixtures），不参与覆盖率度量（agent/报告/门禁
+             全部跳过）：其类被别模块 IT 消费但 JaCoCo 只报各模块自己的类，纳入度量永远 0%。
+             设计决议 kailash/docs/superpowers/specs/2026-09-10-kailash-ut-coverage-design.md §2。 -->
+        <jacoco.skip>true</jacoco.skip>
+    </properties>
+
+    <dependencies>
+        <!-- kailash-sdk 契约层：测试 fixture 面向 SDK 接口/DTO 写断言。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-sdk</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- kailash-agent-core：IT 基座的内嵌 agent 内核组件装配面（agent-only C2 Task 4 下沉）——
+             AgentKernel/AgentDriverRegistry/AgentStripeExecutor/FileSystemSnapshotStore/
+             LocalAgentInstanceCatalog 的类型可见性。依赖方向与 kailash-app 同向（app 亦 compile 依赖
+             agent-core）；kailash-test 仍不依赖 kailash-app（永不依赖 engine——测试设施只面向 sdk/agent-core 契约）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-agent-core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- spring-boot-starter-test：测试设施基础（JUnit5/AssertJ/Mockito）。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+        </dependency>
+        <!-- spring-boot-starter-web + spring-boot-starter-webmvc-test：REST IT fixture 用
+             （@WebMvcTest 切片驱动 controller 契约测试）。webmvc-test starter 传递 spring-boot-starter-test，
+             此处显式声明 starter-test 是为非 web 切片 fixture 也能用。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webmvc-test</artifactId>
+        </dependency>
+        <!-- JdbcTemplate：AbstractKailashRestIT 清表用（meta DB 测试隔离）。运行期与被测 DataSource 同池
+             （消费方 classpath 的 spring-boot-starter-data-jpa 传递 spring-jdbc），此处仅补编译期可见性。 -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-jdbc</artifactId>
+        </dependency>
+        <!-- Nimbus JOSE+JWT + Tink：external 模式测试基建（wxcount-iam M3-P2 Task 4（docs/superpowers/plans/2026-09-21-wxcount-iam-m3p2-external-mode.md））——ExternalAuthTestSupport 的
+             Ed25519 测试钥生成与 token 直签（tink 是 nimbus 10.x Ed25519Signer 的硬依赖 optional 传递，
+             与 kailash-app 侧 JwksVerifier 同款处理）；JWKS 序列化同经 nimbus。版本/exclusions 由父 pom
+             dependencyManagement 统一管理。 -->
+        <dependency>
+            <groupId>com.nimbusds</groupId>
+            <artifactId>nimbus-jose-jwt</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.google.crypto.tink</groupId>
+            <artifactId>tink</artifactId>
+        </dependency>
+        <!-- SpotBugs 注解：源码使用 @SuppressFBWarnings 抑制已评估过的 SpotBugs 警告 -->
+        <dependency>
+            <groupId>com.github.spotbugs</groupId>
+            <artifactId>spotbugs-annotations</artifactId>
+            <scope>provided</scope>
+        </dependency>
+        <!-- spring-boot-http-client（compile）+ spring-boot-restclient（compile）：Boot 4 模块拆分后
+             ClientHttpRequestFactoryBuilder / RestTemplateBuilder 分别归属这两模块，且 starter-web/webmvc-test
+             均不传递。restclient 是 AbstractKailashRestIT 的 Bearer client 派生源（external 模式基建，
+             M3-P2 Task 4（docs/superpowers/plans/2026-09-21-wxcount-iam-m3p2-external-mode.md））——RestTemplateBuilder 的类型签名面引用 http-client 的 ClientHttpRequestFactoryBuilder，
+             故 http-client 亦须 compile（此前 test scope 仅供自有 UT 的 TestRestTemplate 打桩）。
+             kailash-test 自有 UT 直接 new TestRestTemplate() 打桩 HTTP 服务时运行期同样需要。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-http-client</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-restclient</artifactId>
+        </dependency>
+    </dependencies>
+
+</project>

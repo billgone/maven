@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-plugin-mysql</artifactId>
+        <version>0.11.0</version>
+    </parent>
+
+    <artifactId>kailash-plugin-mysql-sdk</artifactId>
+    <name>kailash-plugin-mysql-sdk</name>
+    <description>mysql plugin DTO contract (MysqlSlotSpec/MysqlSeedSpec/MysqlSpecModule, package com.wxcount.kailash.plugin.mysql) — consumers only need this jar to construct/deserialize mysql specs, with zero Spring/container dependencies</description>
+
+    <dependencies>
+        <!-- kailash-sdk 契约层：SlotSpec/SeedSpec 基类 + SpecModule SPI。jackson 注解/databind 与
+             jakarta.validation-api 经 kailash-sdk → wxcount-common 传递就位，无需显式声明。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-sdk</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+
+        <!-- Test -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- assertj：版本由父 pom spring-boot-dependencies BOM 管理，与 kailash-sdk 范式一致。 -->
+        <dependency>
+            <groupId>org.assertj</groupId>
+            <artifactId>assertj-core</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- Hibernate Validator + EL：MysqlSlotSpecValidationTest 用 Validation.buildDefaultValidatorFactory()
+             验证 @NotBlank/@Valid 行为。spring-boot-starter-validation 传递 hibernate-validator +
+             glassfish-expressly（EL 实现）。版本由父 pom spring-boot-dependencies BOM 管理。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>

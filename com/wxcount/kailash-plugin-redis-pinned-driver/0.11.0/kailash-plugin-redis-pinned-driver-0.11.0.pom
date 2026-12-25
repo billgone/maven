@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-plugin-redis-pinned</artifactId>
+        <version>0.11.0</version>
+    </parent>
+
+    <artifactId>kailash-plugin-redis-pinned-driver</artifactId>
+    <name>kailash-plugin-redis-pinned-driver</name>
+    <description>redis-pinned plugin runtime (RedisPinnedSlotDriver + wiring classes, package com.wxcount.kailash.plugin.redispinned.driver) — implements the kailash-sdk SlotDriver SPI (db pinned 0-15 on registered backend, consumers reach it via Camellia proxy route managed through the admin API)</description>
+
+    <dependencies>
+        <!-- redis-pinned DTO 契约（同插件 sdk 子模块）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-plugin-redis-pinned-sdk</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- kailash-redis-common：redis 系共享库——AclRuleComposer 两层规则源（含 compose("redis-pinned")
+             禁用增量）+ CamelliaAdminClient（管理 API HTTP client）+ KeySnapshot/RedisSnapshotCodec（快照
+             codec，Task 1.1 交付）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-redis-common</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- wxcount-common：异常基类、ErrorCode。版本由父 pom dependencyManagement 统一管控。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-common</artifactId>
+        </dependency>
+        <!-- spring-boot-starter：插件装配类（@AutoConfiguration/@ConditionalOnClass/@Bean）的 Spring 注解所在
+             （spring-boot-autoconfigure + spring-context）。版本由 spring-boot-dependencies BOM 管理。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+        <!-- Jedis：admin 直连后端 Redis 与经 proxy 的 slot 凭证连接。版本由父 pom dependencyManagement
+             统一管控（jedis.version 钉 5.1.0，与 redis 直连 driver 同线）。 -->
+        <dependency>
+            <groupId>redis.clients</groupId>
+            <artifactId>jedis</artifactId>
+        </dependency>
+
+        <!-- Lombok / SpotBugs 注解：driver 用 @Slf4j。provided scope 不传递，插件需自声明。 -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.github.spotbugs</groupId>
+            <artifactId>spotbugs-annotations</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- Test -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- surefire：只跑 *Test（后续 e2e/IT 阶段若加 src/it 再按 redis driver 先例挂 build-helper
+                 + failsafe，Phase 1 本模块只有 UT）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.class</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*IT.class</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

@@ -1,0 +1,2794 @@
+{
+  "schema_version": 1,
+  "product": "kailash",
+  "source_repo": "billgone/kailash",
+  "release_tag": "v0.11.0",
+  "release_sha": "62e175d12c6bd4164d6293606487329c1f1acf97",
+  "central_plugin_version": "0.12.0",
+  "entries": [
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-javadoc.jar",
+      "sha256": "524fd80c569b974ff4867f46f36c1919b2525972dfa029b3950b8f79e8805923"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-javadoc.jar.asc",
+      "sha256": "5571aa28cda69059e272761117f0de266ea518ec6689bd0adf30b06563c385a2"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-javadoc.jar.md5",
+      "sha256": "3c7342a1169d8deff40293514c08d043e96f2c87b0963c71f5a05e07f2ac5266"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-javadoc.jar.sha1",
+      "sha256": "6eb115bd0bb765e8e85185a02dfed7fb0b1ed3f2ab50147602252d48ed17a004"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-javadoc.jar.sha256",
+      "sha256": "9462065dd1019872eda1a2595ce6a9fe75c837090b5db671dcbea19e4986190b"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-javadoc.jar.sha512",
+      "sha256": "7acf5bff2e2d8bb8bfdf9997e4ec24a7a3704e974d9ac735298a0473899f0776"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-sources.jar",
+      "sha256": "6f12681b133d236f0f5e6784866d1bd88505e6a3cd3302c3c9dec8b72e3736b7"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-sources.jar.asc",
+      "sha256": "70a2f74ea3d30ac19a3b438bd84d9bb17b9b487f2a55923bebcca6422d011144"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-sources.jar.md5",
+      "sha256": "ef343facf1cf4222a8819c8d4341cc658c0a3e5e76bdae316e2c4963989a5ee9"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-sources.jar.sha1",
+      "sha256": "eb9a440f73c633a6b9cd71996d374fa287c7ce6ea2af69d1f81160f671d68369"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-sources.jar.sha256",
+      "sha256": "79160eb18e363e4bf5c8586dd3355fb05ea8033e28238366cb3c5e290c970df2"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-sources.jar.sha512",
+      "sha256": "1b85654f1138ce2e64338816c1e1298908cadbdb350be0f9f3331276d32be459"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-tests.jar",
+      "sha256": "13de00d9505f38a163901c810797e55193441262903984315801ba1787fd7b44"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-tests.jar.asc",
+      "sha256": "62986d31afebacba2a0721f401e657f75f0e111144d8e0a9f595a724e2259d2e"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-tests.jar.md5",
+      "sha256": "04668b8ce1e8c24cf304f3ce246a810e85b75f873cfea88676807bc5f18cb295"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-tests.jar.sha1",
+      "sha256": "203fd7419214db2b65e1b96174fa4dbb43809742b065030d7344c766df90eb63"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-tests.jar.sha256",
+      "sha256": "cf6b1a89484469ef0aa424a5a2463260fa6262a5f48b2ceb0992890967f49fb4"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0-tests.jar.sha512",
+      "sha256": "aa0a51dc5cdb85f4c6c42d87c33bb707de7a292bda7f0503eb6005b520d4a3f6"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.jar",
+      "sha256": "b0029cbeb6b26b6c4d2501d59778f93ac6844ad89aa6be4c064a2b97cfb7a7e7"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.jar.asc",
+      "sha256": "421d28cb4bcae787e1384d3c3870979a165139ef97399491157ea61c062d7a96"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.jar.md5",
+      "sha256": "728db27af26c1dcabebc0966b065adbc7c406c067232a483dc585fb606c440c5"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.jar.sha1",
+      "sha256": "74c13f5406ab86bfe8ae8563a328022ba850606fe063d115a24c09a7be614525"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.jar.sha256",
+      "sha256": "1e7237ec6b0ea56e609ea4302a80e96a432d42b45d01651348fe165c641872e2"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.jar.sha512",
+      "sha256": "8263da7bb04807ffbfa6280fe8656a7e8f2a5e2ba2224f458fabe7ca0643031d"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.pom",
+      "sha256": "0e01ebb658e36d5c852de163691bae57dc8ed92dcfbbdd4841cf7f65bd19c5de"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.pom.asc",
+      "sha256": "aa21fa7b85f241b7635dc3a4b0252d3e64eb4e1d838be375016d4806ce18ecab"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.pom.md5",
+      "sha256": "4c9499bb1bfa09328e1fe6080dd5fd3a89c2f063adbf626c58cff8ff71548aa0"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.pom.sha1",
+      "sha256": "b2a49ce5e44cae016552bc74ead5b743054c8173118ef4e7d9476e53735d3457"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.pom.sha256",
+      "sha256": "b18f7356be87baab27e9fc00d996963319834795607e73f9e248a709919330e1"
+    },
+    {
+      "path": "com/wxcount/kailash-cdp-relay/0.11.0/kailash-cdp-relay-0.11.0.pom.sha512",
+      "sha256": "f263af465ea374a44635b3c55d10971dc6ff5c2e44b410012fc67782f460bc1e"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-javadoc.jar",
+      "sha256": "175e313fcbd5b827dd84a325d41a3a99a849b92a82857306563a01f6bffe5510"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-javadoc.jar.asc",
+      "sha256": "5c09eb05c18c3ddd8548baf93ba7d6f9a293ef63ebd697039ebab76649c8c029"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-javadoc.jar.md5",
+      "sha256": "4848d65c4326564ebd699c868072e08330917d399cd70ea81ec6c0acc8339f00"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-javadoc.jar.sha1",
+      "sha256": "5be2139cc8ad31157ce4ffef05c1315515dbf0775d616aed0e53225aede654c3"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-javadoc.jar.sha256",
+      "sha256": "e203287e30ce9e0b7d17fb2a7500198cc790954869df05bf84994325d1c034f6"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-javadoc.jar.sha512",
+      "sha256": "8a2809d5983288dee85d5f4e09dc831ae7e3ced409725746bb381264301b2bd9"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-sources.jar",
+      "sha256": "05145e5c364919ada54f791cc3e93153c7682e3d1703844270e9650f2c3aac9e"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-sources.jar.asc",
+      "sha256": "8ab54c39729b09d2531bf535352b21dfcff7aaf1caef22627be4e272d092d9ea"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-sources.jar.md5",
+      "sha256": "1db7435aa4a7ced746cec7ee47c89d5d636dff7837c2b5b3f04a1f9b8e74d764"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-sources.jar.sha1",
+      "sha256": "6b5f52b900544faf8f3e0ae1827c88eb9905b3f8f1cf700f67815920b270d0de"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-sources.jar.sha256",
+      "sha256": "b7b51b5d13cba90d0f46d16cf117a976f1a9181e4adb284a3893db5976ef682f"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0-sources.jar.sha512",
+      "sha256": "876b0c4fbf29aea4ce184483ec43570510d5a3ab07a1668831bcf33c55a5bbb6"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.jar",
+      "sha256": "68bfaff7a144350478d91f570c809c4bf7d68f9117f4d135437e3c91894c3610"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.jar.asc",
+      "sha256": "175075d851d5c555c4dac66b9b524bb7728dd0c04b9a37719e3cb65f3dc27ad9"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.jar.md5",
+      "sha256": "6ff8e2cd415239e48b79f1ca8f6e09a486484c3e36429672865ef90c57e54774"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.jar.sha1",
+      "sha256": "2b09af6c955be04f861efe4e5252063bec6248986a99621d826fc8c9110b4939"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.jar.sha256",
+      "sha256": "6d56ef60de1772cc586ad5ea588b95f18de41e942c196556db7da7471a543fef"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.jar.sha512",
+      "sha256": "b25459f264cfd60c1de02240533ab27ea25afc95b027c9e487db2abb30dd389f"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.pom",
+      "sha256": "ae77ff0d786561152d0cea99d63621e592b07d9f0858a318789b25981106ce30"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.pom.asc",
+      "sha256": "18c145240f4e6681309c9ae34a12de0702d0b9a1365fd6b0d05a7d5b0f2bde53"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.pom.md5",
+      "sha256": "535799bf102daa88d27372821cfd84707d6e99b870d648dcbfb78b292c627b31"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.pom.sha1",
+      "sha256": "e7513fbc80b787cc0654dbe77254b1836c44faaf714a63303ac766631b1eb754"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.pom.sha256",
+      "sha256": "56bc72c4deb1159d073843478b978c8a11c8c338b75acecbd325b42efc79285a"
+    },
+    {
+      "path": "com/wxcount/kailash-client-java/0.11.0/kailash-client-java-0.11.0.pom.sha512",
+      "sha256": "4286e8642a60ce1bbec01369c9e3103b8c89942c3c7d948cc53de111f14ff48f"
+    },
+    {
+      "path": "com/wxcount/kailash-clients/0.11.0/kailash-clients-0.11.0.pom",
+      "sha256": "50aa8d199c49668731a3ee3e5fa514fcac19c8cf7da9dfc173f7bad0201e5087"
+    },
+    {
+      "path": "com/wxcount/kailash-clients/0.11.0/kailash-clients-0.11.0.pom.asc",
+      "sha256": "a67330d19135e638d2c2472cd772c01c0b2af354588334a7130839a401e0424e"
+    },
+    {
+      "path": "com/wxcount/kailash-clients/0.11.0/kailash-clients-0.11.0.pom.md5",
+      "sha256": "ce3bcab1f349411fb2b7729f4890b09ac4cf7a374b779ea9dab6978a3cc5b22c"
+    },
+    {
+      "path": "com/wxcount/kailash-clients/0.11.0/kailash-clients-0.11.0.pom.sha1",
+      "sha256": "e564f3a2fcbb28b609758c94197eaebf19466182d085088936735ab4bc70c3ea"
+    },
+    {
+      "path": "com/wxcount/kailash-clients/0.11.0/kailash-clients-0.11.0.pom.sha256",
+      "sha256": "351eab0ecd64da0af1858115299405f2738cb1b66e827d7f58763f6460ebfa0b"
+    },
+    {
+      "path": "com/wxcount/kailash-clients/0.11.0/kailash-clients-0.11.0.pom.sha512",
+      "sha256": "aa30ce5b248dbe1b06ae4193838272d41e3bbfac938aa11d8e2c03176527be1f"
+    },
+    {
+      "path": "com/wxcount/kailash-parent/0.11.0/kailash-parent-0.11.0.pom",
+      "sha256": "e7cbe6f85ab224add40a3caae4f7248300c9fb9e833bb6a6503066bdbe2d725d"
+    },
+    {
+      "path": "com/wxcount/kailash-parent/0.11.0/kailash-parent-0.11.0.pom.asc",
+      "sha256": "a04de7c048b592dff0f6115449cde6ec566b8bb485ecfc4c62412bdaf0adb257"
+    },
+    {
+      "path": "com/wxcount/kailash-parent/0.11.0/kailash-parent-0.11.0.pom.md5",
+      "sha256": "eb0f89942e909fe5457223ef48bef2b12f560b5771dbfc42084e7ef09298454d"
+    },
+    {
+      "path": "com/wxcount/kailash-parent/0.11.0/kailash-parent-0.11.0.pom.sha1",
+      "sha256": "07ad6f3e99dca2f82a5d5deca8552a9bcde10fb5fa546008a632d3d10aaed4a8"
+    },
+    {
+      "path": "com/wxcount/kailash-parent/0.11.0/kailash-parent-0.11.0.pom.sha256",
+      "sha256": "7b976ae9d187b78a6cdfda88436a656b0042292d16e81cfbad30cdf9d61da965"
+    },
+    {
+      "path": "com/wxcount/kailash-parent/0.11.0/kailash-parent-0.11.0.pom.sha512",
+      "sha256": "4edb774f2b6ff8fee404bb60fb7463b7b869eb487881051fd6347621ad9d8812"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-javadoc.jar",
+      "sha256": "5b652e80918d0627b543731d8ee9d69bd35e8022df936ef1bf741d668f5d599f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "993e634c7a500464a7c806666492038ee671f2aecf57f8b5fd7fa96b9226c5ae"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "d202b142e0e456d76d2fd528637f8fc93fe5e66475f17343170210030604573a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "ddb452cfe0102444157ec242dd956ccfd7cbc9ff2bc64b2558343eded57acc3c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "6ae4513e465e22157f0722b8c8330e46c3ed0e6cd1b4ffe7362197450d197989"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "fb3f8a9dc094044fca911ceac8aef1e32e3af6e2f3d6b6fdd8d8985a6887ad59"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-sources.jar",
+      "sha256": "439590acaf0f365d7919108a59f76c4547ff2595014b54d08d188db7007d07ab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-sources.jar.asc",
+      "sha256": "1e086069d2d3d3d732d4af81bcfd8a533335dd70f3d2782d4f9f470ccf50552e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-sources.jar.md5",
+      "sha256": "75cc3ab6954d995fde3ac173d28e74062cc8048c37e695facb5100a719d1eeba"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-sources.jar.sha1",
+      "sha256": "33bbc6896bb152d9e7d09112c3a48cfd2df60cebfec181527c44657c706ea045"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-sources.jar.sha256",
+      "sha256": "427c5bd958396dc2e5af3cfe78f18dbeeeb8989257335b58a60e2b096cf16c8a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0-sources.jar.sha512",
+      "sha256": "516a91b51cc76d789974b3cb9d96e244410688d16a37be8e66fe58579d6adb75"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.jar",
+      "sha256": "3858e17b7a94f73226cea025dfc37ad06818a578f3644bec54f5a76ad2e0dc14"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.jar.asc",
+      "sha256": "d9c62d2c0f130491682a464342f9bdef6afed045ce3a1229b5b913c90b64bb4b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.jar.md5",
+      "sha256": "89582d0b55610ef35c33a4f95be18e9196992f680c440b9580519e55c4bd601d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.jar.sha1",
+      "sha256": "fe2fac70e37c2669fe8eb9a5cfb1d47c85ba0a006b23cc5018db133dd238b9d0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.jar.sha256",
+      "sha256": "f19c591e2d6d16b8f8688bb2e9d6f95fbad6a3677f649c8f4e1b65f3bb269c08"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.jar.sha512",
+      "sha256": "151311162fde52c799154be2c1d5810c47dc01d67447bfaeac5062ee18aa7d95"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.pom",
+      "sha256": "59cee8bd95acf89370616296b7c1f5371789fbbdf81fb1ff3e3641f942d49c28"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.pom.asc",
+      "sha256": "f16b599fe78fbb4a8af67cd0eb73207e97f34c63b24ceb9600affcf73ddf7a78"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.pom.md5",
+      "sha256": "16ace79b025d30be5b11b21ff906fdeab6491834f162c1bda271284439773056"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.pom.sha1",
+      "sha256": "94080cc6a3401dc1a8f63e0a0c30b9c81377ca82d466c94e54a620f53d028aad"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.pom.sha256",
+      "sha256": "583d50140dcec10761af09bb4b062ade08deb523483f1640195d63b6138071fe"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-driver/0.11.0/kailash-plugin-chrome-driver-0.11.0.pom.sha512",
+      "sha256": "dee5255d51925392f08d70f77c299573da5d2efecab27e460c42062ea849d0bf"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-javadoc.jar",
+      "sha256": "10c6857767952ad7288c36dba934fc329a7393050bebbad81dbaece1ad96a2f9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "58676e7b989c6fafaf250720d44ccb2fb5f817b4fdeea718b6d7d40a86aa24ba"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "3cb0be9d14379818a788733386ee937c54c99d7e7c787ca242a1630694fe6f82"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "3bd20952a5c60c7787086891785dcdbce8ea52568912f24836825b525397036f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "b5b12944aea3654a7faca07255be4b06d01ef473ffc34a7aa02821eff699f20e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "94dde1d543928de90f6661012a134a5ec02b43d4a9e08c237704912969aff65a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-sources.jar",
+      "sha256": "87ac1e47e9a5e447d84782f8db4443a7bef4c97f6fe37ab6bdf54234d1f57a81"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-sources.jar.asc",
+      "sha256": "2825c5f4f3e934f2f8044c8d408620e680f126f21a1fb892f16ab729dc5d6f3e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-sources.jar.md5",
+      "sha256": "6d7b809d9d50dc3dd06d014de49605512c35153b777491b67c507ebbbbe0e16e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "094089d17b668d1f410ffeb5b72e400fc9214296b9c9066dc767632a9f9f00ed"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "05a11ed32e32188ad5a57134920b60140f1ae6795b7e6d0eb78f49751488a323"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "242bfcfee31a696d9ed8e171fea364aa9aa26af6f0bb2762a861854b5b83eae1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.jar",
+      "sha256": "6c9b03e4a8f7e6fa8d22674c5b05a5f92c20caaf91ea6ad5163e184edc563555"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.jar.asc",
+      "sha256": "23ccd5a1cfd0a7917e74110dfb15fa4da3bd56232b5d0055a9cd7caa91e4b7ba"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.jar.md5",
+      "sha256": "5fbcaf55057f91f2d783dc4143a069b133c1c2b0e949473d2cfc7b51539a67ac"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.jar.sha1",
+      "sha256": "594711af5876a7ef4af37517d02228d758bc63dba9bd4a38bfbe3dbd0f6dc097"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.jar.sha256",
+      "sha256": "2c5efe1f0e3d5dffa6b10202c28c2fdec34f1aa875e7142f8d7897af209ff2fc"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.jar.sha512",
+      "sha256": "d8ee0bd8f9b9727dc78239c253fa5a6c4b46741d0c218019497b26a260fc5b82"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.pom",
+      "sha256": "e5f2afd8573a47ae56760c5e32ceb1d2178f08b74f67dacdacc92b6f80f78de4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.pom.asc",
+      "sha256": "0de6f969b750a95c68abd39f6de784e30df1ab6f0839f888c533ed7f72eb5297"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.pom.md5",
+      "sha256": "3a71f2a9b1876dd0dc4d16946e45bfe4a1d0411e96e219a0ae9774a37081af69"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.pom.sha1",
+      "sha256": "a942a60dfc3164b3c7cb2e86879693032cd74aa22befddf7de225cd73f4d8875"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.pom.sha256",
+      "sha256": "0f0a7c3c22af811f10f00d3960a3259a4e0016c6849bbbd87261de427aa377c9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome-sdk/0.11.0/kailash-plugin-chrome-sdk-0.11.0.pom.sha512",
+      "sha256": "82472162ecae31c20174390c7ad498e0b44c33473ed0b829c8aa965c5be75dc2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome/0.11.0/kailash-plugin-chrome-0.11.0.pom",
+      "sha256": "09b09c366c2ab4c4bda22b5c3c5126367d4233c89cfa35d77e2e99e09b7b6a82"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome/0.11.0/kailash-plugin-chrome-0.11.0.pom.asc",
+      "sha256": "16b8d02bb658b8a3157a045a5b4a70b5e6060687d613a0ade68cf425f5d7aeca"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome/0.11.0/kailash-plugin-chrome-0.11.0.pom.md5",
+      "sha256": "6a6909d158b214283762350d85994a968261ab2cb3be43845609b85997647d24"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome/0.11.0/kailash-plugin-chrome-0.11.0.pom.sha1",
+      "sha256": "c92ee6aa58d8b885cb307f44e5effef9bf1a37b457a50069bca4298ccb92cd91"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome/0.11.0/kailash-plugin-chrome-0.11.0.pom.sha256",
+      "sha256": "b503e5f6f7fef2b69523467efcf70060e0666ee79a7bbfe168c35fa5df2449f7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-chrome/0.11.0/kailash-plugin-chrome-0.11.0.pom.sha512",
+      "sha256": "af795edb9f104e28762847a66581f49a1c04a1cde08a1694f21a0e7115e40e9f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-demo/0.11.0/kailash-plugin-demo-0.11.0.pom",
+      "sha256": "6cff2e7c6fc7c971908d3e718b2c059be5b41bbf8624f5fc7c9d4a064b19cac6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-demo/0.11.0/kailash-plugin-demo-0.11.0.pom.asc",
+      "sha256": "f376a822700a20300de0acc1695f24fd73f95573051177bfc6c56dc5a331850d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-demo/0.11.0/kailash-plugin-demo-0.11.0.pom.md5",
+      "sha256": "f3bfa5d198bc98c5633512d0d8177cd02843fb1410481c9d2252e7d9c7adf13b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-demo/0.11.0/kailash-plugin-demo-0.11.0.pom.sha1",
+      "sha256": "fee73d4db595d1c65abffd2f3e5ea14b63c9c220e86c9ce17c021b0defe2b6d7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-demo/0.11.0/kailash-plugin-demo-0.11.0.pom.sha256",
+      "sha256": "d12bfbf89c2f28aeea824f91ff8d36fe01d3dd06f2e85864c0aa5402a316285f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-demo/0.11.0/kailash-plugin-demo-0.11.0.pom.sha512",
+      "sha256": "ec4a5373bbed803bf017b6eef753effa94dfc1fb9a722293e10f24e470bb8156"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-javadoc.jar",
+      "sha256": "4ad60c48ac0defe562af8d7debcdb5a50001ee010422e2faa55c4b97cb3fa77b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "2dac67d85b4b2000d41de4566b61d615d47807ef75e4df7119a021a42f9a229b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "612bdc8755da740cb554ba9757af749f14a76a5ba81d95abc1c1aa687f90581b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "51984b71fdc72f788d02bf6bdf9cc660e65226619342f2c48948a958ad75c463"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "72a6d9c22284bc04e57b73b530f436b6bf7edf0c4d422e1e587d1c10bf7b9134"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "ecbf9948ce5c4e51cdbeef1d5513b23e87d10262e461973a8bb116c9a26f2aa5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-sources.jar",
+      "sha256": "1439230e8a0bae3bbcb8bbdedda3e11b7551e2c606c3a05c3f957fbfdaf1d3b7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-sources.jar.asc",
+      "sha256": "8d1ec986c4f25c7e258b0155a6fe7537f353ccbc1d58975f5af2caed3ae0c889"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-sources.jar.md5",
+      "sha256": "44e0341e0931e229c81345e59cbefe89b8b49842c17b5be49b9b92897a353fe8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-sources.jar.sha1",
+      "sha256": "857042542191cb78945d49245d692118b1adcd98e7561584fb319643af3826e0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-sources.jar.sha256",
+      "sha256": "bfad7329a5c6fa6db3b42aa3aad9e517a364343c0d410e77584ef269e16b562f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0-sources.jar.sha512",
+      "sha256": "b2b9f309b66e86d23ee1b13b55c8068b8c3d00bad536b2ef2ed90baa8e58c543"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.jar",
+      "sha256": "20c1983c691f5c2a8c25f0477175d2c3e8cc2a10b524125a2a356a9d7df40d93"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.jar.asc",
+      "sha256": "6275eb389b9f5a87e3a9f44e324131a08eb0c76099b66805880f695390cb24c6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.jar.md5",
+      "sha256": "c35a8a8d9e1c29200469d1cbdc97d5b68550536df6e2a4510401342542ac93f6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.jar.sha1",
+      "sha256": "99b8d0470d8126ed884b8a889a56097e5cede503e703044481d5b69facf2733d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.jar.sha256",
+      "sha256": "97ad20aaa2315b6449701511c94d77b00c8d76a48245890ad28cb420a12a6d61"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.jar.sha512",
+      "sha256": "1e5f224f9acde7a2a0325f043074e536c8f8cc19b9a2a544020df6e37b953c41"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.pom",
+      "sha256": "2466736fc11b154aa3b9e7ad790861b574582904bc957a0a767a7632c1ccdc13"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.pom.asc",
+      "sha256": "b03b7331e47c588ecf1bce4ed1c2445cb3528e0c8cfc2152315fd21908bd0e26"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.pom.md5",
+      "sha256": "35f9215a71e090c05c1f5b670ceee336efe3c416bff8bfc674f29047f92f4cf1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.pom.sha1",
+      "sha256": "99bb696d926cbc16920a30e7165d197b89ece5e209976538cbaf8ca648d3f23f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.pom.sha256",
+      "sha256": "dd2541256949d7d7303d96b78c6ff77fe6bf57c36ccb67dbd2f81de329b63b17"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-driver/0.11.0/kailash-plugin-es-driver-0.11.0.pom.sha512",
+      "sha256": "b331e70ec04d6ab278a94f8d398804addf7068ded22f76b071f91a7aac0efa10"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-javadoc.jar",
+      "sha256": "cb3261beddf32880ebf09943292f59809656220fda75cbb6f48608a693582595"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "2a3e8b65d825638044276d81dc1270afb1645974a7e97a0625638daa68388c07"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "0068d2d83fb48a819c9aa65222681a87e6fc1e2d03859d604596b71ed12beebd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "88bf2b4b83093ab08a484a592cebd00150d405434b7cf6dcc683c9fb6c66d28c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "59711205514d845d9af8f3001d6d1775f90ffcd380582891e415a593afc4e007"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "989c1baf342c9256e14d1ae616a3f240134bee9b9bbeaef3849905671731efb2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-sources.jar",
+      "sha256": "9015380a809eb6a12e5c7a4a7d8c9879c7e211f0289a8212f2afb376f1cb6569"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-sources.jar.asc",
+      "sha256": "936b87738cd6d047f968473e4446e3369c15a8c06d22cb91023816363ab308a3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-sources.jar.md5",
+      "sha256": "e62927f2491ea188dee9201037d04a13451993f036e9c7019add3ec54f005013"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "2a845a2b04bf64a9a9d923fbcdf3594811843ac7bc85fcff494723a37f1985f6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "9baca9a9db309e83c866c29fee789c558f5d191f35cbeeac9b10388b09fc3b22"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "8d6d8914ea126a4ac42b961e35aff96ab9a8733906969520272332c82fa7a01a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.jar",
+      "sha256": "78892192356d044468aa4d3916abf2de3769e632a6f4c9537d444711d56342d5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.jar.asc",
+      "sha256": "bbeac90ec696d0d34988554531f25f93589ee08e2d0b19e6f5af4a6cebb51776"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.jar.md5",
+      "sha256": "73e89089f5865f5209482a275bf9caf43fe0e2bdbc769d4c4ebef28ac5b2471c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.jar.sha1",
+      "sha256": "a6836650e3e2485e6737f4b702f4fe240077473656da5a8b8d2b92e0e6b48bf5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.jar.sha256",
+      "sha256": "b3065c3cb13a59a38d832d6125910236b3f7db306730d95716e1b103e5243ba6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.jar.sha512",
+      "sha256": "b430c0280495bc9a2d19126bd96ec640bd816a10fb192dcca6e44c19700177ff"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.pom",
+      "sha256": "96644cef4dadafcda4f4e77344a2c1321fdc893ec6b62bca826457a6838fb9f9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.pom.asc",
+      "sha256": "39293d1cc24cf688ab0324ba3d427a385554aee99c539e97c8d967e4c2f54270"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.pom.md5",
+      "sha256": "a828a99034ec30165ac18ab3feac0778516aab64af8927499bc55377ad3e1a92"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.pom.sha1",
+      "sha256": "d99894cef49dbb3cd7876472d3da7e961daf5ad6bbe1db695a2baf474898260c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.pom.sha256",
+      "sha256": "e65e9bae19a855802f41b7c88bba08e4fed32ec1fb4e832b97084552a1981609"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es-sdk/0.11.0/kailash-plugin-es-sdk-0.11.0.pom.sha512",
+      "sha256": "1e18f25b43ace5e9fd50ebd70278c3ffb1e71ff9025f5d3da0790ef994ce99fb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es/0.11.0/kailash-plugin-es-0.11.0.pom",
+      "sha256": "f534ba536c986be866eeebe48a91d3c129f02b0b30478c04e49ec0e1340191aa"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es/0.11.0/kailash-plugin-es-0.11.0.pom.asc",
+      "sha256": "1a90932bf9f7c18c058161e6ff18c936ff2d4c1d65460400941e3d76c824622f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es/0.11.0/kailash-plugin-es-0.11.0.pom.md5",
+      "sha256": "8e7a5ad27d3500c86d6a506cd503303ac6d9ca8e1368946c3a7d924fda6e34c0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es/0.11.0/kailash-plugin-es-0.11.0.pom.sha1",
+      "sha256": "68be1eda62f2176745b0f10032cece9fcff2878c65b0e4a3e78f376d62d764e3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es/0.11.0/kailash-plugin-es-0.11.0.pom.sha256",
+      "sha256": "0757d157587f99d1a6b7ef7988e856a33f1e45dcfd294ab8a4d8b004113117a8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-es/0.11.0/kailash-plugin-es-0.11.0.pom.sha512",
+      "sha256": "0d16cba858004f4d1ff2af91c59f4809b77ab16466c640808e49035751460da0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-javadoc.jar",
+      "sha256": "a9fe5197e18a8cca50a1ac84430cd3c941de5e3a7f29164425f67f91288924b3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "f3d33e5f97ccf60692742a8dd6e2c5f55af620eaa0f7ae06f4a2338f124afec0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "f943d399ab80e053932ad0697348b47f0f995d070dfa0415f890b37898a7b6c6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "ca66da1de39248b31aa70debbfeb51333dd34386c75a3bb0b5ad805f90e11e09"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "a7ad2d9aa9dc113d0202136844990bb34cc4b1962bffc024e6c8d57e56d6081e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "d784c0d9d861624817455985a7bf2cac44de7c49ff630d556a68dad0c1bf51f3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-sources.jar",
+      "sha256": "706e3259040668569b78c54be9beaa22ecd4a5fa29b3b4fbd0df09c3977b60cd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-sources.jar.asc",
+      "sha256": "25c7f91503337dd44a4244eb8d8278812fe6a916ebf88bcc7a0ef6358981fa60"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-sources.jar.md5",
+      "sha256": "632c935e9b8277e74ecbc49813ab8da0ef69db155e9a9303043ab2a7de6b71fe"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-sources.jar.sha1",
+      "sha256": "0380abe6802cef81fe46c218978fbf288696d1e0e5c776c1944549e11af2c245"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-sources.jar.sha256",
+      "sha256": "ce9cb805cc72f6bc77c2002454fdff7667bc19d7210ba788080a62da3fcb29ec"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0-sources.jar.sha512",
+      "sha256": "bb2cc2dd13b7ab70575e712b930dad8c1b4a5ca2c1a1ae88fbe4e59c2efde591"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.jar",
+      "sha256": "1569ce837c84e567c918a4287a25c00adfb1911383180333ca72f786ed12c512"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.jar.asc",
+      "sha256": "214dd19d46147e36b4e0cb930df2bd44d2dff5f86ebb6e584d2c5718961dcfaf"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.jar.md5",
+      "sha256": "bc5cf008b2c5d180afbbde2cd7af76bfb25c33220927bb983f3f822ff9acfd1a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.jar.sha1",
+      "sha256": "28784b34264ac817b88571d356690fbf0d7549c68ce3a7b67dc001226453b1e0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.jar.sha256",
+      "sha256": "81729bbd94dfea9932fe4b7e8d6d4f1e938d882ed5b6f6c4e69cb5bcf4a4ecd7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.jar.sha512",
+      "sha256": "e7e88fa4c5ee67a7f0f8f157289acff430f2391f0963db925dec11212f67c236"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.pom",
+      "sha256": "54a08ea2c4c3fbda44770f1a205f017e4427331f4b5fe6172c3d520128b6def8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.pom.asc",
+      "sha256": "51398439beabab82c6da2f5da691021cc538cb033061a904cb6959571726adf9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.pom.md5",
+      "sha256": "938e00c6c572e093bd0ea1f7533e17ffd63823d1ae02e7baa9556a92d044297b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.pom.sha1",
+      "sha256": "14576e2bc8d476da39627cd7dd29169fe8ab96811e3375bd1b55a43ca8ac7710"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.pom.sha256",
+      "sha256": "0c7abb8de9ef4cf8df7777109cac4faa3b96db38395c599fb9378aa479364247"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-driver/0.11.0/kailash-plugin-hatchet-driver-0.11.0.pom.sha512",
+      "sha256": "8ec61cbbee91119175fe2afb8c370208ec96e8025741552818ff23852d612321"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-javadoc.jar",
+      "sha256": "266f3520863987093f17d821d83988a5c085d66c0fe052fb84a6f506835b3ef3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "5a83e973ca60785d5244062d308fd81a8636b7e2ab2730881ec12ef9fcf065b2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "2188c2c7766baa6a4e3af160c7370eea527e49bd9ac8ec7aff4f3488f6903d5c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "174ce9aa3014df70d047081b0360a7454f7d9257c62f1cff14df9ba35712de30"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "087ae273b76f8566cc18f25ac618381bc6928033801071c07bad78d4efa32c15"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "9f6a043f31203449013ebc64a9d764a93154b88c9f0152c2c075df31370224a0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-sources.jar",
+      "sha256": "c017fef07720b14afdc368250cfba587855d72c7c9fbf5b506d797d0e71db203"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-sources.jar.asc",
+      "sha256": "32d9d8b80aade7bf5905446016b6fd81beef4478a50fbfd89b848f22de08bb9e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-sources.jar.md5",
+      "sha256": "a873edaef6924b3569a4f80957df2717108cfd4f2f9128eecd55452b25376000"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "e59b396cd4f766c739afa3d5f16db7d2aac89c51b6907839a9a11497d0b4ec36"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "3a058cea789ec6e00bacbcaa86f99043c3c17597d5c64601e499603663ba3047"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "c262a576a2ff56b5195da81c0a4354c2b5bd991fc9142ccb8261d52decf8ee44"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.jar",
+      "sha256": "6e4e6b8e6da8715d7b7e8f587f1b474aaa9dbacf168f6c5a30e968babe7a735b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.jar.asc",
+      "sha256": "3bcc7ade4064a0392c24801f217165968d50796f0fcb1873c978921a82534927"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.jar.md5",
+      "sha256": "0e9f68875791924baa6d0f7bdd3902cbaec364567dce5431b80894d0d91e2c25"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.jar.sha1",
+      "sha256": "f6bbccb922fd720540b0d6bd9de83022999bc2968ac269e60c35c484cd6eb9d0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.jar.sha256",
+      "sha256": "f1135872ccbe0652ee2a65e431940cb6b5017a843747fb08c63d9f0c42765134"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.jar.sha512",
+      "sha256": "d4d1ad199728ec2488524f579b910248307a62e02c41547b489fb91a8751ae53"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.pom",
+      "sha256": "5f9e37a8b949d1d1c53d61797397a13c18f6423d18fb7a5f5463f6931797b733"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.pom.asc",
+      "sha256": "fb7418de4cabc139dc40ebc31eecce53cd86fbdf2654a2c40b05abf23a8585f8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.pom.md5",
+      "sha256": "21439707a7e0a2783e5871259f7117aafa14941cb085c0e2b3e3ec92c8b52d9f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.pom.sha1",
+      "sha256": "248aac42c5bda36269f9d67d5b7544e539406a1b2502e7b294b7f50f67d10d1f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.pom.sha256",
+      "sha256": "dee52a7ef1e645901e0cc05f9196580ab7ac68ca169158f0b52693f730eb2181"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet-sdk/0.11.0/kailash-plugin-hatchet-sdk-0.11.0.pom.sha512",
+      "sha256": "d9fb713b7f14f832765fbc7b32aa7738d8cb4f9ca1b2573cf02d2299f462d404"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet/0.11.0/kailash-plugin-hatchet-0.11.0.pom",
+      "sha256": "cf1a84356cc5dac73872b1884d9bd4c0bd2196c9dd9240471ab02247c840db0d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet/0.11.0/kailash-plugin-hatchet-0.11.0.pom.asc",
+      "sha256": "c3d718eab8f62f151bf2a94607ad58e927768a5660b2a36365351528061db571"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet/0.11.0/kailash-plugin-hatchet-0.11.0.pom.md5",
+      "sha256": "44e453a281671d87f1ec42b875f703cc7e46125a71e31f9dc2359a9366394631"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet/0.11.0/kailash-plugin-hatchet-0.11.0.pom.sha1",
+      "sha256": "c0852893daa2acb2edabad49a762a1c11e845f1ae11f0c3ac9c66ec433438f87"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet/0.11.0/kailash-plugin-hatchet-0.11.0.pom.sha256",
+      "sha256": "ae397c50dc5fca7bbddf002aab9e11f50342e699c1c805bc7ef0fc757f65fbd1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-hatchet/0.11.0/kailash-plugin-hatchet-0.11.0.pom.sha512",
+      "sha256": "d60a8b9fff0e21fd2de38cb91ee84ddb8aff2d8ec6619067e6a23ab3284a66a4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-javadoc.jar",
+      "sha256": "0face09b4fed31a862e253c344eb27907eaefe47573827d21c63da8609cc46e6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "a2a09f03e06f7863cca0a16ac4b3ab102092b1d056566341f70f4166af58b27e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "dc45f783c8332ed6cd44583fc8f9004a61efbba679e27a047aad9e663fa09f5d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "3cad217148f2d9364b7ce510465efcce823ba8d888bc3a45332afe40ec2b0b99"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "76711cf22dea3924655499879136f28c137f222356ee3f523a4b27a1084dda85"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "4b5c4c5b0f242aadd379c88c96d75189605479732ce0dee3b1f5b61b15b7e427"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-sources.jar",
+      "sha256": "13db26e165b52bb7859f8d1b7a04469cf03c0df81cdf3f03a26b165c4236a388"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-sources.jar.asc",
+      "sha256": "6675d5ec63c75cb59e25f320879f1681d61a11f7c0daaafcfc5dba595c5b4864"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-sources.jar.md5",
+      "sha256": "cf6cbae50baade0eee5146d65fa3ea56fefef1f17b31df6e2f13bcbdfb7c8b31"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-sources.jar.sha1",
+      "sha256": "9a0df5e31b011bb0904893888602927b6f681815c9dca235d9c96164956ed753"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-sources.jar.sha256",
+      "sha256": "cbc4370a58103435a91e1deab8eab5eaacbf3e8ca32d8eba431badc044307e87"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0-sources.jar.sha512",
+      "sha256": "08d67121b32084e02faaf520e4e925c06065bdac87dc1860049781aa6fb934e0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.jar",
+      "sha256": "88c7942212cdc67ec6f56932969a536a4679e1d58c9cba7c40014f0e6d22e0f9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.jar.asc",
+      "sha256": "ff5ccf47980dfe25ddf69fc14a49095a2a42ab060bd43b0f7f6c25efa2999a12"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.jar.md5",
+      "sha256": "0168bad7ab58f39c512164ebb5568ad3c8eeca0c30e40690efb662d0c0bfd6f8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.jar.sha1",
+      "sha256": "23ede23c83af7ef8595ab4414b13f30b3e08dbffe62daed76dc54e1e63dbb652"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.jar.sha256",
+      "sha256": "9ec871ed84664200e908ccaef54ec0a6c0d2ac8e96b7164d150c1922a7618804"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.jar.sha512",
+      "sha256": "c173bb9f014b91629098c1e89774023ebe958eeee2597dff974f431894fbc0be"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.pom",
+      "sha256": "001761923429afe55e63a3a44f2428183a542bdeaa4240caaa083ef3be511861"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.pom.asc",
+      "sha256": "c37c9634913cd85ebab3fb0255162039340e04a6017a1c8ef2034064cdc716d5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.pom.md5",
+      "sha256": "b75c14b9dbc3db7e044dca0df58f0855a33e5f57d54bb7dde06a72f07edbf6e1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.pom.sha1",
+      "sha256": "202c22f17fbc557ff42849133c703fbb5bc31fc7fea3d46f92ca0fd83aae7ce9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.pom.sha256",
+      "sha256": "e2c6d1451c29c253e574d0fc1040bd6bcab5d04514a913b911bc47a9da984d7a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-driver/0.11.0/kailash-plugin-minio-driver-0.11.0.pom.sha512",
+      "sha256": "8c770d4f2dc3212514363bae4412d37ec6b6fb6317863ce8d3ad4a2fe7506243"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-javadoc.jar",
+      "sha256": "2a36ba61c6a2e8c76c8748e759c69d94c05a7bb74ffe958721d622a6004e87f1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "8f7b41d9558b63d0b88f5433289c623e8cb3fa4f383334893b798c0da0c5525d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "541883edb7b527886f7e236a6d26ef190d2b2228ebaf0fd65a6a5bbb5f07b7f5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "db58577f0c15d1595ff8cb29a02cd2aab04023c08032d72e98cc781a311bfdd5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "72065b440ffe07c5bc836d603a09bceb5c90e637f72d838f4f4f549fdc85b953"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "3097a8d8b6328758a6032f58b1cfdc6522f29ffe190241e2437815599b65b0b1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-sources.jar",
+      "sha256": "ddcd2c35dcd664cc24bba2b4650a49d93564a25987d4975a76816cf954b5894d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-sources.jar.asc",
+      "sha256": "33a1b308ac8b1644f612104e247ffde4135ac11c4cdb372fc8c41f281590f88d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-sources.jar.md5",
+      "sha256": "b49e132905cae863b9ec64337db03a2110cfd7b322cc9dbf48b7be6f591b1298"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "d8dfcafc9135b9b7dfec78bf0f9f01a89ba4226af64caad6619763aa95919b16"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "3f91b460704d5e77f6bbbb43838e299d6818e252651146f1fb9bce7b7d3b24ca"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "faefaa78f479563823c46b4ee5ca4c8e076762dd16f41c68c225a57bef5ce6df"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.jar",
+      "sha256": "0a0d4338ea951f0849144c978051d83f2f7379ab1190563c22c40c285ba97526"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.jar.asc",
+      "sha256": "977a267cf984eae2b7250e3968d780fd25cf4f5db3d85bf3852d936126621992"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.jar.md5",
+      "sha256": "e0a54113f862b791da0463397012c554be0e9d4c3336457e3b382f2a0e5bad94"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.jar.sha1",
+      "sha256": "bf05fb0e5a4566fbaee19c73b16d65b90d93af62d56545dab94a84d94cd4ca43"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.jar.sha256",
+      "sha256": "87e43a2cd0fdb7aa26f14dd4739f8b87cc10ba8d58f31ebae9d4bab1c8508772"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.jar.sha512",
+      "sha256": "3eabb10430d24f948af287858c7b4179fa535347a87b057e90379e427cb3fe21"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.pom",
+      "sha256": "8ef62b382aa11521138fb3471826962fa503bc99ee0830fe4906a9f4a93fff26"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.pom.asc",
+      "sha256": "84fad383c59e4b9b63c2f5609471b7e72c9e08a55c05f008998767ee2a7cb28e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.pom.md5",
+      "sha256": "34cf958184c40187130660bd912abd1178f0320f71d6e4b085736efdfa11fa29"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.pom.sha1",
+      "sha256": "e45f376d42e7960a7eb7c64ef61916e6219359029ce9c380918a6d52045d90ff"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.pom.sha256",
+      "sha256": "c390036989bf079c3e353e90bee21c733a21bfa81b70ac93145dcbd155caf5c1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio-sdk/0.11.0/kailash-plugin-minio-sdk-0.11.0.pom.sha512",
+      "sha256": "3008c1261ca2985c3f82cc4be930b1a0c61b50a9a8c3d82593d57dc94d9dd294"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio/0.11.0/kailash-plugin-minio-0.11.0.pom",
+      "sha256": "38d3793c6a5daf8bfce83d79523090944f5282eba682b7d7d24e3d6a6f7865a3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio/0.11.0/kailash-plugin-minio-0.11.0.pom.asc",
+      "sha256": "f974d30f8d1bbb6c0e38be90e8f224ce90afd431e95e7d1ee9f5f88ea9c5cf8a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio/0.11.0/kailash-plugin-minio-0.11.0.pom.md5",
+      "sha256": "43da34582bee1145ab72f68571001d53e3a827c3710fa6be50da25f5e4f713de"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio/0.11.0/kailash-plugin-minio-0.11.0.pom.sha1",
+      "sha256": "208a14cc775ddbe4a6d3d61f44b3a821ad785c4148b4553f10e7e200c4f71b66"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio/0.11.0/kailash-plugin-minio-0.11.0.pom.sha256",
+      "sha256": "48754f6290a52d9d024ca45644c91df73a31f344638ec05e26f3739c787f3920"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-minio/0.11.0/kailash-plugin-minio-0.11.0.pom.sha512",
+      "sha256": "e14408e7f70771d73409e9736191a4410044c6558dcd018b509414fe065fd242"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-javadoc.jar",
+      "sha256": "93c70957271a624b5bee02d99142a5c45d81e21f84f926976f45b4d9b87c3c6b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "58f4223278ba8bf3755786c6c777e9fea67ee30408866bb6da63965bd4f210c9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "5bb5ce47f1b42d054cc3142243f7f82c18bc5f4ec4418f0f7874ed354458bb92"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "c6034d2b6cb43650c95254dc4496f130b53da89d6a3c68fc6f0d118a42f7e1d4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "409cee64272bfd03eca45421913cfbe959cb33381e9d2b857f2fb8bcddfc161e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "e93e04702ab376494808197223b8fdbf94376f67c5822daa6dee0c4b66a0e74c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-sources.jar",
+      "sha256": "7d88f899a8e8472c4ff870b7fa106444fbef4b7d9ba0db753c3614e57c44aef8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-sources.jar.asc",
+      "sha256": "7d5e146c23fa30727e6387b0fe54ce3dc02b9c498c4ce8c24c18903a2da00c93"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-sources.jar.md5",
+      "sha256": "2778d3dffcc424eb4365476cdd88ba62fa1027861eb803fee3b831a8514ca6e9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-sources.jar.sha1",
+      "sha256": "d5f03c1364a575010cf975523a2d3dced7aa3f40902234a87a5f5808ae5bda01"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-sources.jar.sha256",
+      "sha256": "668b91e422f15998be92f0a0f0dc69fcaa8d0f1cd13a3b52eb2f1c73eb96776f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0-sources.jar.sha512",
+      "sha256": "d862b8390b584a4f14188d530dbc8d03b0ddffeead445c27a0c5b74b1afc1dde"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.jar",
+      "sha256": "1a72d385f0927ad1240363897f0084f8377f231967f4a75554f7eddbce40ca53"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.jar.asc",
+      "sha256": "5cc0d14b079747393063d3bb81b59bf8caada0f88a55a65ef029f99968ef6235"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.jar.md5",
+      "sha256": "a82cb0d3808516c4be2f6f4c1180aae5648ad60441de8451b6bfc942d5a64a6d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.jar.sha1",
+      "sha256": "d2d5c54c717cb6a183d56daa8e22d1c3c7a3dd47e59a06dad9ccf691d7b4f20f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.jar.sha256",
+      "sha256": "74d458040c6097817a47a5958e55251ec6d8f407325bc7dc3aad9f50bb29d79d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.jar.sha512",
+      "sha256": "daa87d2f43f4b950cbf3b5911acf4195110f3d4dbfd01884793fd79582910356"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.pom",
+      "sha256": "daec357ae5afd6a8485eb0185f1d818d9c11236414dd82f23bc91c6a259c4f4d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.pom.asc",
+      "sha256": "784f3229278f344df8887575f1465110665603f65095d420bf9d113c2ef7b8bd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.pom.md5",
+      "sha256": "8516bee560f76d933a500c43b642f32755c935bdd085aeab95f58ebd9c120e87"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.pom.sha1",
+      "sha256": "a47bfad3c3e0a994029fd9041fd822725a726f83f5cabcf05962960a554c92fb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.pom.sha256",
+      "sha256": "5bd8ab50a76e88552d95b354881bdae9e2a49bd355c5ea1645950b6e939deee4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-driver/0.11.0/kailash-plugin-mysql-driver-0.11.0.pom.sha512",
+      "sha256": "471da8ee0e8360b75f56dd1e4d65ebf9686969a85adf8b710aabc99356a64ad3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-javadoc.jar",
+      "sha256": "ce4b13c810a6bf1388757c0e0b400cf0e0b0629ac17d78ab3a3a27fa5a43baa6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "eaa09b6704f11de49b6b8841e6f33ac7947d6d44938638680e0be6e9d815303a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "32f3af4f220020adfc93c8ea9c38f244904913d8cc27b5cef1615dadf7b9ca9b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "814de79df6fd4f021fa76cf4d0477a2659c2bec95240299bf6e579da13ed24c4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "89129edf81129df292e6081b8fd35a575e23718367c2d8ac0498538f5eab4850"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "d153a925f51e2dbdde67ab317425d1570d16e28db9354b37c0186aef5f074072"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-sources.jar",
+      "sha256": "29401e623d18a2c292ea1ba4df971f05e13e769892e74a4c45ad78cfeea03d35"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-sources.jar.asc",
+      "sha256": "c21962aebabd50abf12a4ff087aa25b84531062c0afdaff9704075f1439d173e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-sources.jar.md5",
+      "sha256": "e860252c20b29a1e4fc9013ab47428a928b5e8d3711581c3d7150fbd1b5b5693"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "07ccc3921601760a6a94c4bdaa2d106f2b8f89c01ea508cd3b80e5a5a4378d83"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "459532c48d41323ce03f3a29d318347ac91a667caa31900edfd8230179d4b508"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "8924401fbfd53ebdbc3c7f351cf7bb64f69510dd130b6a4e5113c5e8aa9e51c4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.jar",
+      "sha256": "f921670190ffd0ccff9651ace26848635d01a80db6d582c396f865f209be41ab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.jar.asc",
+      "sha256": "eda175f94afc0931e34e470dd7eade30121059d61ac51296756b31b57ff3dc98"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.jar.md5",
+      "sha256": "97b39b47a66115e34283e113f7f5be80dcb82794d1dd89b70219294b64952a46"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.jar.sha1",
+      "sha256": "f9ccd68347669056f0ae7cca5f3c5a56925b8b31ba5288f52b634058675852d8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.jar.sha256",
+      "sha256": "48420ab067faea18c73a4fe6e01efcc79203405396b5835fb44e0b7a5d1d4a48"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.jar.sha512",
+      "sha256": "b64827adb68f8dccea2e3ae85bb7e66ed5995f93721520c1a52d38bcdb9845e8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.pom",
+      "sha256": "f3d2012ff164efc49a0d1cac706a22e36e05016abbdd0c36a23564e459a19f8e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.pom.asc",
+      "sha256": "1bdf4dfa60e1dd0ff69074514f46223965f9edda350bc3a0b240396ea5f777bb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.pom.md5",
+      "sha256": "0d9ba8306a921c79dcee6d2c1dd7618081ae2f2dca8d767aa2672d169328e530"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.pom.sha1",
+      "sha256": "3eeb0289861266a3b027e673252557edeeb5d059ad4aebdc5d7017b56a1ef746"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.pom.sha256",
+      "sha256": "5d22be51dbdae49fec4bb9f9b3aa2265af0053a2099d2c90ef243cee12c99eec"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql-sdk/0.11.0/kailash-plugin-mysql-sdk-0.11.0.pom.sha512",
+      "sha256": "decca86d5ce6ecb38b6b2412d4c5d3b11a089647090a264f451e8dc4aa3cad57"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql/0.11.0/kailash-plugin-mysql-0.11.0.pom",
+      "sha256": "e2d62d8226a4b5fe7435e0ffc95207dff7c05b17f76a8989644b31e26bb30f5d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql/0.11.0/kailash-plugin-mysql-0.11.0.pom.asc",
+      "sha256": "9419df27cfe14ec9154ae04df1965cf5c9b1adf6d72a91acb4876b367eb23c08"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql/0.11.0/kailash-plugin-mysql-0.11.0.pom.md5",
+      "sha256": "f5ed881c6d8fee3546fc306320fa15c8ef5329c15dfef0645faabb371763180c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql/0.11.0/kailash-plugin-mysql-0.11.0.pom.sha1",
+      "sha256": "552d4a6b4edec55072d53472eb0ad2bf74bd0b69ab63b06209a8fa08260cfa7c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql/0.11.0/kailash-plugin-mysql-0.11.0.pom.sha256",
+      "sha256": "d52d3bc7debeaaf1227e23a8bf7777f7fa673dc7f4f2c9175e78e21f32a316db"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-mysql/0.11.0/kailash-plugin-mysql-0.11.0.pom.sha512",
+      "sha256": "3dce01e6f1b3aa4a79715972b3b405f0795ab829f65b52b9d8d6db4682cd6beb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-javadoc.jar",
+      "sha256": "15b9ada76a34f7829e0e6e7ff1a31123f0e8a3b3b9463c238a24931cf5388686"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "66e9d3908f7f4fd2cf736c35d87c555a1c594b30a082ca0e05a0876d6f8d84cd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "1215a0f0c91f3fc03d6244424a0befac7648c2f1d80101aef9fc92aad22af432"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "23eb32901c01dd0ae74463e829ee91db264592b9a45bbe605b3cd5b1a3779c71"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "070faffe48365ba9d73c00d3c5e32e8fa62e7c3d6a6cefd6addb7802cc5f2d75"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "1a6250ad857649ce0b875340a8e5a1db123f5f28580a078ca37c5ac491d1ee66"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-sources.jar",
+      "sha256": "b38590652f160aa7e68fb182414a7dd99f9dc0681abe46c8fe344bf53638aa3d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-sources.jar.asc",
+      "sha256": "76ea5775f4c612c26bdbe82620acd8c0c42c68b455b5e3509a4a6db61d4c1ce9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-sources.jar.md5",
+      "sha256": "8e7632bd8fdd20cd5a5e6c5ab40a536a9eb110420ba091eea700b09100c99f9f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-sources.jar.sha1",
+      "sha256": "96bbccf37d424788675b5046e474cae3c9e574c55a7ddc657b9c5c7917dddf09"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-sources.jar.sha256",
+      "sha256": "58680d19f713bd51977032355cd41211ee66f60be65f98ede85b552a7ec8c166"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0-sources.jar.sha512",
+      "sha256": "4e8afcc51991b6ca7cf72cad60cb7a33f6d74689533ab0718d1022bd06853ad9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.jar",
+      "sha256": "d70f491130af353c6c9ead78c68128cfc2f7f1e608f50a68c2638bc36bcd9bfd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.jar.asc",
+      "sha256": "fcc4c257197786aedfa9b56a31d43e4983cba21e0b78b4411a5c2557663e195a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.jar.md5",
+      "sha256": "bee01632eae564c1d3a94582f4b31809cbca0d4aa66da230cb50eddd65db4e06"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.jar.sha1",
+      "sha256": "0d6636616c5a62a9cc89042c355e228d3fbd4edc352060d3d6dbf9b3b6e09166"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.jar.sha256",
+      "sha256": "c40e24d41c9f0dcdbd2ac29d93d0090cc1db30353496241bb7ee27ae04a5872e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.jar.sha512",
+      "sha256": "2d6b909a1b9329854fdb522f00df56ba73537ac215d6c50dc9113ffdab450ddd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.pom",
+      "sha256": "5e5d86c830f463759b4403fdf1dba07b33f5924d86b5f5259a3bb1e9bf704b3a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.pom.asc",
+      "sha256": "7e2b2613a80ac7d1031f2c33753ec84ac45807525426a97da40d24c942c35b8c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.pom.md5",
+      "sha256": "89b9b8b4b2bffa26a5a15d57672f44f1c63703f1451c2dd3894b80fdb3c366cc"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.pom.sha1",
+      "sha256": "71fbe67ef903dc504f755c6023f209c0df87e9f002a255aa6b5017051cf4be0e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.pom.sha256",
+      "sha256": "c410162c29d39a24a1757d63707a561b8d26f58c8748fbf3919b55529c4c6d41"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-driver/0.11.0/kailash-plugin-pg-driver-0.11.0.pom.sha512",
+      "sha256": "25d615e466b3522db775e1097fff81cbdfeba8dfbffecff1cef9b51a2c8f71a4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-javadoc.jar",
+      "sha256": "b8df3e1dcdcc0304f5532bba67d00258749c93e4c1cc08e1c8b484959ae981ef"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "6be9166a4abf65afc298a4d5358d85e5235a0727670ecd94d56d464aa2f5c6ab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "e56ec7a59dcb23039915658b1f92ef147b61627c1f798de74876617ff37186a8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "dbbd6242c183e4c78dece357711e786e03a743de1c92ad98afa9e91b834fd6b8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "0e412d78680059ce56c7644035906ca7490249ef6fbee431ce9dc5f92c695de4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "4e61a662b3dbfb759f729e4bcba2a6dbce2d026ec6e0999a678016fd6a7c8faf"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-sources.jar",
+      "sha256": "79dd0b799b31e250abe3c0dd4ca328d8c08b775fe1684c67c53ba308af23aa47"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-sources.jar.asc",
+      "sha256": "64bec7e3190f19710aa8e7d4b88b5b936f622393a0f7c4354207d162c7a9ec15"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-sources.jar.md5",
+      "sha256": "130c08f19127e4e9f0aadcca2e043e780590eb6d3f5432d03e86045a407a3907"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "4b69271ffb2ab715c2e8c4f675d1425f35d3f662b23bf9d34357293b10c637c3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "c04bef276c9fbcfa62c66f96a3afefe8c9924965023f3af123b7a34c7b8e7bd7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "655b8daa5b6e6b278194ac5b5bf8511ca3854f932637a5ce02321f0543ab4d96"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.jar",
+      "sha256": "275148b330bbe137c5cf34e6297a75d87d324776d3ba3b995fc7339b6c39ba81"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.jar.asc",
+      "sha256": "3d4b0747b2bc60373f02d0f50ff2faea4d95ef03260a4e758c4b7b8ddf1cac53"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.jar.md5",
+      "sha256": "3fcf2dd14f73277d865ef31c2892b733734bd82067de485a9c47b22bf7d3bdcb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.jar.sha1",
+      "sha256": "c067b479afc07732f07e7d79cfb8189f797303327fc80f85566e8b35a695b393"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.jar.sha256",
+      "sha256": "7e8c0a2602ce1419e71f7ebb09a6780471881068ba86f45e1ed33aecc54643ff"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.jar.sha512",
+      "sha256": "d8cc3cc8c3a2604ade8a3b6c0b03d5cd97014d0afeb698df231224db12a57b1c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.pom",
+      "sha256": "a55b1a8ec2887fbd7e027a165a8c32315cc1047da8d7df1fd22816febdeb4606"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.pom.asc",
+      "sha256": "a171b0cc95b81123896e2e80a7503250d6671638f5de8b3be9271d257c82c07a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.pom.md5",
+      "sha256": "994d8270a8ce8c678124767f321c0ddf8f198109292c14f7afa54d845a72fd40"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.pom.sha1",
+      "sha256": "ab21a34a0eb755b17780880c3e1f4389aae680110efb2f76ad86245c4c979a59"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.pom.sha256",
+      "sha256": "c5d12782e1a1e4023c88df115ee854a1dc686dd73abc58191b0e84ece54e5eab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg-sdk/0.11.0/kailash-plugin-pg-sdk-0.11.0.pom.sha512",
+      "sha256": "c57dc5d5be48ce8633a1c4e3bbdcd2ac8508964aa767355ec0453b78df308920"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg/0.11.0/kailash-plugin-pg-0.11.0.pom",
+      "sha256": "3fa66bef8c3ce9d1ad45cc8f33e1241b13f8a1eb7496ab2c45b45fb1721c9b91"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg/0.11.0/kailash-plugin-pg-0.11.0.pom.asc",
+      "sha256": "7fa9b8c860ea44431d45570261fd9781312f904a9b38bad18ae6d6f8466813e2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg/0.11.0/kailash-plugin-pg-0.11.0.pom.md5",
+      "sha256": "6292d37269f98d0cd5cd8622e79e243dd782a3a3572f79a288e83898c070e05d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg/0.11.0/kailash-plugin-pg-0.11.0.pom.sha1",
+      "sha256": "251e5319e1716fcf457233d224ebb8cd66320393787c906fa8608274b9d11179"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg/0.11.0/kailash-plugin-pg-0.11.0.pom.sha256",
+      "sha256": "d11ccd065c108489cbdd6a3338398d4e477d512482c8bd98e2a316d93b450e11"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-pg/0.11.0/kailash-plugin-pg-0.11.0.pom.sha512",
+      "sha256": "0aca99237e1d4b60d61728331a6b95a37182b66f21dabf65ac82f8adc54a9e10"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-javadoc.jar",
+      "sha256": "5ac2251864a9817f97bb7624ad720c9e31279f418a24b26d025d7436aa9771cc"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "52ba020868fa040f53f50b18b9e13e5e660f598ce55501098f0c9c63ab1c356b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "493d4c22d6c64b83eaacf193b6b7eb0a8ac14f242d678bcf5b1da6554de3e0cf"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "8956074a94c88ce5f83eee411bf1fba1958c589eba34cca19086b149c943b8ab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "4c5f3fb696061a76355dab8fd4fe78e4d7513ab867fa1e43a13155f54361817a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "b38329da29f83a74cbd1757c62d1c91097ca6ed177ac9e6cd90165016b3999bf"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-sources.jar",
+      "sha256": "d57cfeb65f0c1f02695278baf8579faaf41fce737de5b35d8336cde3c1c745dd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-sources.jar.asc",
+      "sha256": "068ad39474c99763058d51aca0b6d8e8d65fea3420e306da74d5d116ce5e9dfb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-sources.jar.md5",
+      "sha256": "f31ec4f15d13d649902501205e43f3b856a4d387afc9c2c93eb8542ff0c1a4f2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-sources.jar.sha1",
+      "sha256": "552bce82a54ba23132f019951206a15b048bdf308c3f873db9ef40cf8ffe4fdb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-sources.jar.sha256",
+      "sha256": "d0ed71fafb98eb36eefcbc89da8971ed34df0931d5508207851505264dddc389"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0-sources.jar.sha512",
+      "sha256": "93f1b21ee332a52b698810dfa3862b31f59f116a156427277ad44139f6ad1720"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.jar",
+      "sha256": "f670e5792652dad5746896308a98a1860dd30f96060a878b606b59455de3ab13"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.jar.asc",
+      "sha256": "99ed719edda8193e188a1c9c921e3a73355b8249af203c87bad005a512ac9309"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.jar.md5",
+      "sha256": "24f45b04834c6c8b511323b52a6e34f39629457c642104f6c81f40e6f2033931"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.jar.sha1",
+      "sha256": "2f352b819a8575df97e0832643094ce759bca48a3819ee2160012b1947ece8e2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.jar.sha256",
+      "sha256": "5019c91efa454723989554c2be52c04a1a5cb71779071cd0d2883fe6c8dbbc93"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.jar.sha512",
+      "sha256": "fab7d8b9a2a43e465c43728c78c593039e3405bdda967bd5aaa098da863bae87"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.pom",
+      "sha256": "1995980d52122681e41bbc982b091814b35f7c5e0482f9f97e3c693089f9e35b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.pom.asc",
+      "sha256": "5fb5db262258468893aede0450b20b1b11dc10562fa754dd3315352be3e01d38"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.pom.md5",
+      "sha256": "5e2742092a7d1181cf6a377adf217a7b962c17ac22f7bc44f190e91b9d5544b7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.pom.sha1",
+      "sha256": "6003967651e2cb575189ad6d4070fe879d76b5af9f1af2c05692dddee4b31df0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.pom.sha256",
+      "sha256": "9256d3a68dd2a22018e0dde5a588e208931ba957d010573300c0394332c34963"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-driver/0.11.0/kailash-plugin-rabbitmq-driver-0.11.0.pom.sha512",
+      "sha256": "caeb51ed8e9bb93eca3aa1621843bbe3d145d5434090b3968ef6ad17fa8bb85f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-javadoc.jar",
+      "sha256": "fa07616a7d75189088fa001e6bea9822f607817a6986fd3d1ec69053abc7e1c4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "ffb7e0467cc34709d40fb00c899c0433afe3794bd7b3d5b77647df3b7a1f8db5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "2b2f02bb13f8b6741e418211251268d0c8245c5cee2f0e91a6fadf2970cc2a60"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "fe0ed40336e983e518d487db571320c6471e49da48ed1b4d408fd8203a277153"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "cea4ce57c450c2c3266cae1781287ac1f18690a9062fab23ce440248e31ef5ea"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "ed729effa4beb4437089ce8db126253f8b088fb8759524bc59a2439376fe1c80"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-sources.jar",
+      "sha256": "19aa35944ffddd5b78e5c12361e3cd575f0153fb69a2494cc449a0f014c126d4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-sources.jar.asc",
+      "sha256": "82390c79d6281539868e7434f80dd3dd6ee3aced557aaf5bdf8ff4e3c9b6cbfc"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-sources.jar.md5",
+      "sha256": "ebcad7b9a6d5fd7a5a7466603b68435b57dcbe3e2c216293717d6b518b23fd2e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "d9d459afdc1e59e8cd198433eb5303662d78f17b9464dbcbd394cf19373c52a5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "031ed67bd3f64d39d0e475f0800941edca85894ad7ccf70951ee811110040eb2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "655ceffc843e16a9cfd9906b031b0af8bd2e179065dc8cfeeb1de3a929bbb648"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.jar",
+      "sha256": "ab7abc2fcca5c7e0868cb61d32cfcad9cb0de5740b6e4c2bbfa099d28ddde5d6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.jar.asc",
+      "sha256": "6488485c62a88f8308c085e495c95da838080f61b0e7843841e15e9f49789ca2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.jar.md5",
+      "sha256": "e1f3c59f94e16048b3301c690a462c36e46638b1f69ebdf3144d5639bdc5bc5c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.jar.sha1",
+      "sha256": "bb62638c54275ef405cbc4bbd466e3ef0ea004d9191d488dd735967ee2eeb2ec"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.jar.sha256",
+      "sha256": "d0b388ca5799899fa80ff85f921e979dc1dcc3e05ca7dc1c3b583f32fb50c56d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.jar.sha512",
+      "sha256": "e4e505a6a42a1e260b10fd7fdf8b23b57004643ef996a679f99607cae0420e0b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.pom",
+      "sha256": "51d0c5b1df4be665c53e111aa46b51d300489cd1b19f062f8b9bb9a420e1fdcb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.pom.asc",
+      "sha256": "e4d775c5666fba9ef9e044bf17a326930fedca636f2c59e67d9b9e32f02c4dfa"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.pom.md5",
+      "sha256": "eef19694e89f672727f55462b7d6a390bc980b1e25c59b13892b084848232916"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.pom.sha1",
+      "sha256": "3386a58aae4e1c410fa5cc2ce1511a85474a5c5657b71e48b0f9cefeef17102a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.pom.sha256",
+      "sha256": "2d21b68e5f410305859b122e7b02ff7e021dd0fa73977d546d845c41900150a8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq-sdk/0.11.0/kailash-plugin-rabbitmq-sdk-0.11.0.pom.sha512",
+      "sha256": "1d298d4ce8bd4073ab0023c9ad4236b30874d77f17379a7d56970981c148735d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq/0.11.0/kailash-plugin-rabbitmq-0.11.0.pom",
+      "sha256": "9268edf0158e1753d5cad82037c9d99ec59f178b9a4ba4250c4b810339bde941"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq/0.11.0/kailash-plugin-rabbitmq-0.11.0.pom.asc",
+      "sha256": "d50f2bb1cfee1c2a4a95d4d67f7c65e8f94ee946b0d7d743dcf72079c4b18cf3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq/0.11.0/kailash-plugin-rabbitmq-0.11.0.pom.md5",
+      "sha256": "043c50fa25dcaf03e80240920638a95947f6249d3618e7d20760186022c99486"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq/0.11.0/kailash-plugin-rabbitmq-0.11.0.pom.sha1",
+      "sha256": "28a43867255270ff881d2b4c8e7b2436ffdf0954cf971cbaec79e73e637e5723"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq/0.11.0/kailash-plugin-rabbitmq-0.11.0.pom.sha256",
+      "sha256": "71c367521447450f8e3685c4c4ce7999c29356b31dff616920f809ea24f27fd7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-rabbitmq/0.11.0/kailash-plugin-rabbitmq-0.11.0.pom.sha512",
+      "sha256": "94103905ce69ef765f17702ed6b0a195e800c2fb7dbbc3603fc5f16d61f140b0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-javadoc.jar",
+      "sha256": "9899a3d161f28775e5c19b7384b75af619cb68f64cb618305e77622e0d385f01"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "8594dbca24752051f8699545bae1090f5ac3fdc0241f5b1b57b99797ce5c9b7d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "09be26bc7fa4cd1e8b6b859c025d3b96cc4f7a724cf3e9ae6fe3cb59139d71f8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "da566fd8cffc2d0076cefd5402264e55eb982506307476dfdf60005d38060c26"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "38d56a1e6f421392ec4481e05ab3bdc2516acd34677ccee442e44e2afeddaaca"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "fc9a24b5d1a8b35f5823f20c1d19ff5277ddb0e0335d8fedc069b05743e0cb2c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-sources.jar",
+      "sha256": "f3c548641bce23540c89572cc566742f1f48335d57ed6771db5ec047ab8e880d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-sources.jar.asc",
+      "sha256": "6ac277978b4ea90e36dd77db5473ad97b535ce0091ed5ace192d9792ddaa969a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-sources.jar.md5",
+      "sha256": "77476c5d51b5b9f36db6caa89eaf1b30f536b5cd4fa0fe19bed5b59f0333c891"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-sources.jar.sha1",
+      "sha256": "64ea64b0f9aaa73dea3ec92bc6ea08b879b90909c2e894d1cb536b4f9660f070"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-sources.jar.sha256",
+      "sha256": "fc3e3ef133cb956b5ca478eb6f233788fec4492c66fbac282f2362b39d965d99"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0-sources.jar.sha512",
+      "sha256": "2167af68e535889caad746e05ba8dfc0cf141cbe50d2d68fe83cc56d8845d81e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.jar",
+      "sha256": "93e80ef53d055e3a5d425262866ae10253e51d2755b33432ec225ef19bab47ee"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.jar.asc",
+      "sha256": "9600224567b8b6886e8316702b36dab7d63859de1a3bf4cdb7e616e08d8fa7cc"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.jar.md5",
+      "sha256": "64c33d0b12ae8d21167c2f19d79f17ea123d320b869c53825f8e53ec864f236c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.jar.sha1",
+      "sha256": "c4c91d46f60dad8be382c43febab61b399c339f28bd0a4be78c8f636aa4414d5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.jar.sha256",
+      "sha256": "7e77ffbbbd2307bc49e2146782a103b0d1825d8927ad1ae0e7385342aa2a7039"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.jar.sha512",
+      "sha256": "9053b27782517b900395d2599548229414dff3cd16013f1d800f33014a49e1e9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.pom",
+      "sha256": "b2fe579e5ee5968871dffeeb93fe6abb4059a52fe81e38ea05c5dd7d5642f319"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.pom.asc",
+      "sha256": "4579abe973b0294e1b698faaeefa6cf71a63051b059f719bf8d801f9706f70db"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.pom.md5",
+      "sha256": "4679fbf05c8d570c41c223ced2256fede6e99ffb4f561d3b0c53909d69b4e402"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.pom.sha1",
+      "sha256": "7902df2158238cfafcf943de731b655ac48a33fa4e8cdb36bb809d70449d4fe3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.pom.sha256",
+      "sha256": "d467c90f23e2f7b06e9fcd4afb19b0a02268543fb3ee6a6f37fd5da0ab77fb83"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-driver/0.11.0/kailash-plugin-redis-driver-0.11.0.pom.sha512",
+      "sha256": "94dfe3b09cf5ee6ee004c38ead0d6a116c0a03977827cbf0b03ee85454b3d707"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-javadoc.jar",
+      "sha256": "601add8406152a21a6299cde2934d5141c8ee956e86f67e9cc162944477a7f95"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "40a6fa2c4f908ae6f6aeef9ff0bc2fe35471a5dd0c0b5c2b2f4d50c9c9da0e4e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "fcc0d3cbe1f8d05941caedca10a7eed611a1c3f38655e89a58f5d884a85f9216"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "e01f6886674139c7fdeb6a5f8f08899c8131d72539a2988fd52d632bafcd43cf"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "66e9852c8207c78b8502d6fd7e7210aeae6ad0f160d24a2eb8dacb97829fabbe"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "8a4c7ed59a1c2188383f4f06eb8b4c1391fb5864a71fa9b356398437212aa834"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-sources.jar",
+      "sha256": "652ae6f1054612ac95e14576d63f9fa7a43c4d08dd9af4a32966733407a625d8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-sources.jar.asc",
+      "sha256": "2f76b9951edae09c16b4375e7b2cd7913f25e448cb8a02da9b780663e599567a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-sources.jar.md5",
+      "sha256": "598261ce1654d097226d324e3779ae8f370f15ee2bc92ab14e74b16001a045da"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-sources.jar.sha1",
+      "sha256": "d4390ed6b02f1974f80d3a973e1b532cfc966ed4bc100a840c8f3d2099582f46"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-sources.jar.sha256",
+      "sha256": "f57a398877bc744090b30885bc0b6666adf50947b0f0ad2730870802344e2b30"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0-sources.jar.sha512",
+      "sha256": "8fe5ce2fb1520a8b4947c24016fdb3a430744779189f58c7a6f0a5dbd8033c39"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.jar",
+      "sha256": "289beb9599c4011344c22a465c206bba25a125fe1f8e697601bdeae5f20efab6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.jar.asc",
+      "sha256": "a487bdb81d2c534ed0ff26e5ee8891b1755ce33c658b930e21e13c6a68bf93fe"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.jar.md5",
+      "sha256": "3230385d59bec9910db85ad0d22522f0640a716800934e810f80004675111e26"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.jar.sha1",
+      "sha256": "0a3ff721b33f3f830779db5c0959b0b72d85edc01a3258fbb0be93b7d225cd7b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.jar.sha256",
+      "sha256": "3a231f52a555ad13e2a1e3df77fafd14f1c5a44dcf63c81f395538174f62e496"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.jar.sha512",
+      "sha256": "3c0d826923f2e646ea88004c66489c4f304670adc7468a4c576953770b8755b0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.pom",
+      "sha256": "c607f7bad83327964cd710ab2b78129fba3aa4d5a65feaa1744df099c7fc24e7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.pom.asc",
+      "sha256": "74845fec7dea298ed4123214ca0da04c4df8c200eb397159e6bfff393be2d280"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.pom.md5",
+      "sha256": "4f9792bd2a7d9151f4bb36d4cac581857904031eddea8f9367a66bfe10b9f8af"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.pom.sha1",
+      "sha256": "cb71308f33725ed47c1df72d0db38766c3d5e5aa84a1ac39815ca98befeee2e7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.pom.sha256",
+      "sha256": "4245b7bbdce32647148787a4e710129993ef65b48b360523071fc3aa35e362ab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-driver/0.11.0/kailash-plugin-redis-ns-driver-0.11.0.pom.sha512",
+      "sha256": "7e31b7872a68495597156c72d10b1a842cdf59b1388e44c4c5eba8a05b08494d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-javadoc.jar",
+      "sha256": "868b1b254598fba83f87d3c850cc6d49c0d84e1acccf5ea584d7a6152886d2da"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "77af09fbcdc26d73ea4e51a8aadef3669e528f2a11af156730473418c4d0a1be"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "65bc565a6a79e72ff83d1d72064f4b73362aa08a92cef932c0b640faf67b34dd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "08283e38a3df67aaf24d033dc82154dccb56f211e5c001864bb7c8f56b70664a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "4aa4fef56ae57b4d4b5ea85a331667a5c895710fe8e6c39bfa1b055b2589c13d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "9c39ac75334f7d6d35fdec4452d6099c05d121eb86148727b49653bd29347ba3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-sources.jar",
+      "sha256": "b0cc6f38ecaa2bb97eecdca2810f5283fd0940c07dd859700c5152fc0b6fcb54"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-sources.jar.asc",
+      "sha256": "63002766f6e398599910d4e486a14249ccac648dc9b5dd685523cf2d7a4288b1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-sources.jar.md5",
+      "sha256": "e0875f4dcad1dfd6b9669ad6663d21830e236906c276a4637dbadbe1ad9e1faf"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "341e5b19600307d95d54d36ba6b9319d17c2eaba875741e8c8c0182850cf0d44"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "fa23d3ec5bf83c1be3d1783649d8f70df5e8aea5624afd8034bceaa8fc2ae50b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "2b9a7b4cb210e7d0ec9474dfac7687cf282c3bccbb397e081ef3542c98b1b1ab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.jar",
+      "sha256": "43a30c33165dfbc2b33518a7bbe33f4f40ef1c6a00677465b35d04c5f3672f57"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.jar.asc",
+      "sha256": "d0d5c8bf5859d7da024dae1152467f48403c3b376d25d528edcf3f2bdc6ba1e0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.jar.md5",
+      "sha256": "3157d711a785033c4b9782c906640cba214a6048da1ad1e28468188f89980278"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.jar.sha1",
+      "sha256": "7929c279065d0eb9acd3be2547beadcefe93989dd7727ccb43e68c4ee7724421"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.jar.sha256",
+      "sha256": "918ee36cbeb9edeb360d260640a7174c6b3a01b8ce2ccc13360345ae24a1d490"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.jar.sha512",
+      "sha256": "4d5cea6a380aaf04735a1551a822a029feebad991705511847fdb2ce75304127"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.pom",
+      "sha256": "473ea2f6edb39ed1b631fe8124ebb483aaa6827e1460591387a328856a8f5e5a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.pom.asc",
+      "sha256": "12a0fb3bcca6a138cfd87d7c2ffba42a3ad19221aefea47bdd1a94aadd353333"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.pom.md5",
+      "sha256": "5f83a0bfa475ad1f5cda37d85e9f18cd8f395f0197d95ded6d2097e10ea92a55"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.pom.sha1",
+      "sha256": "4c3b68a89ec0e862f542fe67da376fdeac2d8e40f3bb9a7deb475008b8ee57bb"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.pom.sha256",
+      "sha256": "4abb25fb062b787f5a1e7fac138d39c4b92f9e409c45a29b47e1932ec6601406"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns-sdk/0.11.0/kailash-plugin-redis-ns-sdk-0.11.0.pom.sha512",
+      "sha256": "72d5bff40d22fa1f8952076326c1bd3de95799e464893776e764326f05cd4927"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns/0.11.0/kailash-plugin-redis-ns-0.11.0.pom",
+      "sha256": "107b485fc99ad152e6724285d883c827b94bced78516b02a86bb32c34660f8be"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns/0.11.0/kailash-plugin-redis-ns-0.11.0.pom.asc",
+      "sha256": "7cd58d3cb0af3bb09a2f2d125cc0265ae83bb5ec026fe3d172c5b2d31aebabae"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns/0.11.0/kailash-plugin-redis-ns-0.11.0.pom.md5",
+      "sha256": "bb710c272d0487ac27b38afe5e86ff9e010952877db6532caf96dd0cb8d4e9d7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns/0.11.0/kailash-plugin-redis-ns-0.11.0.pom.sha1",
+      "sha256": "4f8707a8395a9a3642669e26c51acda5793590ef176d9557a52415aa58e7e5ca"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns/0.11.0/kailash-plugin-redis-ns-0.11.0.pom.sha256",
+      "sha256": "4c341af43cea74da58d5b025d1f6dac5f6bfdd3752a4961a2326df687a0f082c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-ns/0.11.0/kailash-plugin-redis-ns-0.11.0.pom.sha512",
+      "sha256": "c3d70a530310899072f31181baae1364ea82b8afd34d98a3b860136de4e226d9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-javadoc.jar",
+      "sha256": "96260748936dfebd29410cd8ebf211a5e3b0769ebafc0e24a4c22134c61a33e8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-javadoc.jar.asc",
+      "sha256": "4289a15db06b2aeeb9cdbfcaa7154d8b8d16bee5d060fe574f88cffdf121ff0b"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-javadoc.jar.md5",
+      "sha256": "f65f56cf7613ca52c60db30529763ded8fd48a101dc27751ad26c63a39938eb3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-javadoc.jar.sha1",
+      "sha256": "498bbc8007386061fe9563c13e52f022949cad6484ce812e65e09e4d5d98442e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-javadoc.jar.sha256",
+      "sha256": "afd157cd21fcf28bffe18acaa2aa0db86b5e697b1ee1bf2bb4a3461f25f9c663"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-javadoc.jar.sha512",
+      "sha256": "5284973e102dfa873b8117c6b84553cd0e50fcf7066942d52518cbd25b1acaba"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-sources.jar",
+      "sha256": "a4ec63bea565a4c32065d0deea34890f6fad191a475675643b64fc2fcd1e3626"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-sources.jar.asc",
+      "sha256": "d22bcb421984b927f0f2fe766072c4329ac4d8a33b1551c7997ee2aa3738478e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-sources.jar.md5",
+      "sha256": "4cd49f33512af97af3495b2e0d3a0082a1c80177420f30346a895592a7338c74"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-sources.jar.sha1",
+      "sha256": "4eb6e45e66a180f3a8039ca2359fe2ed67fbd994129131b0365b8a288ba2bf65"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-sources.jar.sha256",
+      "sha256": "8ea6b089cf1749e08e69b2e22f317565347d55c01ccc97b3b106974d26bee516"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0-sources.jar.sha512",
+      "sha256": "a0307f2a3f67e76570dbad6cfae07e44231bf83cb3178c3a57214615025b8b10"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.jar",
+      "sha256": "a7292934f139eb803c493170be9f651cf9905d01c78d51439830807bcfd88dbc"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.jar.asc",
+      "sha256": "cf8817be60d47f412fe64a3c56566c45c6a36c0c40e35761627558c44dc62fdd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.jar.md5",
+      "sha256": "368476ef91752ae571873dd05bb7905bd9f8ebcb40b340074d59010a15676960"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.jar.sha1",
+      "sha256": "0d4c00d0234436ab074ae983f4efe1b4ddd809b03955e1dfcc6557af384e6cd6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.jar.sha256",
+      "sha256": "94b6b2ebf70648273e72fc1fe9792806ad16614f4cef974f1c41c662ed7e0891"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.jar.sha512",
+      "sha256": "d35838757dcb42f1e33ce4b1a1bd7b05d411965540ceb317b4336a4044a21909"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.pom",
+      "sha256": "c1b754dfbb6b60a5aaf1e8b2b695d9e1fb89fd4de8a9ea356e9ed759d72c7aab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.pom.asc",
+      "sha256": "911f4d06d03f9c30ba85cd2af9ae95cc4b67045977757b23188d2474f70f6a79"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.pom.md5",
+      "sha256": "235a79a28fbd157fe332598908b24d281c6de74338641800453e8bf6badd1bdc"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.pom.sha1",
+      "sha256": "7eaff43557029ecc14148b5975a3bc29f32183c610a87a848c906b7e7587965f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.pom.sha256",
+      "sha256": "843cd388c0f392443afc8593569b8905d4f2696ab80d557f5c246ddd69becce0"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-driver/0.11.0/kailash-plugin-redis-pinned-driver-0.11.0.pom.sha512",
+      "sha256": "5376c0bb2660104d94f53721635f5dbf14486ad436747ac13a49a09d015ec81e"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-javadoc.jar",
+      "sha256": "242a4796ddf1c5da5907f1aa945d0796d52fbfd66518cdfc9fdc9833d46e2262"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "bb3e584635bad3f5098ecbcb5f33443582de3f4b30bbd699c9baf4450eadd8c4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "6cd38842c93baaaa67c1aac912826bee091e0da40c765c296177f20ac1842dd9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "c43b0a5078cf0009910b0b51a7335d85ea93e0566f2940b3e2a52584933e19d2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "aa320ba753640d760bb13efa4aed793f59028d9e62b8642d2009fe335d801f33"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "3993244705951a4faa43af70cff80ad4ac6a3a67046c6a4f9a80b71ea9ac95aa"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-sources.jar",
+      "sha256": "f3fdfd49e74443929f4d957f84f71894da1b061cd9efd50a53c07a33c8fa8b0a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-sources.jar.asc",
+      "sha256": "ffb159b33d29fcb1df0223803e673fd043f9593360393dbca657af7f29323f07"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-sources.jar.md5",
+      "sha256": "88951fdfa2695d966143cd461f904351858518d66bdea688a030705ea6e682f9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "ccff8fef3907a257d4362dddc38d371f2cecc5c1886f9bdfacb8880cae2dd6e6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "184585e48250c2b38504478a7428c9d17468ea6704e27fed51d46371cf331727"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "8e746f70553c6c58b0cb5e3e655e22edfc901c9be7df2050cbfd13d796c6703a"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.jar",
+      "sha256": "2d6a80470a7b895d8fa64b78eef83e237f059f59582d6a3d22136f9498462757"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.jar.asc",
+      "sha256": "d7e278a107e20119346ee237c1b0370327c04f4dff3ae340f30e624ec8c6d540"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.jar.md5",
+      "sha256": "f54b8dc6bfbc6e44d54bb66a922a71971cd8170c9056ab7e7ce66a38373c72d8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.jar.sha1",
+      "sha256": "020f61e509c9fd835a84e9960c56f5d80b50a8057c2590c5ee11553ba7af0226"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.jar.sha256",
+      "sha256": "9ff66849b660dbb9f4410a77c1dde65bcefa2967cadce687ecfe6c499e330fe9"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.jar.sha512",
+      "sha256": "ad402e8410dabf33b8cee79b38580f2a350ff800cc81a26c1f09b1192f729f21"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.pom",
+      "sha256": "467535f86ead1f004e1a5d9804a50e03b1ff0d8573920586a06160c2891d5754"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.pom.asc",
+      "sha256": "6836212b368c831b0761631395571670f5989636974f054720c850d518cf8875"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.pom.md5",
+      "sha256": "313f287115d3198c0cb3f5b86ef66a87fc20985100642f40520c50d2af643219"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.pom.sha1",
+      "sha256": "0305987e421c35e3208ab6c611f1668c7780e765b69e9b155876927e5640ed00"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.pom.sha256",
+      "sha256": "13e9339e53605a09ad161aa14f17c4638a8dcff1fb4da60cdf50067b4a5f2c75"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned-sdk/0.11.0/kailash-plugin-redis-pinned-sdk-0.11.0.pom.sha512",
+      "sha256": "c1e7560d2bc889aa7213f895fb8a28c25edb68f9088837434bf44b5d2b563d89"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned/0.11.0/kailash-plugin-redis-pinned-0.11.0.pom",
+      "sha256": "40a9698024474ec59f2c76fad9db99e5174f03dc25a72c5a616330abb36ddab3"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned/0.11.0/kailash-plugin-redis-pinned-0.11.0.pom.asc",
+      "sha256": "532bb136eddb76ffe7bec9835ba724fd5b58c28e41cd83cf24bd36cf1a17c6e8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned/0.11.0/kailash-plugin-redis-pinned-0.11.0.pom.md5",
+      "sha256": "36d34ff0061d5677ac121652683204fea5e39f377b1e82673ada1885c9b4ecab"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned/0.11.0/kailash-plugin-redis-pinned-0.11.0.pom.sha1",
+      "sha256": "ed89abc65befebd1eac93fcb72a1c44724dbc7f6953cae02854928760741407d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned/0.11.0/kailash-plugin-redis-pinned-0.11.0.pom.sha256",
+      "sha256": "b73e5e85e9791aab6b08234284f8411b3df088179d7bbc179002fe2dba8cdf3f"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-pinned/0.11.0/kailash-plugin-redis-pinned-0.11.0.pom.sha512",
+      "sha256": "8b916751dc75b63a74842c973bb7b1e3ea7bfab2f428f3212a51c80d3f0700f7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-javadoc.jar",
+      "sha256": "651bcf2659cf64409b7a1eecbd07e056c4af9605dd9dc5e2fa3c0ad1a6c69163"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "96e95a3a79c24d99cc57239e1bffee343f5c844334b927cc529bd0f4be4543df"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "2d9caac44e8eb7ae248cbf2ccf0794b578afb13c22e47d319fc669e6b5243024"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "0404438af31eea5b670bbc16cdc48634036b8ec8167c8f9f4e48028d31ac9e81"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "1579d076aac2b798a69698806c873dc8b895f783703334b7f8981a0481010c26"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "2a754a4788d0fa18bb8d597c8fd19eba5a8d7c941c7ace374ddfd0550b16cc17"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-sources.jar",
+      "sha256": "94362aa55c5b40f65f0c90df72c5477dc53f372bff9ff0618c174cfb23bd346d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-sources.jar.asc",
+      "sha256": "1bd4c87d647d1859500881236d96eb5e1c661dabba765154c83c22eeb841f21d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-sources.jar.md5",
+      "sha256": "d6ea17551b151b673de34ae2f448bcc276b47eada47cc2cf5444e636ee4b7c13"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "be5ba00ca5a8d14346bf21b09b6290a5a963434c2eb28fcd48440f13c66cc5d1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "99ca67ac66849040e2fb8284461205f1883daa0e5968c0c409ef353ac7c24c09"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "41ccb85440f399c78ac830ef3fac37cfa66297e9096f86dced4a4bc0b762b3f2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.jar",
+      "sha256": "5fdde2586b8d3df0002667f161316fab4617520bf598f63756eede93c07df1c7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.jar.asc",
+      "sha256": "9b4a8200f0177b20a375b4a16a2dc93ca9ada634877dc32ee58a820aef3cec07"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.jar.md5",
+      "sha256": "56df2cd75742a57c454be185a03306dfdcfa8e7b603e9baca873fc05a5c415b5"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.jar.sha1",
+      "sha256": "b524bedad1a77f4f7f1d10f78c7b22536fd85ed8cfae1719d71f6a6373014746"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.jar.sha256",
+      "sha256": "8405f0c6da379633c9873b257272731dddf071adcc455d0bcba8b9da51585cb8"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.jar.sha512",
+      "sha256": "6e780d5d1aa30b6d05d9c70a26d547322f35d18518f842b415a8630b3e598377"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.pom",
+      "sha256": "e9582b40b674149811b4ff20eddd02d61ed9bcea388d3900a22904435c82c2d6"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.pom.asc",
+      "sha256": "8cdfba1bc54623e90e8a2848ae3eb0d7e24b270d6c1d367a89afac972b6964e2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.pom.md5",
+      "sha256": "34e7783c2831cb0b4ee0d1b806f8d0bc918d5c081776a2749209e350caea3394"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.pom.sha1",
+      "sha256": "7996f2e412daeaba718ad36c2d74fc8f441147b8615203dba9aa1c273f43be33"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.pom.sha256",
+      "sha256": "1c107c837b4bcf7246270dd8b99883d0093a40db622b4cd7d01da8cf92dfadcd"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis-sdk/0.11.0/kailash-plugin-redis-sdk-0.11.0.pom.sha512",
+      "sha256": "b7d41f8b5fc4fb9bfae6878511ef0437308d5d6b5452c74f184353046faf0ec7"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis/0.11.0/kailash-plugin-redis-0.11.0.pom",
+      "sha256": "be549fc54147c803cdee3613ce382c5ab2441ba3cd562c2ba0bdcfdbbe87c5d1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis/0.11.0/kailash-plugin-redis-0.11.0.pom.asc",
+      "sha256": "42d01b72fb5bdf30fd545f375f30094b5295a223d26300203a5e327fd5a3334d"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis/0.11.0/kailash-plugin-redis-0.11.0.pom.md5",
+      "sha256": "c8029faf966b46524608fb9b27d6e6dbfbc1773c96dc18e23384a28c9eba114c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis/0.11.0/kailash-plugin-redis-0.11.0.pom.sha1",
+      "sha256": "3abcc27f900d942f1b0451b696fb018dde676dcbef73ec964958a0c5bdfaea6c"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis/0.11.0/kailash-plugin-redis-0.11.0.pom.sha256",
+      "sha256": "43edd46f42941d923c5596672150008e2b66a1b6c2256c6730e3fc45f399fc59"
+    },
+    {
+      "path": "com/wxcount/kailash-plugin-redis/0.11.0/kailash-plugin-redis-0.11.0.pom.sha512",
+      "sha256": "e4c3636b4b4728fe4338bc8570c47c7037bc00230d56ccef766a2dbd15ea8a80"
+    },
+    {
+      "path": "com/wxcount/kailash-plugins/0.11.0/kailash-plugins-0.11.0.pom",
+      "sha256": "ec0bfd1b058520fe09455434e9b9b68625a51ed92c669d3cb611f8edb0fbfcd4"
+    },
+    {
+      "path": "com/wxcount/kailash-plugins/0.11.0/kailash-plugins-0.11.0.pom.asc",
+      "sha256": "4ee8497349bcd77b8f5af63b6b7fb784678c824457d780f15cdcf287a479a4e2"
+    },
+    {
+      "path": "com/wxcount/kailash-plugins/0.11.0/kailash-plugins-0.11.0.pom.md5",
+      "sha256": "148ad43f35aa76c8616396dda72d2a5bc38df8ee882e45b89bc6c2af2c221e46"
+    },
+    {
+      "path": "com/wxcount/kailash-plugins/0.11.0/kailash-plugins-0.11.0.pom.sha1",
+      "sha256": "465fd6a5d27464958e8f27bb27e65f870340c64456e7440650f0a82fd22dabb1"
+    },
+    {
+      "path": "com/wxcount/kailash-plugins/0.11.0/kailash-plugins-0.11.0.pom.sha256",
+      "sha256": "8bf0500c054668eb6a21acf20b4c634c5b63db99da1de377dbdbe44d259a0f18"
+    },
+    {
+      "path": "com/wxcount/kailash-plugins/0.11.0/kailash-plugins-0.11.0.pom.sha512",
+      "sha256": "0fb094a45f26a9c18bc91ee1a15755023fb141174b5a676cd4ba9edafbf632bc"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-javadoc.jar",
+      "sha256": "8d9e426cf423cceac09f4d2994cbee8df70007baeaaacb2a6a8337f1a6189574"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-javadoc.jar.asc",
+      "sha256": "2bb690b7c945159d7d7656e54d8811de2f9811679b89f6fff425686c56682b64"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-javadoc.jar.md5",
+      "sha256": "013bb92f60f6fa95f82250903eb291b97db53033e1836a7eced82e681f487205"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-javadoc.jar.sha1",
+      "sha256": "bec9d9a7f707112808f1fc4af277bc5d96749004219c364b66be86f3879c332a"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-javadoc.jar.sha256",
+      "sha256": "e71a5a7df55a7f980883ad5e8a3dd9f4a8f9216c16a7207681ff49f586579381"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-javadoc.jar.sha512",
+      "sha256": "bd59ff438f0ee5bb9e1da6782d5f454e9928e9cd0724c2bd2b9197ebca075d11"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-sources.jar",
+      "sha256": "38564d9444b57d85e8808c310ac32cd13498ed1bb3da8d2ce3533c030118d92a"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-sources.jar.asc",
+      "sha256": "b1217415ad1cfd85834bcefa71640ce389a53347b56bbe189f8f50860a711aca"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-sources.jar.md5",
+      "sha256": "50b63be6b298c26f74a4ceb531949238693f96179f5e89d410022af8618af881"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-sources.jar.sha1",
+      "sha256": "99e3f1133b0322595c6f5b2295edf222fec8e66a4e71ff75561f57e96b5ac40a"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-sources.jar.sha256",
+      "sha256": "e42ba40da1dd11461f4cb9b0c463c48e6aa9624c7421fe4003b31d4c03d8e7f4"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0-sources.jar.sha512",
+      "sha256": "aa3969055b13bd376d460426b7bebd79ec3c9ce80a95dd6b8fc0bd83d1e1152e"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.jar",
+      "sha256": "2287c24efe79bd6c510ce545d36e693ca72de5230ddec195617750d146d35212"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.jar.asc",
+      "sha256": "4551a363e184616df518b074950315ca6f15fc8f5c6c2df396489c040b3ed315"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.jar.md5",
+      "sha256": "798c067e1657420f0595e16885b420342d454473b8ba4003c861876e4476444f"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.jar.sha1",
+      "sha256": "ec59085f44a4866b4f605c1f412a63b68a2df9d16868a4515ce59bb63a64d959"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.jar.sha256",
+      "sha256": "1bdf422e3152df65be9c9f8fa890801a45f9576480d803869ae7d6b3e7c24177"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.jar.sha512",
+      "sha256": "7e2785e1c7b8c5a6db4c279fec3bdfce9e37c82834b4dbde8cb649a08f8899b5"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.pom",
+      "sha256": "b1a3451ed33e42be4138e3cc32cea53203607f3844cfaf5c8799aa6de09b078b"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.pom.asc",
+      "sha256": "c4e557c91ea9fcb02bba8670286e3a37b5a0ba31383695af45833e8f33b87060"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.pom.md5",
+      "sha256": "ed8105c6b41361058f03a3bcfe3c0838e77759a8f776172e3120746287d5291f"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.pom.sha1",
+      "sha256": "48d70001e862d236394b3fb2e70587c7c57646a673f0f410bbbcea4f24d623c9"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.pom.sha256",
+      "sha256": "0f8d660f6cb213a7959ee049091214a9b6ef0cb3358b36e0becfdb02a009e12b"
+    },
+    {
+      "path": "com/wxcount/kailash-redis-common/0.11.0/kailash-redis-common-0.11.0.pom.sha512",
+      "sha256": "0bf3519b066bcc822d70d88ed24c54518151ee9c5af25d0574beda5fa65d8aef"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-javadoc.jar",
+      "sha256": "ef583dcf64fb81b6873bcbcf3f3a16f1c7efba4181fd005910ffc9bb4002ad62"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-javadoc.jar.asc",
+      "sha256": "a238330a9e14cdc527a8ff00f481adc6d1394e3211af38bcd04cb7a3b4a89e7d"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-javadoc.jar.md5",
+      "sha256": "9385fd8d91e8bd39bb7ca09a66bd7bfc9571b9ceb1b771f97367f44c5d7d1e3d"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-javadoc.jar.sha1",
+      "sha256": "4aaf5f25de16026d0e76dab6a5b8ba040c8c3cba5b775aea522c93d864da746a"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-javadoc.jar.sha256",
+      "sha256": "4e5c9561e8e846ddcfe4260f67eb1939b8f01287284fe757817e5bc30bec5d9a"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-javadoc.jar.sha512",
+      "sha256": "e35de6ce54286d5e31bf4710004c16875435fea54e5631b1ab6aa3450eafb28d"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-sources.jar",
+      "sha256": "a1ab7fa5f9a57b19bc44e4b92aacf15cf3b93d84bd76b1dbe85c17cdbe274374"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-sources.jar.asc",
+      "sha256": "bf54f6c29ba6340887b351658cae0537a97730538c4a981e9825f2a36ee31ab0"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-sources.jar.md5",
+      "sha256": "41c759371cd2c4dc83e164abde1973f99c89f7d3126daefd0f14d7ae19708ece"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-sources.jar.sha1",
+      "sha256": "996e40effea3a36f5af2bcb60ab91c926e272e8d108b442001833c580848fef7"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-sources.jar.sha256",
+      "sha256": "f3e4e7e1e8d50d244c1dde89d841d56d77c09f55b95dd11e79ee2e7b4dbc0628"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-sources.jar.sha512",
+      "sha256": "2d35279e3b118a5ff4470ee773984bd788de5fa0dcb964a7343ea6c409b10502"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-tests.jar",
+      "sha256": "1ad58aefcfce39fe76dc84b143e7caf3d66a28c98714f6c699c686f9f732dcc4"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-tests.jar.asc",
+      "sha256": "29b329b284a8052c1e86542171736cbea40dfba06b3d62d838d2494fc4199fc2"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-tests.jar.md5",
+      "sha256": "c63a3232fcf0da942be81db4f7db082c1bcbe4677c9cee2b822b2adba985c25c"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-tests.jar.sha1",
+      "sha256": "dc3afc56e17e69c8cf251f45983846f14da1f2d722eb2ea235821cbab499a9d1"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-tests.jar.sha256",
+      "sha256": "2b4cbb67011d1ca5acc88ea7c2285b6eb15c7012c76388bfc54d77f455ba61fc"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0-tests.jar.sha512",
+      "sha256": "98b994feeae44df77b0c00a3b4543f5a634a4c00710eee415079729cc00c0d79"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.jar",
+      "sha256": "02b940dd1621a500a46d02d33358b975d7bcc177b1db4ce7d587a450800a8643"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.jar.asc",
+      "sha256": "b22802b953fbeefcb6ef475f27d0b148004bbab9c136a46a173e08226c0c8361"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.jar.md5",
+      "sha256": "de31c566bfb0a38c5dcd8ae58fbecce86aec78c8ea2010adeadd25420860efb5"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.jar.sha1",
+      "sha256": "0911f9603930fad35defbc50a2dca369bc8926c5f875771260818610b4b450da"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.jar.sha256",
+      "sha256": "afdad4b152d6af73c6147fa8b5f9a410e84fbac5e43dca0f5022d52792d8c188"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.jar.sha512",
+      "sha256": "6d6f6770315e4e096200d37216d30365cdb508e3554dfb6983cbc41840ef8712"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.pom",
+      "sha256": "e7f6dacb5e1ed40630215d9e9861a7a3e982d4f52706c4e4170c7c57013650a5"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.pom.asc",
+      "sha256": "880e846f9346b9775339a393abb383d05a5c9594d02287809ec8e7d0a58d4f6b"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.pom.md5",
+      "sha256": "f252d2fa07f22634193f18421095862c08662ab35b6d59d59c7b851eccc07553"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.pom.sha1",
+      "sha256": "5d33f0824301a617c31aa22eea73635f8eb7ad0fd9b4373a89a94f673cd55557"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.pom.sha256",
+      "sha256": "76f83dffb3671ee0028a4d5d9b3f39bbb74394305d933e974c2975a2e47501a5"
+    },
+    {
+      "path": "com/wxcount/kailash-sdk/0.11.0/kailash-sdk-0.11.0.pom.sha512",
+      "sha256": "76991055ce869a67b30e675d9b8865fd9c77fd6ab686279f16938f785818d964"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-javadoc.jar",
+      "sha256": "22a93f6ce31012040823f912e5177a6174a7ffb8165a68b58351783ddab0833e"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-javadoc.jar.asc",
+      "sha256": "2abe36a4daff02e0f6c89d5b5b5a3f821725cbbb58b2f885c5557c52cda2b01e"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-javadoc.jar.md5",
+      "sha256": "184d0d560468fa42991727d211ffb25f2d0d628371cede99f70230433a6601f6"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-javadoc.jar.sha1",
+      "sha256": "b31084bf69a715e2c62a65861d7ddea281ec6945f166ff020903132094884097"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-javadoc.jar.sha256",
+      "sha256": "8a08a14e9536a9aa15b08dfda0f18e28df84fa67683efe1e1214d13ec3f7adb4"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-javadoc.jar.sha512",
+      "sha256": "a461c21b6fac59a45e649cc31319a0fdba88b9539ca8fff564f4e5df52cf6be1"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-sources.jar",
+      "sha256": "0c53f9722f897aa60dd4eab1889253c5cc3e0ab0c0d810635f894c27f38b23e8"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-sources.jar.asc",
+      "sha256": "06a3df691ac5fe3e68e15849de472f651630f13b74494221dc7e76467f5e9408"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-sources.jar.md5",
+      "sha256": "9c2b6d5cf510e11dd8c563f78f6a5025a973f833c10176e10564d0a827377bef"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-sources.jar.sha1",
+      "sha256": "307564447052145fe07c2cbf30a300da947a8da5e47d77e085ede3f7fc7b1bf6"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-sources.jar.sha256",
+      "sha256": "f9362d14b7d825968e07cc3c73ad55831ab268e45c3d8746d21eb284dcbcf822"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0-sources.jar.sha512",
+      "sha256": "5834c8a12878967d2b49bdfa918754e11342e5cc98d96b5dfe2603fa3d823d2e"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.jar",
+      "sha256": "88f37863dd3675391828116d330ed26a23203d154f2319a7da9001be59ce1290"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.jar.asc",
+      "sha256": "5fc4dfd802b3b77622695588793767a28c706df7542a97debcf617c5e090626d"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.jar.md5",
+      "sha256": "f2f4e9d4084feaedcf7e6ce9ef3d0bb9f7f992686a88161de2e80458affd83ec"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.jar.sha1",
+      "sha256": "2b210686440913a7381d4a07672a59ce5ca114217118198b7b1cf71efa16eb8a"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.jar.sha256",
+      "sha256": "8a7b34f806c01f2ddc9a649f27e54e9375b79f8ca04882df3f0c72fae9582180"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.jar.sha512",
+      "sha256": "b06687a9d967aced0a63642811a679a1a6ccf85c52520f0c5a6315c5d82cac0d"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.pom",
+      "sha256": "0758084dac4d16dfac095b1ae9787701270ab0e55537990ba772037f398b8f32"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.pom.asc",
+      "sha256": "e2e0ac9a123cb6ec2d68aa01c463e94d9afaa3227e39bab0b48fbfdc1e0269f4"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.pom.md5",
+      "sha256": "c0579c0eff9c7053f6d7d1790a0307f609980566e37543cf3855b1323507ff74"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.pom.sha1",
+      "sha256": "dedb06a616ee08bf0a29aeccdda21f2521d99ae837a522ef43db6a523e0549a8"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.pom.sha256",
+      "sha256": "6b7ab23f9cea375da8c9af8149f215e755f66101d47cceddf7233c5d4febad07"
+    },
+    {
+      "path": "com/wxcount/kailash-test/0.11.0/kailash-test-0.11.0.pom.sha512",
+      "sha256": "290cf12efefab06ff59b5eda42aa32cc4edd0d82f064bc9cbebe80cac5988662"
+    }
+  ]
+}
