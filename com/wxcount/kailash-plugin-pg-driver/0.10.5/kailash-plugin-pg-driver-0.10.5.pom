@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-plugin-pg</artifactId>
+        <version>0.10.5</version>
+    </parent>
+
+    <artifactId>kailash-plugin-pg-driver</artifactId>
+    <name>kailash-plugin-pg-driver</name>
+    <description>pg plugin runtime (PostgresSlotDriver + PgProbe + PgIdentifierValidator + auto-configuration, package com.wxcount.kailash.plugin.pg.driver) - implements kailash-sdk SlotDriver SPI (schema name isolation + credential group role/GRANT; per-instance JdbcTemplate from registered instance catalog, instance-pool 2026-09-03)</description>
+
+    <dependencies>
+        <!-- pg DTO 契约（同插件 sdk 子模块）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-plugin-pg-sdk</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- kailash-sdk test-jar（tests classifier）：driver 契约 harness（DriverContractHarness/SequenceRecorder/
+             TwoPhaseSequence，kailash-sdk src/test 的 com.wxcount.kailash.sdk.test.harness 包）——L2 契约 IT
+             （PgDriverContractIT）与 L3 smoke（PostgresSlotLifecycleIT 的 BPP 接线）共用同一份「19 方法两阶段调用序列」
+             定义。test-jar 的 test-scope 依赖不传递，junit-jupiter/spring-boot-test 消费方自声明（本 pom 经
+             spring-boot-starter-test 已有）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-sdk</artifactId>
+            <version>${project.version}</version>
+            <classifier>tests</classifier>
+            <scope>test</scope>
+        </dependency>
+        <!-- wxcount-common：异常基类、ErrorCode。版本由父 pom
+             dependencyManagement 统一管控。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-common</artifactId>
+        </dependency>
+        <!-- spring-boot-starter：插件装配类（@AutoConfiguration/@ConditionalOnClass/@Bean）的 Spring 注解所在
+             （spring-boot-autoconfigure + spring-context）。版本由 spring-boot-dependencies BOM 管理。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+        <!-- Testcontainers：IT 设施（src/it 的 SharedPgContainer 起测试 PG 实例并注册进实例池）——实例池迁移
+             （2026-09-03）后生产不自起容器（PG 来自注册实例），scope 收敛 test。 -->
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers-postgresql</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- spring-jdbc：JdbcTemplate 所在（PG driver 用 JdbcTemplate 包 SharedPgContainer 的 DataSource 跑
+             information_schema/pg_stat_user_tables/COPY 等）。版本由 spring-boot-dependencies BOM 管理。 -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-jdbc</artifactId>
+        </dependency>
+        <!-- PostgreSQL JDBC 驱动：PostgresSlotDriver 直接用 PGConnection/CopyManager（COPY 批量灌 seed）。
+             版本由 spring-boot-dependencies BOM 管理。 -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+        </dependency>
+        <!-- HikariCP：SharedPgContainer 的 DataSource 用 HikariDataSource 连接池。版本由 BOM 管理。 -->
+        <dependency>
+            <groupId>com.zaxxer</groupId>
+            <artifactId>HikariCP</artifactId>
+        </dependency>
+
+        <!-- Lombok / SpotBugs 注解：driver 用 @Slf4j / @SuppressFBWarnings。provided scope 不传递，插件需自声明。 -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.github.spotbugs</groupId>
+            <artifactId>spotbugs-annotations</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- Test：统一六件——kailash-app + kailash-test + kailash-client-java + spring-boot-starter-test + testcontainers-junit-jupiter + wxcount-common-test -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-app</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-test</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <!-- kailash-client-java：生成 client + KailashSlot fixture——REST 级 IT 经真实 HTTP 调 server 自验
+             （design §3：插件 test-scope → client-java 自验，不传递）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-client-java</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers-junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- wxcount-common-test：ItInfraImages（infra 镜像 tag 单一源，src/it 共享容器镜像）。
+             版本由父 pom dependencyManagement 统一管控（${wxcount.version}）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-common-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- surefire：只跑 *Test（*IT 由 failsafe 在 integration-test 阶段跑）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.class</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*IT.class</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+            <!-- build-helper：将 src/it/java 加入测试源码路径（IT 与生产源码分离）。 -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>build-helper-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>add-integration-test-source</id>
+                        <phase>generate-test-sources</phase>
+                        <goals>
+                            <goal>add-test-source</goal>
+                        </goals>
+                        <configuration>
+                            <sources>
+                                <source>${project.basedir}/src/it/java</source>
+                            </sources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- Failsafe：forkCount 经 ${it.forkCount} 属性化；reuseForks=false（每测试类独立 JVM，
+                 与 engine/app 一致——Shared 容器单例跨类复用靠进程级单例，不靠 JVM 复用）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-failsafe-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*IT.class</include>
+                    </includes>
+                    <forkCount>${it.forkCount}</forkCount>
+                    <reuseForks>${it.reuseForks}</reuseForks>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>integration-test</goal>
+                            <goal>verify</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

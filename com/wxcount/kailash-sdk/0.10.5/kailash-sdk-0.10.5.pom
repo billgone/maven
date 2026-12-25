@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-parent</artifactId>
+        <version>0.10.5</version>
+    </parent>
+
+    <artifactId>kailash-sdk</artifactId>
+    <name>kailash-sdk</name>
+    <description>Kailash SDK - Slot lifecycle API interfaces and DTOs (contract layer, single source of truth)</description>
+
+    <dependencies>
+        <!-- wxcount-common: 异常基类、ErrorCode、分页类型（Kailash 复用 tangka 通用基础设施，首期不自建 kailash-common） -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-common</artifactId>
+            <version>${wxcount.version}</version>
+        </dependency>
+        <!-- Jakarta Validation -->
+        <dependency>
+            <groupId>jakarta.validation</groupId>
+            <artifactId>jakarta.validation-api</artifactId>
+        </dependency>
+        <!-- swagger-annotations-jakarta：DTO 字段级 @Schema 描述（SlotSpec.precreateResource /
+             EsSlotSpec.indexSuffix 等），经 springdoc OpenAPI 导出流入五语言生成 client 的
+             docstring。jakarta 变体与 springdoc 消费的注解同 artifact 线（javax 变体同 FQCN 双 jar 会
+             运行期遮蔽，见父 pom 注释）；annotations-only jar 无传递负担；版本由父 pom
+             dependencyManagement 统一管理（本处不带 version，同 springdoc/spotbugs-annotations 范式）。 -->
+        <dependency>
+            <groupId>io.swagger.core.v3</groupId>
+            <artifactId>swagger-annotations-jakarta</artifactId>
+        </dependency>
+        <!-- SLF4J API：CredentialGroupRegistry 的安全事件日志（失败锁定触发/锁定期拦截/弱口令拒绝，
+             H6 2026-12-02）——api-only jar，零实现零配置传递，运行期绑定由宿主（kailash-app 等
+             Spring Boot 宿主的 logback）承接；版本由父 pom spring-boot-dependencies BOM 管理
+             （本处不带 version）。 -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+        </dependency>
+        <!-- Lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
+        </dependency>
+        <!-- Test -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- mockito-core：CredentialGroupRegistryTest 的 joinGroup null-username 防御分支补测需要
+             mock record 形态（SlotCredentials canonical 构造器拦不住的非法组合）。BOM 管版本，
+             test scope 不入发布物。 -->
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-core</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- assertj：SlotNameDeriverTest 等 sdk 单测断言（matches/isNotEqualTo/assertThatThrownBy）。
+             版本由父 pom spring-boot-dependencies BOM 管理，与 kailash-client-java 范式一致。 -->
+        <dependency>
+            <groupId>org.assertj</groupId>
+            <artifactId>assertj-core</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- Hibernate Validator + EL：SlotSpecValidationTest 用 Validation.buildDefaultValidatorFactory()
+             验证 @NotBlank/@Valid 行为。spring-boot-starter-validation 传递依赖
+             hibernate-validator + glassfish-expressly（EL 实现）。版本由父 pom
+             spring-boot-dependencies 4.1.0 BOM 管理（9.1.0.Final，支持 jakarta.validation 3.x）。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- spring-boot-test：harness 的 RecordingDriverConfiguration（L3 smoke 的 BPP 接线）用
+             @TestConfiguration（org.springframework.boot.test.context）——@TestConfiguration 被 Spring Boot 的
+             TypeExcludeFilter 跳出组件扫描，只有显式 @Import 的 context 才接线（未接线的 IT 零影响）。消费方
+             （各 driver 模块）的统一测试六件已含 spring-boot-starter-test（传递本 jar），test-jar 编译/运行形状一致。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- Testcontainers：按 driver 测试分层设计 §3.1 落位（test-jar 的依赖形状与 L2 消费方模板同源）。
+             harness 本体按设计 §3.4 不内置容器、不引用任何 testcontainers API——容器由测试侧自备
+             Shared*Container 后以 InstanceHandle 传入。test scope 不传递，消费方（各 driver 模块）自行声明。 -->
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- test-jar：driver 契约 harness（src/test 的 com.wxcount.kailash.sdk.test.harness 包）随主 jar
+                 一起 install/deploy（classifier=tests）——L2 契约 IT 与 L3 smoke（各插件 driver 模块）经
+                 tests classifier 消费同一份「19 方法两阶段调用序列」定义（设计 §3.1 方案 A）。harness 类名
+                 不以 Test 结尾、无 @Test 方法，不会被 sdk 自己的 surefire 当测试跑；maven-jar-plugin 版本与
+                 manifestEntries（Kailash-Sdk-Version）继承父 pom pluginManagement（L470-483）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>attach-test-jar</id>
+                        <goals>
+                            <goal>test-jar</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

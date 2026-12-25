@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Yiting Qiang
+    SPDX-License-Identifier: BUSL-1.1
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.wxcount</groupId>
+        <artifactId>kailash-plugin-chrome</artifactId>
+        <version>0.10.5</version>
+    </parent>
+
+    <artifactId>kailash-plugin-chrome-driver</artifactId>
+    <name>kailash-plugin-chrome-driver</name>
+    <description>chrome plugin runtime (ChromeSlotDriver + auto-configuration, package com.wxcount.kailash.plugin.chrome.driver) — implements the kailash-sdk SlotDriver SPI (per-slot CDP browser context on registered chrome instances; slot endpoint = kailash-side relay proxy address, verb verbs land in Task 8)</description>
+
+    <dependencies>
+        <!-- kailash-sdk test-jar（tests classifier）：driver 契约 harness（DriverContractHarness/SequenceRecorder/
+             TwoPhaseSequence，kailash-sdk src/test 的 com.wxcount.kailash.sdk.test.harness 包）——L2 契约 IT
+             （ChromeDriverContractIT）与 L3 smoke（ChromeRelayLifecycleIT 的 BPP 接线）共用同一份「19 方法两阶段调用序列」
+             定义。test-jar 的 test-scope 依赖不传递，junit-jupiter/spring-boot-test 消费方自声明（本 pom 经
+             spring-boot-starter-test 已有）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-sdk</artifactId>
+            <version>${project.version}</version>
+            <classifier>tests</classifier>
+            <scope>test</scope>
+        </dependency>
+        <!-- chrome DTO 契约（同插件 sdk 子模块）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-plugin-chrome-sdk</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!-- wxcount-common：异常基类、ErrorCode。版本由父 pom dependencyManagement 统一管控。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-common</artifactId>
+        </dependency>
+        <!-- spring-boot-starter：插件装配类（@AutoConfiguration/@ConditionalOnClass/@Bean）的 Spring 注解所在
+             （spring-boot-autoconfigure + spring-context）。版本由 spring-boot-dependencies BOM 管理。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+        <!-- chrome driver 的 CDP/HTTP 通道全部用 JDK 自带 java.net.http.HttpClient——零第三方 client 依赖
+             （Task 8 的 TransientCdpClient 同源；与 minio(okhttp)/redis(jedis) 不同，chrome 不引外部库）。 -->
+
+        <!-- Testcontainers：IT 设施（Task 12 的 SharedChromeContainer 起测试 chrome-for-testing 实例并
+             注册进实例池），scope=test。artifactId 用旧式 testcontainers（与 tangka 各模块一致，BOM 管版本）。 -->
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers</artifactId>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Lombok / SpotBugs 注解：driver 用 @Slf4j / @SuppressFBWarnings。provided scope 不传递，插件需自声明。 -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.github.spotbugs</groupId>
+            <artifactId>spotbugs-annotations</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- Test：统一六件——kailash-app + kailash-test + kailash-client-java + spring-boot-starter-test + testcontainers-junit-jupiter + wxcount-common-test -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-app</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-test</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <!-- kailash-client-java：生成 client + KailashSlot fixture——REST 级 IT 经真实 HTTP 调 server 自验
+             （design §3：插件 test-scope → client-java 自验，不传递）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>kailash-client-java</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers-junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- wxcount-common-test：ItInfraImages（infra 镜像 tag 单一源，src/it 共享容器镜像）。
+             版本由父 pom dependencyManagement 统一管控（${wxcount.version}）。 -->
+        <dependency>
+            <groupId>com.wxcount</groupId>
+            <artifactId>wxcount-common-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- surefire：只跑 *Test（*IT 由 failsafe 在 integration-test 阶段跑）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.class</include>
+                    </includes>
+                    <excludes>
+                        <exclude>**/*IT.class</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+            <!-- build-helper：将 src/it/java 加入测试源码路径（IT 与生产源码分离；Task 12 的 driver IT 落位于此）。 -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>build-helper-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>add-integration-test-source</id>
+                        <phase>generate-test-sources</phase>
+                        <goals>
+                            <goal>add-test-source</goal>
+                        </goals>
+                        <configuration>
+                            <sources>
+                                <source>${project.basedir}/src/it/java</source>
+                            </sources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- Failsafe：forkCount 经 ${it.forkCount} 属性化；reuseForks=false（每测试类独立 JVM，
+                 与 engine/app 一致——Shared 容器单例跨类复用靠进程级单例，不靠 JVM 复用）。 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-failsafe-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>**/*IT.class</include>
+                    </includes>
+                    <forkCount>${it.forkCount}</forkCount>
+                    <reuseForks>${it.reuseForks}</reuseForks>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>integration-test</goal>
+                            <goal>verify</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
